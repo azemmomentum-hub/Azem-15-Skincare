@@ -38,7 +38,7 @@
   }
 {%- endstyle -%}
 
-<footer class="footer color-{{ section.settings.color_scheme }} gradient section-{{ section.id }}-padding">
+<footer class="footer love-native-footer{% if section.settings.love_palette %} love-native-footer--plum{% endif %} color-{{ section.settings.color_scheme }} gradient section-{{ section.id }}-padding">
   {%- liquid
     assign has_social_icons = true
     if settings.social_facebook_link == blank and settings.social_instagram_link == blank and settings.social_youtube_link == blank and settings.social_tiktok_link == blank and settings.social_twitter_link == blank and settings.social_pinterest_link == blank and settings.social_snapchat_link == blank and settings.social_tumblr_link == blank and settings.social_vimeo_link == blank
@@ -101,6 +101,10 @@
                           </li>
                         {%- endfor -%}
                       </ul>
+                    {%- elsif block.settings.fallback_links != blank -%}
+                      <div class="footer-block__details-content rte love-footer-links">
+                        {{ block.settings.fallback_links }}
+                      </div>
                     {%- endif -%}
                   {%- when 'brand_information' -%}
                     <div class="footer-block__brand-info">
@@ -122,6 +126,9 @@
                               width: settings.brand_image_width
                           }}
                         </div>
+                      {%- endif -%}
+                      {%- if settings.brand_image == blank -%}
+                        <a class="love-footer-wordmark" href="{{ routes.root_url }}">{% render 'love-wordmark' %}</a>
                       {%- endif -%}
                       {%- if settings.brand_headline != blank -%}
                         <h2 class="footer-block__heading rte">{{ settings.brand_headline }}</h2>
@@ -447,7 +454,7 @@
     <div class="footer__content-bottom-wrapper page-width{% if section.settings.enable_country_selector == false and section.settings.enable_language_selector == false %} footer__content-bottom-wrapper--center{% endif %}">
       <div class="footer__copyright caption">
         <small class="copyright__content"
-          >&copy; {{ 'now' | date: '%Y' }}, {{ shop.name | link_to: routes.root_url -}}
+          >&copy; {{ 'now' | date: '%Y' }}, {{ 'Love Skincare' | link_to: routes.root_url -}}
         </small>
         {% unless section.settings.branding_text == blank %}
           <small class="copyright__content">{{ section.settings.branding_text }}</small>
@@ -549,6 +556,12 @@
           "default": "footer",
           "label": "t:sections.footer.blocks.link_list.settings.menu.label",
           "info": "t:sections.footer.blocks.link_list.settings.menu.info"
+        },
+        {
+          "type": "richtext",
+          "id": "fallback_links",
+          "label": "Links when no menu is selected",
+          "info": "Add or edit these links here, or select a Shopify menu above."
         },
         {
           "type": "header",
@@ -1041,6 +1054,12 @@
     }
   ],
   "settings": [
+    {
+      "type": "checkbox",
+      "id": "love_palette",
+      "label": "Use Love Skincare plum palette",
+      "default": false
+    },
     {
       "type": "select",
       "id": "color_scheme",

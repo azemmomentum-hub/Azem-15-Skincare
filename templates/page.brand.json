@@ -12,7 +12,8 @@
     "main": {
       "type": "love-page",
       "settings": {
-        "intro": "<p>Love Skincare is for the small moments you make time for yourself. The first few minutes of the morning. Getting ready to go out. Taking it all off at the end of the day.</p><p>Our approach to beauty is straightforward. We want you to know what a product does, how to use it and where it fits into your routine, so you can decide if it belongs on your shelf.</p>"
+        "heading": "About Love Skincare",
+        "intro": "<p>Love Skincare is a UK-facing beauty brand for the steps you reach for again and again. The first time you try a product, you should know what it’s for, how much to use and when to reach for it.</p><p>That’s what you’ll find on each product page as the range grows: the ingredients, clear directions and what to expect from the formula.</p><p>Want to know about the first drop? <a href=\"/#launch-updates\">Get launch updates</a>.</p>"
       }
     }
   },

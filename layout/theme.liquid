@@ -21,7 +21,9 @@
     {%- endunless -%}
 
     <title>
-      {%- if request.page_type == 'index' -%}Love Skincare | Beauty for your everyday routine
+      {%- if request.page_type == 'index' and template.suffix == 'about' -%}About Love Skincare
+      {%- elsif request.page_type == 'index' and template.suffix == 'faqs' -%}FAQs | Love Skincare
+      {%- elsif request.page_type == 'index' -%}Love Skincare | Everyday skincare
       {%- else -%}{{ page_title }}
       {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
       {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
@@ -29,8 +31,10 @@
       {%- endif -%}
     </title>
 
-    {% if request.page_type == "index" %}
-      <meta name="description" content="Discover Love Skincare, beauty essentials for the routines you make your own.">
+    {% if request.page_type == 'index' and template.suffix != blank %}
+      <meta name="robots" content="noindex,follow">
+    {% elsif request.page_type == 'index' %}
+      <meta name="description" content="Discover Love Skincare, explore the range and sign up for news of the first drop.">
     {% elsif page_description %}
       <meta name="description" content="{{ page_description | escape }}">
     {% endif %}

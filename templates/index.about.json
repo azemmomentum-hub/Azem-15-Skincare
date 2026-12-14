@@ -1,0 +1,23 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "love-page",
+      "settings": {
+        "heading": "About Love Skincare",
+        "intro": "<p>Love Skincare is a UK-facing beauty brand for the steps you reach for again and again. The first time you try a product, you should know what it’s for, how much to use and when to reach for it.</p><p>That’s what you’ll find on each product page as the range grows: the ingredients, clear directions and what to expect from the formula.</p><p>Want to know about the first drop? <a href=\"/#launch-updates\">Get launch updates</a>.</p>"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

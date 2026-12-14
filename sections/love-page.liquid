@@ -1,5 +1,5 @@
 <section class="love love-page" aria-labelledby="LovePageTitle-{{ section.id }}">
-  <h1 id="LovePageTitle-{{ section.id }}">{{ page.title | escape }}</h1>
+  <h1 id="LovePageTitle-{{ section.id }}">{{ section.settings.heading | default: page.title | escape }}</h1>
 
   {%- if section.settings.intro != blank -%}
     <div class="love-page__copy">{{ section.settings.intro }}</div>
@@ -20,6 +20,7 @@
 {
   "name": "Love Skincare page",
   "settings": [
+    { "type": "text", "id": "heading", "label": "Page heading" },
     { "type": "richtext", "id": "intro", "label": "Page text" },
     { "type": "checkbox", "id": "show_faq", "label": "Show shopping FAQs", "default": false },
     { "type": "checkbox", "id": "show_contact_form", "label": "Show contact form", "default": false }

@@ -12,7 +12,8 @@
     "main": {
       "type": "love-page",
       "settings": {
-        "intro": "<p>Find help with shopping, delivery and orders.</p>",
+        "heading": "FAQs",
+        "intro": "<p>Find answers about ordering, delivery and using your products. For help with a specific order, <a href=\"/pages/contact\">contact us</a> with your order number.</p>",
         "show_faq": true
       }
     }

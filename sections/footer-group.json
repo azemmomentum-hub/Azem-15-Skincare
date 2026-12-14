@@ -11,14 +11,71 @@
   "name": "Footer",
   "type": "footer",
   "sections": {
-    "love_footer": {
-      "type": "love-footer",
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "brand": {
+          "type": "brand_information",
+          "settings": {
+            "width_desktop": 6,
+            "width_mobile": "2",
+            "show_social": true
+          }
+        },
+        "shop": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Shop",
+            "menu": "love-skincare-shop",
+            "fallback_links": "<ul><li><a href=\"/#shop\">Shop skincare</a></li></ul>",
+            "width_desktop": 2,
+            "width_mobile": "1"
+          }
+        },
+        "help": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Customer care",
+            "menu": "love-skincare-help",
+            "fallback_links": "<ul><li><a href=\"/?view=about\">About Love Skincare</a></li><li><a href=\"/?view=faqs\">FAQs</a></li><li><a href=\"/pages/contact\">Contact us</a></li></ul>",
+            "width_desktop": 2,
+            "width_mobile": "1"
+          }
+        },
+        "legal": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Legal",
+            "menu": "love-skincare-legal",
+            "fallback_links": "<ul><li><a href=\"/policies/privacy-policy\">Privacy policy</a></li><li><a href=\"/pages/data-sharing-opt-out\">Privacy choices</a></li></ul>",
+            "width_desktop": 2,
+            "width_mobile": "1"
+          }
+        }
+      },
+      "block_order": [
+        "brand",
+        "shop",
+        "help",
+        "legal"
+      ],
       "settings": {
-        "menu": "love-skincare-main"
+        "color_scheme": "accent-1",
+        "enable_follow_on_shop": false,
+        "show_social": false,
+        "enable_country_selector": false,
+        "enable_language_selector": true,
+        "payment_enable": true,
+        "show_policy": false,
+        "branding_text": "",
+        "margin_top": 0,
+        "padding_top": 48,
+        "padding_bottom": 24,
+        "love_palette": true
       }
     }
   },
   "order": [
-    "love_footer"
+    "footer"
   ]
 }

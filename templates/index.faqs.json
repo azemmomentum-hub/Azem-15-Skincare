@@ -1,0 +1,24 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "love-page",
+      "settings": {
+        "heading": "FAQs",
+        "intro": "<p>Find answers about ordering, delivery and using your products. For help with a specific order, <a href=\"/pages/contact\">contact us</a> with your order number.</p>",
+        "show_faq": true
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

@@ -9,12 +9,58 @@
  */
 {
   "sections": {
-    "main": {
+    "hero": {
       "type": "love-home",
       "settings": {}
+    },
+    "catalog": {
+      "type": "love-catalog",
+      "settings": {}
+    },
+    "updates": {
+      "type": "newsletter",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "First to know",
+            "heading_size": "h1"
+          }
+        },
+        "copy": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Sign up for new-product and launch emails from Love Skincare.</p>"
+          }
+        },
+        "email": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading",
+        "copy",
+        "email"
+      ],
+      "settings": {
+        "button_type": "solid",
+        "button_label": "Sign up",
+        "full_width": true,
+        "color_scheme": "custom",
+        "custom_colors_background": "#f3e1e3",
+        "custom_colors_text": "#321f27",
+        "custom_colors_solid_button_background": "#321f27",
+        "custom_colors_solid_button_text": "#fffaf5",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "anchor_id": "launch-updates"
+      }
     }
   },
   "order": [
-    "main"
+    "hero",
+    "catalog",
+    "updates"
   ]
 }

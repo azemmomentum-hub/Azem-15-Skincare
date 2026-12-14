@@ -9,8 +9,17 @@
   elsif request.page_type == 'article'
     assign og_type = 'article'
   elsif request.page_type == 'index'
-    assign og_title = 'Love Skincare | Beauty for your everyday routine'
-    assign og_description = 'Discover Love Skincare, beauty essentials for the routines you make your own.'
+    case template.suffix
+      when 'about'
+        assign og_title = 'About Love Skincare'
+        assign og_description = 'Meet Love Skincare and find out what to expect from the range.'
+      when 'faqs'
+        assign og_title = 'FAQs | Love Skincare'
+        assign og_description = 'Find help with orders, UK delivery, returns and Love Skincare products.'
+      else
+        assign og_title = 'Love Skincare | Everyday skincare'
+        assign og_description = 'Discover Love Skincare, explore the range and sign up for news of the first drop.'
+    endcase
   elsif request.page_type == 'password'
     assign og_url = request.origin
     assign og_title = 'Love Skincare | Coming soon'
