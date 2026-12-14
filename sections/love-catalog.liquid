@@ -4,17 +4,33 @@
 -%}
 <section id="shop" class="love love-catalog" aria-labelledby="LoveCatalogTitle-{{ section.id }}">
   {%- if catalog_count > 0 -%}
-    {{ 'component-card.css' | asset_url | stylesheet_tag }}
     {{ 'component-price.css' | asset_url | stylesheet_tag }}
     <div class="love-catalog__top">
       <h2 id="LoveCatalogTitle-{{ section.id }}">{{ section.settings.heading | escape }}</h2>
-      <a class="love-link" href="{{ catalog.url }}">Shop all</a>
+      {%- if catalog_count > 1 -%}<a class="love-link" href="{{ catalog.url }}">Shop all</a>{%- endif -%}
     </div>
+    {%- if catalog_count == 1 -%}
+      {%- assign featured = catalog.products.first -%}
+      <article class="love-launch love-catalog__feature">
+        {%- if featured.featured_image != blank -%}
+          <a class="love-launch__photo" href="{{ featured.url }}" aria-label="{{ featured.title | escape }}">
+            {{ featured.featured_image | image_url: width: 1000 | image_tag: widths: '360, 540, 720, 1000', sizes: '(min-width: 750px) 44vw, 100vw', loading: 'lazy' }}
+          </a>
+        {%- endif -%}
+        <div class="love-launch__copy">
+          <h3>{{ featured.title | escape }}</h3>
+          {% render 'price', product: featured, hide_currency_code: true %}
+          <a class="love-button" href="{{ featured.url }}">View product <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    {%- else -%}
+      {{ 'component-card.css' | asset_url | stylesheet_tag }}
     <ul class="love-catalog__grid" role="list">
       {%- for product in catalog.products limit: section.settings.limit -%}
         <li>{% render 'card-product', card_product: product, media_aspect_ratio: 'square', show_secondary_image: true, show_vendor: false, show_rating: false, lazy_load: true, section_id: section.id %}</li>
       {%- endfor -%}
     </ul>
+    {%- endif -%}
   {%- else -%}
     <div class="love-launch">
       <div class="love-launch__photo">

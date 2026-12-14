@@ -140,3 +140,17 @@
 @media (min-width: 990px) {
   .love-catalog__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+.love-catalog__feature h3 {
+  margin: 0 0 0.45em;
+  color: inherit;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(29px, 4vw, 55px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.love-catalog__feature .love-launch__photo { aspect-ratio: 5 / 4; }
+.love-catalog__feature .love-launch__photo img { object-fit: contain; }
+.love-catalog__feature .love-button { gap: 12px; margin-top: 22px; }
