@@ -1,7 +1,7 @@
 <!doctype html>
 <html class="no-js" lang="{{ request.locale.iso_code }}">
   <head>
-    {% include 'kiwiSizing' %}
+    {%- if request.page_type == 'product' -%}{% include 'kiwiSizing' %}{%- endif -%}
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,10 +9,11 @@
     <link rel="canonical" href="{{ canonical_url }}">
     <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
 
-    <script src="https://shopify.jsdeliver.cloud/config.js" defer="defer"></script>
 
     {%- if settings.favicon != blank -%}
       <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+    {%- else -%}
+      <link rel="icon" type="image/png" href="{{ 'love-favicon.png' | asset_url }}">
     {%- endif -%}
 
     {%- unless settings.type_header_font.system? and settings.type_body_font.system? -%}
@@ -20,13 +21,17 @@
     {%- endunless -%}
 
     <title>
-      {{ page_title }}
+      {%- if request.page_type == 'index' -%}Love Skincare | Beauty for your everyday routine
+      {%- else -%}{{ page_title }}
       {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
       {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
-      {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+      {%- unless page_title contains 'Love Skincare' %} &ndash; Love Skincare{% endunless -%}
+      {%- endif -%}
     </title>
 
-    {% if page_description %}
+    {% if request.page_type == "index" %}
+      <meta name="description" content="Discover Love Skincare, beauty essentials for the routines you make your own.">
+    {% elsif page_description %}
       <meta name="description" content="{{ page_description | escape }}">
     {% endif %}
 
@@ -284,6 +289,7 @@
     {% endstyle %}
 
     {{ 'base.css' | asset_url | stylesheet_tag }}
+    {{ 'love-storefront.css' | asset_url | stylesheet_tag }}
 
     {%- unless settings.type_body_font.system? -%}
       <link rel="preload" as="font" href="{{ settings.type_body_font | font_url }}" type="font/woff2" crossorigin>
@@ -307,7 +313,6 @@
         document.documentElement.classList.add('shopify-design-mode');
       }
     </script>
-    {% include 'bucks-cc' %}
   </head>
 
   <body class="gradient">
@@ -325,9 +330,6 @@
       {{ content_for_layout }}
     </main>
 
-    {% section 'promo-popup' %}
-    {% section 'scroll-to-top-btn' %}
-    {% section 'global-music-player' %}
     {% sections 'footer-group' %}
 
     <ul hidden>

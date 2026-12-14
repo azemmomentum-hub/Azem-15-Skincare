@@ -8,62 +8,17 @@
  * ------------------------------------------------------------
  */
 {
-  "name": "t:sections.footer.name",
+  "name": "Footer",
   "type": "footer",
   "sections": {
-    "footer": {
-      "type": "footer",
-      "blocks": {
-        "link_list_R4XkJR": {
-          "type": "link_list",
-          "settings": {
-            "heading": "Quick links",
-            "menu": "footer",
-            "width_desktop": 3,
-            "width_mobile": "2"
-          }
-        },
-        "1c647602-cc00-4009-a058-976435c8ee9e": {
-          "type": "link_list",
-          "settings": {
-            "heading": "Legal",
-            "menu": "legal",
-            "width_desktop": 3,
-            "width_mobile": "1"
-          }
-        },
-        "text_9HTkh4": {
-          "type": "text",
-          "settings": {
-            "heading": "Contact",
-            "subtext": "<p>hello@maison-bellora.store</p><p>Bellora - Azem Momentum LLC<br/>2106 House Ave, Suite 509, Cheyenne, Wyoming, 82001, USA</p>",
-            "width_desktop": 4,
-            "width_mobile": "2"
-          }
-        }
-      },
-      "block_order": [
-        "link_list_R4XkJR",
-        "1c647602-cc00-4009-a058-976435c8ee9e",
-        "text_9HTkh4"
-      ],
+    "love_footer": {
+      "type": "love-footer",
       "settings": {
-        "color_scheme": "accent-1",
-        "enable_follow_on_shop": false,
-        "show_social": false,
-        "enable_country_selector": false,
-        "enable_language_selector": true,
-        "payment_enable": true,
-        "enabled_payment_types": "",
-        "show_policy": false,
-        "branding_text": "All rights reserved",
-        "margin_top": 0,
-        "padding_top": 32,
-        "padding_bottom": 20
+        "menu": "love-skincare-main"
       }
     }
   },
   "order": [
-    "footer"
+    "love_footer"
   ]
 }

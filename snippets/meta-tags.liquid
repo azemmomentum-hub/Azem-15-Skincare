@@ -8,18 +8,32 @@
     assign og_type = 'product'
   elsif request.page_type == 'article'
     assign og_type = 'article'
+  elsif request.page_type == 'index'
+    assign og_title = 'Love Skincare | Beauty for your everyday routine'
+    assign og_description = 'Discover Love Skincare, beauty essentials for the routines you make your own.'
   elsif request.page_type == 'password'
     assign og_url = request.origin
+    assign og_title = 'Love Skincare | Coming soon'
+    assign og_description = 'Beauty essentials for the routines you make your own.'
   endif
 %}
 
-<meta property="og:site_name" content="{{ shop.name }}">
+<meta property="og:site_name" content="{% if request.page_type == 'product' %}{{ shop.name | escape }}{% else %}Love Skincare{% endif %}">
 <meta property="og:url" content="{{ og_url }}">
 <meta property="og:title" content="{{ og_title | escape }}">
 <meta property="og:type" content="{{ og_type }}">
 <meta property="og:description" content="{{ og_description | escape }}">
 
-{%- if page_image -%}
+{%- if request.page_type == 'index' -%}
+  {%- assign love_share_image = 'love-editorial-hero.webp' | asset_url -%}
+  {%- assign love_share_prefix = love_share_image | slice: 0, 2 -%}
+  {%- if love_share_prefix == '//' -%}
+    {%- assign love_share_image = love_share_image | prepend: 'https:' -%}
+  {%- endif -%}
+  <meta property="og:image" content="{{ love_share_image | escape }}">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="1024">
+{%- elsif page_image -%}
   <meta property="og:image" content="http:{{ page_image | image_url }}">
   <meta property="og:image:secure_url" content="https:{{ page_image | image_url }}">
   <meta property="og:image:width" content="{{ page_image.width }}">

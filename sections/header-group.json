@@ -11,27 +11,6 @@
   "name": "t:sections.header.name",
   "type": "header",
   "sections": {
-    "announcement-bar": {
-      "type": "announcement-bar",
-      "blocks": {
-        "announcement-bar-0": {
-          "type": "announcement",
-          "settings": {
-            "text": "SPRING SPECIAL SALE: 50% Off & FREE Shipping",
-            "text_alignment": "center",
-            "color_scheme": "accent-2",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "announcement-bar-0"
-      ],
-      "custom_css": [
-        "* {font-size: 12px; font-weight: 600; background: black;}"
-      ],
-      "settings": {}
-    },
     "header": {
       "type": "header",
       "custom_css": [
@@ -43,7 +22,7 @@
         "color_scheme": "background-1",
         "logo_link": "/",
         "logo_position": "middle-center",
-        "menu": "main-menu",
+        "menu": "love-skincare-main",
         "menu_type_desktop": "dropdown",
         "highlight_active_link": false,
         "highlighted_link_color_scheme": "accent-1",
@@ -51,7 +30,7 @@
         "secondary_menu": "",
         "menu_color_scheme": "background-1",
         "mobile_logo_position": "center",
-        "display_search": false,
+        "display_search": true,
         "margin_bottom": 0,
         "padding_top": 20,
         "padding_bottom": 20
@@ -59,7 +38,6 @@
     }
   },
   "order": [
-    "announcement-bar",
     "header"
   ]
 }

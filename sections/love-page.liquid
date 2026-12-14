@@ -1,0 +1,28 @@
+<section class="love love-page" aria-labelledby="LovePageTitle-{{ section.id }}">
+  <h1 id="LovePageTitle-{{ section.id }}">{{ page.title | escape }}</h1>
+
+  {%- if section.settings.intro != blank -%}
+    <div class="love-page__copy">{{ section.settings.intro }}</div>
+  {%- elsif page.content != blank -%}
+    <div class="love-page__copy">{{ page.content }}</div>
+  {%- endif -%}
+
+  {%- if section.settings.show_faq -%}
+    {% render 'love-faq' %}
+  {%- endif -%}
+
+  {%- if section.settings.show_contact_form -%}
+    {% render 'love-contact-form', context_id: section.id %}
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Love Skincare page",
+  "settings": [
+    { "type": "richtext", "id": "intro", "label": "Page text" },
+    { "type": "checkbox", "id": "show_faq", "label": "Show shopping FAQs", "default": false },
+    { "type": "checkbox", "id": "show_contact_form", "label": "Show contact form", "default": false }
+  ]
+}
+{% endschema %}

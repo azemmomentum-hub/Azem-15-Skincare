@@ -1,0 +1,79 @@
+{%- liquid
+  assign love_collection = section.settings.collection | default: collections['love-skincare']
+  assign shop_link = section.settings.shop_link
+  if shop_link == blank and love_collection.products_count > 0
+    assign shop_link = love_collection.url
+  endif
+  assign about_link = section.settings.about_link | default: pages['about-us'].url
+  assign contact_link = pages['contact'].url | default: '#get-in-touch'
+-%}
+
+<section class="love love-home" aria-labelledby="LoveHomeTitle-{{ section.id }}">
+  <div class="love-hero">
+    <div class="love-hero__copy">
+      <p class="love-kicker">Love Skincare</p>
+      <h1 id="LoveHomeTitle-{{ section.id }}">{{ section.settings.heading | escape }}</h1>
+      {{ section.settings.intro }}
+      {%- if shop_link != blank -%}
+        <a class="love-button" href="{{ shop_link }}">{{ section.settings.shop_label | escape }}</a>
+      {%- else -%}
+        <a class="love-button" href="#our-approach">Discover Love Skincare</a>
+      {%- endif -%}
+    </div>
+    <div class="love-hero__image">
+      {%- if section.settings.image != blank -%}
+        {{ section.settings.image | image_url: width: 1600 | image_tag: widths: '480, 720, 960, 1200, 1600', sizes: '(min-width: 750px) 55vw, 100vw', fetchpriority: 'high' }}
+      {%- else -%}
+        <picture>
+          <source media="(max-width: 749px)" srcset="{{ 'love-editorial-hero-mobile.webp' | asset_url }}">
+          <img src="{{ 'love-editorial-hero.webp' | asset_url }}" alt="" width="1536" height="1024" fetchpriority="high">
+        </picture>
+      {%- endif -%}
+    </div>
+  </div>
+
+  <div id="our-approach" class="love-home__story">
+    <h2>{{ section.settings.story_heading | escape }}</h2>
+    {{ section.settings.story_body }}
+    {%- if about_link != blank -%}
+      <a class="love-link" href="{{ about_link }}">More about Love Skincare</a>
+    {%- endif -%}
+  </div>
+
+  <div id="customer-care" class="love-home__care">
+    <div class="love-home__care-inner">
+      <div>
+        <h2>Here to help.</h2>
+        <p>Find answers about delivery, orders and returns, or send us a message.</p>
+        <a class="love-link" href="{{ contact_link }}">Get in touch</a>
+      </div>
+      {% render 'love-faq' %}
+    </div>
+  </div>
+
+  {%- if pages['contact'] == blank -%}
+    <div id="get-in-touch" class="love-page">
+      <h2>Contact us</h2>
+      <p>For help with an order, include your order number in your message.</p>
+      {% render 'love-contact-form', context_id: section.id %}
+    </div>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Love Skincare home",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "A little love for your skin." },
+    { "type": "richtext", "id": "intro", "label": "Introduction", "default": "<p>Beauty essentials for the routines you make your own.</p>" },
+    { "type": "text", "id": "shop_label", "label": "Shop button label", "default": "Explore the shop" },
+    { "type": "url", "id": "shop_link", "label": "Shop link" },
+    { "type": "collection", "id": "collection", "label": "Shop collection" },
+    { "type": "image_picker", "id": "image", "label": "Editorial image" },
+    { "type": "text", "id": "story_heading", "label": "About heading", "default": "Beauty at your own pace." },
+    { "type": "richtext", "id": "story_body", "label": "About text", "default": "<p>Love Skincare is built around a simple idea: the best beauty routine is the one that fits your day. We focus on what each product does and how it fits into yours.</p>" },
+    { "type": "url", "id": "about_link", "label": "About page link" }
+  ],
+  "presets": [{ "name": "Love Skincare home" }]
+}
+{% endschema %}

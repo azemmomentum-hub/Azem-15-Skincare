@@ -11,10 +11,10 @@
   "current": {
     "icon_size": "xgk9qxU1hwoZPsJQWJVzGt47gvPxn4uyNdg2FH5lAM4lS8nW4PqOC3D/ocAZ+F+QNgRYxRgGeWSsCJ9KrPiDVFDZsz2pYP8hVhf2vZV3QxUumkLg1IcnamT1+n5GvZD45NWTgewDrK+jzZJ83z29ekJR/gUpGSLlcBdU28zLnAko7TYslh46C4PNI9SvLcu9WGjaT6FsH04blKfnjkQv0yZvhO0Sn0iPWEKdJ4pDSO6tYinZxhiprpbl3tBs3MMufXLoACP019+uDKLVBLc2rgSM3abPSrm28gMoMqPxtkz0fivgzwumGF8dFMr/H9C7lHJMAOIuxJVX1WVMDn9uEnsrlUn5BCOhMOyuWZlIUTjRBB+wCjnH1XxAYgFtd76YUAG3dpbUoAi/IoCRRTZZ3A==",
     "disable_inspect": false,
-    "logo": "shopify://shop_images/Logo-Noir.png",
+    "logo": "",
     "logo_width": 140,
     "mobile_logo_width": 110,
-    "favicon": "shopify://shop_images/fav.png",
+    "favicon": "",
     "colors_solid_button_labels": "#FDFBF7",
     "colors_accent_1": "#000000",
     "gradient_accent_1": "",
@@ -233,24 +233,7 @@
         }
       }
     },
-    "content_for_index": [],
-    "blocks": {
-      "14060646107696862457": {
-        "type": "shopify://apps/judge-me-reviews/blocks/judgeme_core/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-        "disabled": false,
-        "settings": {}
-      },
-      "15557474716127144420": {
-        "type": "shopify://apps/kaching-bundles/blocks/app-embed-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
-        "disabled": false,
-        "settings": {}
-      },
-      "2724325275511621162": {
-        "type": "shopify://apps/kaching-subscriptions/blocks/app-embed-block/1fa39fd7-f6a3-4bbc-9383-7d91d27b44f5",
-        "disabled": true,
-        "settings": {}
-      }
-    }
+    "content_for_index": []
   },
   "presets": {
     "Default": {

@@ -149,8 +149,7 @@
   </symbol>
 </svg>
 <{% if section.settings.sticky_header_type != 'none' %}sticky-header data-sticky-type="{{ section.settings.sticky_header_type }}"{% else %}div{% endif %} class="header-wrapper color-{{ section.settings.color_scheme }} gradient{% if section.settings.show_line_separator %} header-wrapper--border-bottom{% endif %}">
-  <header class="header header--{{ section.settings.logo_position }} header--mobile-{{ section.settings.mobile_logo_position }} page-width{% if section.settings.menu != blank %} header--has-menu{% endif %}">
-    {%- if section.settings.menu != blank -%}
+  <header class="header header--{{ section.settings.logo_position }} header--mobile-{{ section.settings.mobile_logo_position }} page-width header--has-menu">
       <header-drawer data-breakpoint="tablet">
         <details id="Details-menu-drawer-container" class="menu-drawer-container">
           <summary class="header__icon header__icon--menu header__icon--summary link focus-inset" aria-label="{{ 'sections.header.menu' | t }}">
@@ -228,6 +227,8 @@
                           </a>
                         {%- endif -%}
                       </li>
+                    {%- else -%}
+                      {% render 'love-nav-fallback', link_class: 'menu-drawer__menu-item list-menu__item link link--text focus-inset' %}
                     {%- endfor -%}
                   </ul>
                 </nav>
@@ -391,9 +392,8 @@
           </div>
         </details>
       </header-drawer>
-    {%- endif -%}
 
-    {%- if section.settings.logo_position == 'top-center' or section.settings.menu == blank -%}
+    {%- if section.settings.logo_position == 'top-center' -%}
       <details-modal class="header__search">
         <details>
           <summary class="header__icon header__icon--search header__icon--summary link focus-inset modal__toggle" aria-haspopup="dialog" aria-label="{{ 'general.search.search' | t }}">
@@ -479,7 +479,7 @@
 
     {%- if section.settings.logo_position != 'middle-center' -%}
       {%- if request.page_type == 'index' -%}
-        <h1 class="header__heading">
+        <div class="header__heading">
       {%- endif -%}
           <{% if section.settings.logo_link != blank %}a href="{{ section.settings.logo_link }}"{% else %}div{% endif %} class="header__heading{% if section.settings.logo_link != blank %}-link link link--text focus-inset{% endif %}">
             {%- if settings.logo != blank -%}
@@ -493,15 +493,14 @@
                 alt: logo_alt
               }}
             {%- else -%}
-              <span class="h2">{{ shop.name }}</span>
+              {% render 'love-wordmark' %}
             {%- endif -%}
           </{% if section.settings.logo_link != blank %}a{% else %}div{% endif %}>
       {%- if request.page_type == 'index' -%}
-        </h1>
+        </div>
       {%- endif -%}
     {%- endif -%}
 
-    {%- if section.settings.menu != blank -%}
       {%- if section.settings.menu_type_desktop == 'dropdown' -%}
         <nav class="header__inline-menu accent-color-{{ section.settings.highlighted_link_color_scheme }}">
           <ul class="list-menu list-menu--inline" role="list">
@@ -549,6 +548,8 @@
                   </a>
                 {%- endif -%}
               </li>
+            {%- else -%}
+              {% render 'love-nav-fallback', link_class: 'header__menu-item list-menu__item link link--text focus-inset' %}
             {%- endfor -%}
           </ul>
         </nav>
@@ -594,15 +595,16 @@
                   </a>
                 {%- endif -%}
               </li>
+            {%- else -%}
+              {% render 'love-nav-fallback', link_class: 'header__menu-item list-menu__item link link--text focus-inset' %}
             {%- endfor -%}
           </ul>
         </nav>
       {%- endif -%}
-    {%- endif -%}
 
     {%- if section.settings.logo_position == 'middle-center' -%}
       {%- if request.page_type == 'index' -%}
-        <h1 class="header__heading">
+        <div class="header__heading">
       {%- endif -%}
           <{% if section.settings.logo_link != blank %}a href="{{ section.settings.logo_link }}"{% else %}div{% endif %} class="header__heading{% if section.settings.logo_link != blank %}-link link link--text focus-inset{% endif %}">
             {%- if settings.logo != blank -%}
@@ -616,11 +618,11 @@
                 alt: logo_alt
               }}
             {%- else -%}
-              <span class="h2">{{ shop.name }}</span>
+              {% render 'love-wordmark' %}
             {%- endif -%}
           </{% if section.settings.logo_link != blank %}a{% else %}div{% endif %}>
       {%- if request.page_type == 'index' -%}
-        </h1>
+        </div>
       {%- endif -%}
     {%- endif -%}
 

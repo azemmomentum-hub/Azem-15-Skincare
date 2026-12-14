@@ -1,0 +1,24 @@
+{%- liquid
+  assign love_about = pages['about-us']
+  assign love_help = pages['faq']
+  assign love_contact = pages['contact']
+  assign about_url = love_about.url | default: routes.root_url
+  assign help_url = love_help.url | default: routes.root_url
+  assign contact_url = love_contact.url | default: routes.root_url
+  if love_about == blank
+    assign about_url = routes.root_url | append: '#our-approach'
+  endif
+  if love_help == blank
+    assign help_url = routes.root_url | append: '#customer-care'
+  endif
+  if love_contact == blank
+    assign contact_url = routes.root_url | append: '#get-in-touch'
+  endif
+  assign love_collection = collections['love-skincare']
+-%}
+{%- if love_collection != blank and love_collection.products_count > 0 -%}
+  <li><a class="{{ link_class }}" href="{{ love_collection.url }}">Shop</a></li>
+{%- endif -%}
+<li><a class="{{ link_class }}" href="{{ about_url }}">About</a></li>
+<li><a class="{{ link_class }}" href="{{ help_url }}">FAQs</a></li>
+<li><a class="{{ link_class }}" href="{{ contact_url }}">Contact</a></li>

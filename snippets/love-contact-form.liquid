@@ -1,0 +1,23 @@
+    {%- assign form_id = 'LoveContact-' | append: context_id -%}
+    {% form 'contact', id: form_id, class: 'love-contact' %}
+      {%- if form.posted_successfully? -%}
+        <p role="status">Thanks for getting in touch. We’ve received your message.</p>
+      {%- else -%}
+        {%- if form.errors -%}
+          <div role="alert">{{ form.errors | default_errors }}</div>
+        {%- endif -%}
+        <div class="love-contact__field">
+          <label for="{{ form_id }}-name">Name</label>
+          <input id="{{ form_id }}-name" name="contact[name]" autocomplete="name" type="text" value="{{ form.name | default: customer.name | escape }}">
+        </div>
+        <div class="love-contact__field">
+          <label for="{{ form_id }}-email">Email address</label>
+          <input id="{{ form_id }}-email" name="contact[email]" autocomplete="email" type="email" value="{{ form.email | default: customer.email | escape }}" required{% if form.errors contains 'email' %} aria-invalid="true"{% endif %}>
+        </div>
+        <div class="love-contact__field">
+          <label for="{{ form_id }}-message">Message</label>
+          <textarea id="{{ form_id }}-message" name="contact[body]" rows="6" required>{{ form.body | escape }}</textarea>
+        </div>
+        <button class="love-button" type="submit">Send message</button>
+      {%- endif -%}
+    {% endform %}
