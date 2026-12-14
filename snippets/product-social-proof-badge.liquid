@@ -1,0 +1,69 @@
+{%- liquid
+  assign fallback_avatar_url = 'https://cdn.shopify.com/s/files/1/0738/9990/1102/files/old_lady.jpg?v=1775911807&width=500'
+  assign verified_url = 'https://cdn.shopify.com/s/files/1/0738/9990/1102/files/verified.png?v=1775911807&width=100'
+  assign reviewer_name = block.settings.reviewer_name | strip | default: 'Christine K.'
+  assign others_count = block.settings.others_count | strip | default: '956,000+'
+  assign social_proof_text = block.settings.social_proof_text | strip | default: 'love our products'
+-%}
+
+<div
+  class="liking-badge"
+  data-test-name="badge"
+  {{ block.shopify_attributes }}
+>
+  <p class="custom-recommended-by-followers">
+    {%- if block.settings.reviewer_image != blank -%}
+      {{
+        block.settings.reviewer_image
+        | image_url: width: 44
+        | image_tag:
+          class: 'product-social-proof__avatar',
+          widths: '22, 44',
+          sizes: '22px',
+          loading: 'lazy',
+          alt: reviewer_name
+      }}
+    {%- else -%}
+      <img
+        class="product-social-proof__avatar"
+        src="{{ fallback_avatar_url }}"
+        loading="lazy"
+        alt="{{ reviewer_name | escape }}"
+        width="22"
+        height="22"
+      >
+    {%- endif -%}
+    <span>
+      <b>{{ reviewer_name | escape }}</b><img
+        src="{{ verified_url }}"
+        data-src="{{ verified_url }}"
+        loading="lazy"
+        alt=""
+        width="10"
+        height="10"
+        style="width: 10px; margin-bottom: -1px; margin-left: 1px;"
+      >
+      and <b>{{ others_count | escape }} others</b> {{ social_proof_text | escape }}
+    </span>
+  </p>
+</div>
+
+<style>
+  .product-social-proof__avatar {
+    width: 22px;
+    height: 22px;
+    margin-right: 4px;
+    margin-bottom: -5px;
+  }
+
+  .custom-recommended-by-followers img {
+    vertical-align: unset !important;
+  }
+
+  @media only screen and (max-width: 767px) {
+    p.custom-recommended-by-followers {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+  }
+</style>

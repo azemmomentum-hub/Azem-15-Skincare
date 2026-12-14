@@ -1,0 +1,1199 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "horizontal_ticker_BcFAgk": {
+      "type": "horizontal-ticker",
+      "blocks": {
+        "text_UGwn3c": {
+          "type": "text",
+          "settings": {
+            "title": "Fast, Visible Results"
+          }
+        },
+        "text_xFxqAa": {
+          "type": "text",
+          "settings": {
+            "title": "Natural, Proven Formula"
+          }
+        },
+        "text_kdVcAy": {
+          "type": "text",
+          "settings": {
+            "title": "All-In-One Solution"
+          }
+        }
+      },
+      "block_order": [
+        "text_UGwn3c",
+        "text_xFxqAa",
+        "text_kdVcAy"
+      ],
+      "name": "Horizontal Ticker",
+      "settings": {
+        "speed": 2,
+        "text_spacing": 2,
+        "text_size": "1.5",
+        "italic_text": false,
+        "uppercase_text": false,
+        "bold_text": false,
+        "color_scheme": "custom",
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "custom_colors_background": "#ffe6ee",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39"
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "text_wKqm7z": {
+          "type": "text",
+          "settings": {
+            "text": "<strong>MADE BY WOMEN FOR WOMEN</strong>",
+            "text_style": "uppercase",
+            "margin_top": 6,
+            "margin_bottom": 3
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "text_size": "h2",
+            "title_alignment": "left",
+            "uppercase_title": false,
+            "margin_top": 3,
+            "margin_bottom": 9
+          }
+        },
+        "judge_me_reviews_preview_badge_PhBJBw": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "custom_liquid_tkmCTq": {
+          "type": "custom_liquid",
+          "name": "30k bought",
+          "settings": {
+            "custom_liquid": "<div class=\"freq-contatiner\">\n  <div class=\"freq-text\">30k+ people bought in the past month</div>\n<style>\n  .freq-text{\n  text-align: left;\n  font-size: 12px;\n  font-weight: 900;\n  }\n  .freq-contatiner{\n  justify-content: center;\n  width: 100%;\n  }\n</style>\n</div>"
+          }
+        },
+        "text_riLNbK": {
+          "type": "text",
+          "settings": {
+            "text": "Delicious pineapple-infused gummies for complete feminine balance in <strong>just 7 days</strong>",
+            "text_style": "body",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "custom_liquid_iaNDcX": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  .section-template--21490149982424__ss_trust_badges_3_Y8dmEH {\n    border-top: solid #f96da3 0px;\n    border-bottom: solid #f96da3 0px;\n    margin-top: 0px !important;\n    margin-bottom: 0px !important;\n  }\n  \n  .section-template--21490149982424__ss_trust_badges_3_Y8dmEH-settings {\n    margin: 0 auto;\n    padding-top: 0px !important;\n    padding-bottom: 0px !important;\n    padding-left: 0rem !important;\n    padding-right: 0rem !important;\n  }\n\n  .ss-trust-badges-list-template--21490149982424__ss_trust_badges_3_Y8dmEH {\n    list-style: none;\n    display: flex;\n    flex-direction: column;\n    padding: 0;\n  }\n\n  .ss-trust-badge-item-template--21490149982424__ss_trust_badges_3_Y8dmEH {\n    display: flex;\n    align-items: center;\n    gap: 5px;\n  }\n\n  .ss-trust-badge-item-template--21490149982424__ss_trust_badges_3_Y8dmEH:not(:first-child) {\n    margin-top: 7px;\n  }\n\n  .ss-trust-badge-text-template--21490149982424__ss_trust_badges_3_Y8dmEH * {\n    margin: 0;\n    font-size: 16px;\n    color: #000000;\n    line-height: 140%;\n    text-transform: unset;\n  }\n\n  .ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH {\n    flex: 0 0 30px;\n  }\n\n  .ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH img,\n  .ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH svg {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n\n  .ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH svg path {\n    fill: #121212;\n  }\n\n  @media(min-width: 1024px) {\n\n    .section-template--21490149982424__ss_trust_badges_3_Y8dmEH {\n      margin-top: 0px !important; \n      margin-bottom: 0px !important; \n    }\n    \n    .section-template--21490149982424__ss_trust_badges_3_Y8dmEH-settings {\n      padding: 0 5rem;\n      padding-top: 0px !important;\n      padding-bottom: 0px !important;\n      padding-left: 0rem !important;\n      padding-right: 0rem !important;\n    }\n\n    .ss-trust-badge-item-template--21490149982424__ss_trust_badges_3_Y8dmEH {\n      gap: 5px;\n    }\n\n    .ss-trust-badge-item-template--21490149982424__ss_trust_badges_3_Y8dmEH:not(:first-child) {\n      margin-top: 7px;\n    }\n\n    .ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH {\n      flex: 0 0 35px;\n    }\n\n    .ss-trust-badge-text-template--21490149982424__ss_trust_badges_3_Y8dmEH * {\n      font-size: 20px;\n    }\n    \n  } \n</style>\n<div class=\"section-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n  <div class=\"section-template--21490149982424__ss_trust_badges_3_Y8dmEH-settings\">\n    <ul class=\"ss-trust-badges-list-template--21490149982424__ss_trust_badges_3_Y8dmEH\" aria-label=\"\">\n        \n\n            <li class=\"ss-trust-badge-item-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                <div class=\"ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                  \n                    <img src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP1.png?v=1773157626\" alt=\"\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP1.png?v=1773157626\" data-srcset=\"\" srcset=\"\">\n                  \n                </div>\n                <div class=\"ss-trust-badge-text-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                    <p>Makes You Naturally Wetter</p>\n                </div>\n            </li>\n\n            <li class=\"ss-trust-badge-item-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                <div class=\"ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                  \n                    <img src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP2.png?v=1773157626\" alt=\"\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP2.png?v=1773157626\" data-srcset=\"\" srcset=\"\">\n                  \n                </div>\n                <div class=\"ss-trust-badge-text-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                    <p>Eliminates Vag Odor & Taste Issues</p>\n                </div>\n            </li>\n        \n            <li class=\"ss-trust-badge-item-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                <div class=\"ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                  \n                    <img src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP3.png?v=1773157626\" alt=\"\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP3.png?v=1773157626\" data-srcset=\"\" srcset=\"\">\n                  \n                </div>\n                <div class=\"ss-trust-badge-text-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                    <p>Prevents Infections & Balances pH Naturally</p>\n                </div>\n            </li>\n        \n            <li class=\"ss-trust-badge-item-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                <div class=\"ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                  \n                    <img src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP4.png?v=1773157627\" alt=\"\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP4.png?v=1773157627\" data-srcset=\"\" srcset=\"\">\n                  \n                </div>\n                <div class=\"ss-trust-badge-text-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                    <p>Natural Formula That Tastes Good</p>\n                </div>\n            </li>\n        \n            <li class=\"ss-trust-badge-item-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                <div class=\"ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                  \n                    <img src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP5.png?v=1773157627\" alt=\"\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP5.png?v=1773157627\" data-srcset=\"\" srcset=\"\">\n                  \n                </div>\n                <div class=\"ss-trust-badge-text-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                    <p>No Sugar Added</p>\n                </div>\n            </li>\n            <li class=\"ss-trust-badge-item-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                <div class=\"ss-trust-badge-image-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                  \n                    <img src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP6.png?v=1773157627\" alt=\"\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_USP6.png?v=1773157627\" data-srcset=\"\" srcset=\"\">\n                  \n                </div>\n                <div class=\"ss-trust-badge-text-template--21490149982424__ss_trust_badges_3_Y8dmEH\">\n                    <p>All-Day Confidence Guarantee</p>\n                </div>\n            </li>\n        \n    </ul>\n  </div>\n</div>"
+          }
+        },
+        "quantity_selector_7wXrEE": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {
+            "enable_quantity_discounts": true,
+            "headline": "Quantity",
+            "preselected": "option_2",
+            "display_badge": "option_2",
+            "badge_text": "Most Popular",
+            "badge_full_width": true,
+            "enable_variant_selectors": true,
+            "enable_variant_selectors_on_quantity_of_1": false,
+            "update_prices": false,
+            "skip_unavailable": false,
+            "color_scheme": "custom-qtyb-c",
+            "custom_color": "#f96da3",
+            "option_1_quantity": 1,
+            "option_1_sold_out": false,
+            "option_1_label": "",
+            "option_1_benefit": "",
+            "option_1_caption": "1 Month Supply",
+            "option_1_percentage_off_text": "0",
+            "option_1_fixed_amount_off": "0",
+            "option_1_compare_price": "compare_price",
+            "option_2_quantity": 3,
+            "option_2_sold_out": false,
+            "option_2_label": "Buy 2, Get 1 FREE",
+            "option_2_benefit": "£9/jar",
+            "option_2_caption": "3 Months Supply",
+            "option_2_percentage_off_text": "33.33",
+            "option_2_fixed_amount_off": "",
+            "option_2_compare_price": "compare_price",
+            "option_3_quantity": 6,
+            "option_3_sold_out": true,
+            "option_3_label": "Buy 3, Get 3 FREE",
+            "option_3_benefit": "£7/jar",
+            "option_3_caption": "6 Months Supply",
+            "option_3_percentage_off_text": "50",
+            "option_3_fixed_amount_off": "",
+            "option_3_compare_price": "compare_price",
+            "option_4_quantity": 0,
+            "option_4_sold_out": false,
+            "option_4_label": "",
+            "option_4_benefit": "",
+            "option_4_caption": "You save [amount_saved]",
+            "option_4_percentage_off_text": "0",
+            "option_4_fixed_amount_off": "0",
+            "option_4_compare_price": "compare_price",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "custom_liquid_KcLjca": {
+          "type": "custom_liquid",
+          "name": "Warning stock",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "<div class=\"c-subscribtion__low-stock-warning\">\n  <div class=\"c-subscribtion__low-stock-title\">\n    <svg width=\"22\" height=\"22\" viewBox=\"0 0 22 22\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path d=\"M10.668 0.25C13.4527 0.25 16.1235 1.35625 18.0926 3.32538C20.0617 5.29451 21.168 7.96523 21.168 10.75C21.168 13.5348 20.0617 16.2055 18.0926 18.1746C16.1235 20.1438 13.4527 21.25 10.668 21.25C7.8832 21.25 5.21248 20.1438 3.24335 18.1746C1.27422 16.2055 0.167969 13.5348 0.167969 10.75C0.167969 7.96523 1.27422 5.29451 3.24335 3.32538C5.21248 1.35625 7.8832 0.25 10.668 0.25ZM10.668 19.75C13.0549 19.75 15.3441 18.8018 17.0319 17.114C18.7198 15.4261 19.668 13.1369 19.668 10.75C19.668 8.36305 18.7198 6.07387 17.0319 4.38604C15.3441 2.69821 13.0549 1.75 10.668 1.75C8.28102 1.75 5.99184 2.69821 4.30401 4.38604C2.61618 6.07387 1.66797 8.36305 1.66797 10.75C1.66797 13.1369 2.61618 15.4261 4.30401 17.114C5.99184 18.8018 8.28102 19.75 10.668 19.75ZM11.793 15.625C11.793 15.9234 11.6744 16.2095 11.4635 16.4205C11.2525 16.6315 10.9663 16.75 10.668 16.75C10.3696 16.75 10.0835 16.6315 9.87247 16.4205C9.6615 16.2095 9.54297 15.9234 9.54297 15.625C9.54297 15.3266 9.6615 15.0405 9.87247 14.8295C10.0835 14.6185 10.3696 14.5 10.668 14.5C10.9663 14.5 11.2525 14.6185 11.4635 14.8295C11.6744 15.0405 11.793 15.3266 11.793 15.625ZM10.668 4.75C10.8669 4.75 11.0576 4.82902 11.1983 4.96967C11.339 5.11032 11.418 5.30109 11.418 5.5V12.25C11.418 12.4489 11.339 12.6397 11.1983 12.7803C11.0576 12.921 10.8669 13 10.668 13C10.4691 13 10.2783 12.921 10.1376 12.7803C9.99699 12.6397 9.91797 12.4489 9.91797 12.25V5.5C9.91797 5.30109 9.99699 5.11032 10.1376 4.96967C10.2783 4.82902 10.4691 4.75 10.668 4.75Z\" fill=\"#38264B\"></path>\n    </svg>\n    WARNING: Low Stock Notice   \n  </div>\n  <div class=\"c-subscribtion__low-stock-text\">\n    Due to extreme demand and limited raw materials, this product sold out 12 times. We encourage you to take advantage of the limited sale and buy before sold out.\n  </div>\n</div>\n<style>\n\t.c-subscribtion__low-stock-warning {\n\t\tmargin-top: 12px;\n\t    padding: 24px 15px;\n\t    border-radius: 5px;\n\t    border: 1.32px solid #ADADAD;\n\t    display: flex;\n\t    flex-direction: column;\n\t    row-gap: 5px;\n\t    background-color: #fff;\n\t    color: #777;\n\t}\n\t.c-subscribtion__low-stock-title {\n\t    display: flex;\n\t    justify-content: center;\n\t    align-items: center;\n\t    column-gap: 7px;\n\t    font-size: 16px;\n\t    font-weight: 400;\n\t    color: #000;\n\t    font-family: \" PP Mori\",sans-serif;\n\t    text-transform: uppercase;\n\t}\n\t.c-subscribtion__low-stock-title svg {\n\t    display: block;\n\t    width: 22px;\n\t    height: 22px;\n\t    flex-shrink: 0;\n\t    color: #38264b;\n\t}\n\t.c-subscribtion__low-stock-text, .c-subscribtion__low-stock-note {\n\t    color: #777;\n\t    font-size: 18px;\n\t    font-weight: 400;\n\t    text-align: center;\n\t}\n\t@media (max-width: 768px) {\n\t\t.c-subscribtion__low-stock-warning {\n\t\t    order: 2;\n\t\t    justify-content: center;\n\t\t    align-items: center;\n\t\t    text-align: center;\n\t\t    gap: 12px;\n\t\t}\n\t\t.c-subscribtion__low-stock-title {\n\t\t    justify-content: flex-start;\n\t\t}\n\t\t.c-subscribtion__low-stock-text, .c-subscribtion__low-stock-note {\n\t\t    color: #676767;\n\t\t    font-size: 16px;\n\t\t    font-weight: 400;\n\n\t\t}\n\t}\n\t\n</style>"
+          }
+        },
+        "kaching_bundles_app_block_Yx3YRt": {
+          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
+          "settings": {
+            "product": "{{product}}",
+            "manual_deal_block_id": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "skip_cart": false,
+            "display_price": false,
+            "uppercase_text": true,
+            "enable_custom_color": true,
+            "custom_color": "#f96da3",
+            "margin_top": 24,
+            "margin_bottom": 24
+          }
+        },
+        "custom_liquid_Q9ikVi": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  @keyframes blink {\n    0%, 100% { opacity: 1; }\n    50% { opacity: 0; }\n  }\n\n  .herplus-banner {\n    background-color: #FFF7FC;\n    color: #000000;\n    padding: 10px 20px;\n    border-radius: 10px;\n    text-align: center;\n    font-size: 15px;\n    font-weight: 600;\n    line-height: 1.3;\n    box-shadow: 0 2px 8px rgba(0,0,0,0.05);\n    max-width: 100%;\n    margin: 0 auto 16px auto;\n  }\n\n  .blinking-icon {\n    display: inline-block;\n    animation: blink 2s infinite;\n    margin-right: 6px;\n  }\n</style>\n<div class=\"herplus-banner\">\n  <span class=\"blinking-icon\">🐇</span>\n Due to our <strong>EASTER SALE</strong>, only a few packs are left in stock!\n</div>"
+          }
+        },
+        "custom_liquid_THdYQz": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  .badge-bar {\n    margin-top: 6px;\n    padding: 12px 0;\n    border-top: 1px solid #e2e2e2;\n    border-bottom: 1px solid #e2e2e2;\n    display: flex;\n    justify-content: space-between;\n    text-align: center;\n    font-family: inherit;\n  }\n\n  .badge-bar .item {\n    flex: 1;\n    font-size: 13px;\n    font-weight: 500;\n    line-height: 1.4;\n  }\n\n  .badge-bar .item img {\n    width: 24px;\n    height: 24px;\n    margin: 0 auto 2px;\n    display: block;\n  }\n\n  .badge-bar .middle {\n    border-left: 1px solid #e2e2e2;\n    border-right: 1px solid #e2e2e2;\n    padding: 0 10px;\n  }\n\n  @media screen and (max-width: 500px) {\n    .badge-bar {\n      gap: 4px;\n    }\n\n    .badge-bar .item p {\n      font-size: 12px;\n    }\n\n    .badge-bar .item img {\n      width: 22px;\n      height: 22px;\n    }\n  }\n</style>\n<div class=\"badge-bar\">\n  <div class=\"item\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0621/4493/8086/files/FDA_logo.png?v=1753895684\" alt=\"FDA Registered Icon\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0621/4493/8086/files/FDA_logo.png?v=1753895684\" data-srcset=\"\" srcset=\"\">\n    <p>*FDA<br>Certified</p>\n  </div>\n\n  <div class=\"item middle\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0726/0880/9176/files/2_28709a0b-acc7-44de-a7ad-2d12a837a27e.svg?v=1755132467\" alt=\"Happy Customers Icon\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0726/0880/9176/files/2_28709a0b-acc7-44de-a7ad-2d12a837a27e.svg?v=1755132467\" data-srcset=\"\" srcset=\"\">\n    <p>4-7 Day UK Delivery</p>\n  </div>\n\n  <div class=\"item\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0621/4493/8086/files/money_back_customer.png?v=1753895684\" alt=\"Money Back Icon\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0621/4493/8086/files/money_back_customer.png?v=1753895684\" data-srcset=\"\" srcset=\"\">\n    <p>30 Day Money<br>Back Guarantee</p>\n  </div>\n</div>"
+          }
+        },
+        "collapsible_tab_Wtgb7e": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What’s Inside?",
+            "heading_size": "medium",
+            "icon": "none",
+            "collapse_icon": "carret",
+            "display_top_border": false,
+            "open": false,
+            "content": "<p>Our <strong>feminine balance gummies</strong> combine nature and science for <strong>optimal vaginal health</strong>. Powered by <strong>probiotic-rich Bacillus Coagulans</strong> and <strong>natural pineapple extract</strong>, each gummy helps <strong>maintain pH balance, prevent infections, and keep you fresh throughout the day.</strong></p><p>📋 <strong>Clinically-tested probiotic strain</strong></p><p>💧 <strong>Natural pH-balancing ingredients</strong></p><p>🌱 <strong>Vegan & gluten-free formula</strong></p><p>🚫 <strong>No artificial additives</strong></p><p>🔄 <strong>Safe for daily use</strong></p><h3><strong>Suggested Use:</strong></h3><p>Take <strong>2 gummies daily</strong> with water, preferably with meals.</p>",
+            "page": "",
+            "margin_top": 15,
+            "margin_bottom": 0
+          }
+        },
+        "collapsible_tab_cipUgd": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How To Use?",
+            "heading_size": "medium",
+            "icon": "none",
+            "collapse_icon": "carret",
+            "display_top_border": true,
+            "open": false,
+            "content": "<p>Taking your daily <strong>Bellora Gummies</strong> is effortless. Follow these simple steps for the best results:</p><p><strong>1. Take 2 Gummies Daily</strong></p><p><strong>2. Consume with Water</strong></p><p><strong>3. Best with Meals for Maximum Absorption</strong></p>",
+            "page": "",
+            "margin_top": 15,
+            "margin_bottom": 0
+          }
+        },
+        "collapsible_tab_3yac8T": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & Returns",
+            "heading_size": "medium",
+            "icon": "none",
+            "collapse_icon": "carret",
+            "display_top_border": true,
+            "open": false,
+            "content": "<p><strong>Shipping</strong><br/>Ships today if ordered before 4:30pm. Arrives in 3-5 days. Discreet packaging for your privacy.</p><p><strong>Returns</strong><br/>Shop with confidence! Try risk-free with our <strong>30-day money-back guarantee</strong>, no questions asked.</p>",
+            "page": "",
+            "margin_top": 15,
+            "margin_bottom": 0
+          }
+        },
+        "subscriptions_app_block_Ygd8HJ": {
+          "type": "shopify://apps/subscriptions/blocks/app-block/a3bfe9ec-96f8-4508-a003-df608a36d2ad",
+          "settings": {
+            "widget_style": "card",
+            "widget_style_card_selector": "radio_button",
+            "subscription_policy_url": "",
+            "color_text_body": "#6D7175",
+            "dividers_color": "#8F8D8D",
+            "background_color": "#FFFFFF",
+            "border_thickness": 1,
+            "border_radius": 0,
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "text_wKqm7z",
+        "title",
+        "judge_me_reviews_preview_badge_PhBJBw",
+        "custom_liquid_tkmCTq",
+        "text_riLNbK",
+        "custom_liquid_iaNDcX",
+        "quantity_selector_7wXrEE",
+        "custom_liquid_KcLjca",
+        "kaching_bundles_app_block_Yx3YRt",
+        "buy_buttons",
+        "custom_liquid_Q9ikVi",
+        "custom_liquid_THdYQz",
+        "collapsible_tab_Wtgb7e",
+        "collapsible_tab_cipUgd",
+        "collapsible_tab_3yac8T",
+        "subscriptions_app_block_Ygd8HJ"
+      ],
+      "custom_css": [
+        ".review-item {background-color: #f3f3f3; padding: 0.8rem 1.2rem 1rem; border-radius: 1.2rem;}",
+        ".icon-with-text .icon {fill: black !important;}"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "display_variant_image_first": false,
+        "disable_prepend": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "hide_variants": false,
+        "desktop_thumbnails_count": 5,
+        "video_player": "play_btn",
+        "enable_video_looping": false,
+        "autoplay_videos_pause_btn": false,
+        "play_btn_color_scheme": "accent-1",
+        "mobile_thumbnails": "hide",
+        "mobile_media_corner_radius": 0,
+        "mobile_spacing": false,
+        "mobile_preview_media": false,
+        "mobile_thumbnails_count": 3,
+        "mobile_pagination": "dots_under",
+        "hide_arrows": true,
+        "dots_color_scheme": "inverse",
+        "trust_badge_position": "top-right",
+        "trust_badge_size": "medium",
+        "mobile_padding_top": 12,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_top": 36,
+        "desktop_padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 24
+      }
+    },
+    "testimonials_fBxg3h": {
+      "type": "testimonials",
+      "blocks": {
+        "column_N4aUcC": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_R1.jpg",
+            "title": "",
+            "text": "<p>Since starting taking them, I feel fresher than ever. I used to avoid intimacy, but now I feel so much more confident, and my partner has noticed the difference too!</p>",
+            "author": "@jessicat"
+          }
+        },
+        "column_f8rhRh": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_R2.jpg",
+            "title": "",
+            "text": "<p>My boyfriend LOVES it. He says I taste so good now, and I feel so fresh and balanced. Our intimacy has never been better!</p>",
+            "author": "@ashley"
+          }
+        },
+        "column_nmn9QD": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_R3.jpg",
+            "title": "",
+            "text": "<p>I've always been self-conscious about my scent, but since taking the gummies, I've noticed a huge improvement. <em>My confidence is through the roof, and I feel so much sexier. It actually works!</em></p>",
+            "author": "@lila"
+          }
+        },
+        "column_RYtBqd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_R5.jpg",
+            "title": "",
+            "text": "<p>I struggled with feminine odor for years and tried everything. After a month of using it, I've never felt more in control of my body. The pineapple flavor is a fun bonus!</p>",
+            "author": "@sophia"
+          }
+        },
+        "column_HJ4mjh": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_R6.jpg",
+            "title": "",
+            "text": "<p>Before, I felt uncomfortable and always second-guessed myself. Now? I’m fresh, confident, and completely worry-free. Total game changer!</p>",
+            "author": "@sophia"
+          }
+        },
+        "column_HecWqJ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_R7.jpg",
+            "title": "",
+            "text": "<p>I’ve struggled with bad odor for years, but the gummies fixed it in just weeks. I finally feel like myself again, and I can’t imagine my life without it!</p>",
+            "author": "@emily"
+          }
+        }
+      },
+      "block_order": [
+        "column_N4aUcC",
+        "column_f8rhRh",
+        "column_nmn9QD",
+        "column_RYtBqd",
+        "column_HJ4mjh",
+        "column_HecWqJ"
+      ],
+      "custom_css": [
+        ".multicolumn.background-primary .multicolumn-card {background: white; border: 1px black solid;}"
+      ],
+      "name": "Testimonials",
+      "settings": {
+        "trust_preview": false,
+        "title": "Women Like You Are Obsessed",
+        "heading_size": "h1",
+        "text": "<p>Based on<strong> 173,000+ verified </strong>customer reviews who can't stop talking about it</p>",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "slider_preview": true,
+        "column_alignment": "center",
+        "show_stars": true,
+        "stars_color": "#f96da3",
+        "show_quotes": false,
+        "quotes_color_scheme": "accent-2",
+        "background_style": "primary",
+        "color_scheme": "background-2",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39"
+      }
+    },
+    "collapsible_content_8CXx74": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_9bXn7E": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How soon will I feel fresh and confident?",
+            "icon": "none",
+            "row_content": "<p>Most women feel fresher and more balanced within 7 days. Odor and irritation start to fade quickly, and consistent use leads to lasting results.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_Nfbrkb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What makes Us Different?",
+            "icon": "none",
+            "row_content": "<p>Unlike other solutions, our gummies combine natural pineapple extract with clinically-tested probiotics for complete care. We focus on both prevention and protection, with results in just 7 days. Plus, they actually taste good!</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_pCfgG8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is this safe for my body long-term?",
+            "icon": "none",
+            "row_content": "<p>Absolutely. Our formula is 100% natural, vegan-friendly, and free from artificial additives. Each ingredient is carefully selected and tested for long-term daily use. The probiotic strain we use is clinically proven safe for continuous use.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_XhXgdX": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will people notice I’m taking feminine gummies?",
+            "icon": "none",
+            "row_content": "<p>No – we ship in plain, discrete packaging, and our gummies look like regular supplements. They come in a sophisticated pink pouch that looks like any wellness product.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_cjTBnk": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I take these with my daily vitamins?",
+            "icon": "none",
+            "row_content": "<p>Yes, our gummies are safe to take alongside your daily vitamins and supplements. We recommend taking them with water during meals for optimal absorption. As with any supplement, consult your healthcare provider if you have specific concerns.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_GLNyD6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I use these if I don’t have odor issues?",
+            "icon": "none",
+            "row_content": "<p>Yes! Feminine Balance Gummies can be used to maintain freshness and vaginal health, even if you don’t currently struggle with odor or imbalance.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_Ye3UB8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How Automatic Refills Work",
+            "icon": "none",
+            "row_content": "<p>Automatic Refills are designed to keep you consistent without the stress of reordering. We’ll automatically send you a fresh pack every 30 days, no action needed on your end.</p><p>Starting with your second order, we’ll include a <strong>free gift</strong> in every box to help you get even better results. You’ll always get an email reminder before each shipment goes out, and you can cancel or skip at any time, no commitments, no surprises.</p><p>We built this system to deliver convenience, real results, and long-term value. Get consistent care, delivered monthly.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_9bXn7E",
+        "collapsible_row_Nfbrkb",
+        "collapsible_row_pCfgG8",
+        "collapsible_row_XhXgdX",
+        "collapsible_row_cjTBnk",
+        "collapsible_row_GLNyD6",
+        "collapsible_row_Ye3UB8"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "caption": "Freshness, balance, and confidence—explained.",
+        "title": "Let's Talk <strong>Confidence</strong> & <strong>Comfort</strong>",
+        "title_highlight_color": "#dd1d1d",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "row_heading_size": "small",
+        "collapse_icon": "carret",
+        "display_top_border": true,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_contaner_colors_background": "#ffffff",
+        "custom_container_gradient_background": "",
+        "custom_contaner_colors_text": "#2e2a39"
+      }
+    },
+    "image_with_text_DGmLCR": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_YWfUc6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Say Goodbye to Discomfort",
+            "heading_size": "h2"
+          }
+        },
+        "text_M4tCxF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The odor, discomfort, and insecurity aren’t just annoyances, they’re daily struggles that affect your confidence. Sprays and washes don’t solve the root problem.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_YWfUc6",
+        "text_M4tCxF"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/FBG_D1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "section_color_scheme": "background-2",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 24,
+        "custom_colors_background": "#2e2a39",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#ffffff",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
+      }
+    },
+    "rich_text_RnDmYP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_naH8Yk": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>The Natural Power Behind Bellora</p>",
+            "heading_size": "h1"
+          }
+        },
+        "text_NqmTAn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>4 Key Ingredients to Restore Your Confidence and Balance</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_naH8Yk",
+        "text_NqmTAn"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-2",
+        "full_width": true,
+        "padding_top": 24,
+        "padding_bottom": 28,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff"
+      }
+    },
+    "multicolumn_LfLk4w": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_hprgJc": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_D2.png",
+            "title": "Bacillus Coagulan",
+            "text": "<p>Scientifically Proven to balance pH and support healthy flora.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Lg9baD": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_D3.png",
+            "title": "Pineapple Fruit Powder",
+            "text": "<p>Naturally creates a subtle, sweet freshness from within.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_zMYzQn": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_D4.png",
+            "title": "Natural Citrus Blend",
+            "text": "<p>Gentle pH support with citric acid and orange juice.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_danTKc": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_D5.png",
+            "title": "Active Probiotic",
+            "text": "<p>Provides 24-hour protection against odor, irritation, and discomfort.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_hprgJc",
+        "column_Lg9baD",
+        "column_zMYzQn",
+        "column_danTKc"
+      ],
+      "custom_css": [],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "half",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-2",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "slider_preview": true,
+        "padding_top": 0,
+        "padding_bottom": 12,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff"
+      }
+    },
+    "rich_text_iRTki4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_74BTxk": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Your 21-Day Transformation</p>",
+            "heading_size": "h1"
+          }
+        },
+        "text_NmgWNh": {
+          "type": "text",
+          "settings": {
+            "text": "<p>See how our gummies work to restore your confidence day by day.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_74BTxk",
+        "text_NmgWNh"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 36,
+        "padding_bottom": 0,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff"
+      }
+    },
+    "custom_liquid_mjnqK3": {
+      "type": "custom-liquid",
+      "custom_css": [],
+      "name": "Time Line",
+      "settings": {
+        "custom_liquid": "<style data-shopify=\"\">  \n  .section-template--21490149982424__ss_timeline_4GY8FQ {\n    border-top: solid #000000 0px;\n    border-bottom: solid #000000 0px;\n    margin-top: 0px;\n    margin-bottom: 0px;\n  }\n  \n  .section-template--21490149982424__ss_timeline_4GY8FQ-settings {\n    margin: 0 auto;\n    padding-top: 18px;\n    padding-bottom: 27px;\n    padding-left: 2.5rem;\n    padding-right: 2.5rem;\n  }\n\n  .timeline-heading-template--21490149982424__ss_timeline_4GY8FQ * {\n    margin: 0;\n    font-size: 30px;\n    color: #121212;\n    line-height: 100%;\n    text-transform: unset;\n    text-align: center;\n  }\n\n  .timeline-items-template--21490149982424__ss_timeline_4GY8FQ {\n    margin-top: 33px;\n    width: 100%;\n    max-width: 100%;\n    position: relative;\n  }\n\n  .timeline-items-template--21490149982424__ss_timeline_4GY8FQ:before {\n    content: '';\n    position: absolute;\n    top: 0;\n    left: 50%;\n    transform: translate(-50%);\n    height: 100%;\n    width: 1px;\n    background-color: #f96da3;\n  }\n\n  .timeline-item-template--21490149982424__ss_timeline_4GY8FQ {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 0px;\n    text-align: center;\n    word-break: break-word;\n  }\n\n  .timeline-item-template--21490149982424__ss_timeline_4GY8FQ.timeline-item-reverse-template--21490149982424__ss_timeline_4GY8FQ {\n    flex-direction: row-reverse;\n  }\n\n  .timeline-item-reverse-template--21490149982424__ss_timeline_4GY8FQ .timeline-right-template--21490149982424__ss_timeline_4GY8FQ {\n    flex-direction: row-reverse;\n  }\n\n  .timeline-item-template--21490149982424__ss_timeline_4GY8FQ:not(:first-child) {\n    margin-top: 18px;\n  }\n\n  .timeline-circle-template--21490149982424__ss_timeline_4GY8FQ {\n    display: block !important;\n    flex: 0 0 25px;\n    height: 25px;\n    border-radius: 50%;\n    border: 5px solid #121212;\n    background-color: #f96da3;\n    position: relative;\n    z-index: 2;\n  }\n\n  .timeline-left-template--21490149982424__ss_timeline_4GY8FQ,\n  .timeline-right-template--21490149982424__ss_timeline_4GY8FQ {\n    flex: 1 1 0%;\n  }\n\n  .timeline-title-template--21490149982424__ss_timeline_4GY8FQ {\n    margin: 0;\n    font-size: 16px;\n    color: #121212;\n    line-height: 100%;\n    text-transform: unset;\n    font-weight: 700;\n  }\n\n  .timeline-date-template--21490149982424__ss_timeline_4GY8FQ {\n    margin: 0;\n    margin-top: 12px;\n    font-size: 14px;\n    color: #121212;\n    line-height: 100%;\n    text-transform: unset;\n  }\n\n  .timeline-right-template--21490149982424__ss_timeline_4GY8FQ {\n    display: flex;\n    align-items: center;\n  }\n\n  .timeline-right-template--21490149982424__ss_timeline_4GY8FQ > svg {\n    margin-right: -1px;\n    display: block;\n    flex: 0 0 10px;\n    transform: rotate(180deg);\n  }\n\n  .timeline-item-reverse-template--21490149982424__ss_timeline_4GY8FQ .timeline-right-template--21490149982424__ss_timeline_4GY8FQ > svg {\n    transform: rotate(0);\n    margin-right: 0px;\n    margin-left: -1px;\n  }\n\n  .timeline-card-template--21490149982424__ss_timeline_4GY8FQ {\n    padding: 15px 8px;\n    border-radius: 8px;\n    border: 1px solid #000000;\n    background-color: #fff7fc;\n    text-align: left;\n    position: relative;\n    z-index: 2;\n  }\n\n  .timeline-card-title-template--21490149982424__ss_timeline_4GY8FQ {\n    margin: 0;\n    margin-top: 12px;\n    font-size: 18px;\n    color: #121212;\n    line-height: 130%;\n    text-transform: unset;\n    font-weight: 700;\n  }\n\n  .timeline-card-text-template--21490149982424__ss_timeline_4GY8FQ {\n    margin: 0;\n    margin-top: 6px;\n    font-size: 14px;\n    color: #000000;\n    line-height: 150%;\n    text-transform: unset;\n  }\n\n  .timeline-image-template--21490149982424__ss_timeline_4GY8FQ {\n    border-radius: 8px;\n    border: 0px solid #000000;\n  }\n\n  .timeline-image-template--21490149982424__ss_timeline_4GY8FQ img,\n  .timeline-image-template--21490149982424__ss_timeline_4GY8FQ svg {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    border-radius: 8px;\n  }\n\n  .timeline-image-template--21490149982424__ss_timeline_4GY8FQ svg {\n    background-color: #DDDDDD;\n  }\n  \n  @media(min-width: 1024px) {\n\n    .section-template--21490149982424__ss_timeline_4GY8FQ {\n      margin-top: 0px;\n      margin-bottom: 0px;\n    }\n    \n    .section-template--21490149982424__ss_timeline_4GY8FQ-settings {\n      padding: 0 5rem;\n      padding-top: 24px;\n      padding-bottom: 36px;\n      padding-left: 4rem;\n      padding-right: 4rem;\n    }\n\n    .timeline-heading-template--21490149982424__ss_timeline_4GY8FQ * {\n      font-size: 40px;\n      text-align: center;\n    }\n\n    .timeline-items-template--21490149982424__ss_timeline_4GY8FQ {\n      margin-top: 44px;\n      max-width: 80%;\n    }\n\n    .timeline-item-template--21490149982424__ss_timeline_4GY8FQ {\n      gap: 20px;\n      text-align: right;\n    }\n\n    .timeline-item-template--21490149982424__ss_timeline_4GY8FQ:not(:first-child) {\n      margin-top: 0px;\n    }\n\n    .timeline-title-template--21490149982424__ss_timeline_4GY8FQ {\n      font-size: 18px;\n    }\n\n    .timeline-date-template--21490149982424__ss_timeline_4GY8FQ {\n      margin-top: 16px;\n      font-size: 14px;\n    }\n\n    .timeline-card-template--21490149982424__ss_timeline_4GY8FQ {\n      padding: 20px 10px;\n      text-align: left;\n    }\n\n    .timeline-card-title-template--21490149982424__ss_timeline_4GY8FQ {\n      margin-top: 16px;\n      font-size: 18px;\n    }\n\n    .timeline-card-text-template--21490149982424__ss_timeline_4GY8FQ {\n      margin-top: 8px;\n      font-size: 14px;\n    }\n\n    .timeline-right-template--21490149982424__ss_timeline_4GY8FQ >  svg {\n      flex: 0 0 20px;\n    }\n  }</style>\n<style>\n    @media(min-width: 1024px) {\n     .timeline-items-template--21490149982424__ss_timeline_4GY8FQ {\n        margin-left: auto;\n        margin-right: auto;\n      } \n    }\n  </style>\n<style>\n    .timeline-image-template--21490149982424__ss_timeline_4GY8FQ {\n     aspect-ratio: 12/8; \n    }\n  </style>\n<style>\n    @media(min-width: 1024px) {\n      .timeline-image-template--21490149982424__ss_timeline_4GY8FQ {\n       aspect-ratio: 12/8; \n      }\n    }\n  </style>\n<style>\n    @media(min-width: 1024px) {\n      .timeline-item-reverse-template--21490149982424__ss_timeline_4GY8FQ .timeline-left-template--21490149982424__ss_timeline_4GY8FQ{\n        text-align: left;\n      } \n    }\n  </style>\n<div class=\"section-template--21490149982424__ss_timeline_4GY8FQ timeline-template--21490149982424__ss_timeline_4GY8FQ\" style=\"background-color:#ffffff; background-image: ;\">\n    <div class=\"section-template--21490149982424__ss_timeline_4GY8FQ-settings\">\n      \n      <div class=\"timeline-items-template--21490149982424__ss_timeline_4GY8FQ\">\n        \n          <div class=\"timeline-item-template--21490149982424__ss_timeline_4GY8FQ \">\n            <div class=\"timeline-left-template--21490149982424__ss_timeline_4GY8FQ\">\n              \n                <p class=\"timeline-title-template--21490149982424__ss_timeline_4GY8FQ\">Days 1-7</p>\n              \n              \n                <p class=\"timeline-date-template--21490149982424__ss_timeline_4GY8FQ\">First Signs of Change</p>\n              \n            </div>\n            <div class=\"timeline-circle-template--21490149982424__ss_timeline_4GY8FQ\"></div>\n            <div class=\"timeline-right-template--21490149982424__ss_timeline_4GY8FQ\">\n              <svg class=\"triangle\" width=\"18\" height=\"42\" viewBox=\"0 0 22 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20.4645 27.5355L0 48L-2.09815e-06 0L20.4645 20.4645C22.4171 22.4171 22.4171 25.5829 20.4645 27.5355Z\" fill=\"#fff7fc\"></path></svg>\n              <div class=\"timeline-card-template--21490149982424__ss_timeline_4GY8FQ\">\n                \n                \n                \n                  <p class=\"timeline-card-text-template--21490149982424__ss_timeline_4GY8FQ\">Your pH starts to rebalance, reducing discomfort and boosting natural freshness.</p>\n                \n              </div>\n            </div>\n          </div>\n        \n          <div class=\"timeline-item-template--21490149982424__ss_timeline_4GY8FQ timeline-item-reverse-template--21490149982424__ss_timeline_4GY8FQ\">\n            <div class=\"timeline-left-template--21490149982424__ss_timeline_4GY8FQ\">\n              \n                <p class=\"timeline-title-template--21490149982424__ss_timeline_4GY8FQ\">Days 8-14</p>\n              \n              \n                <p class=\"timeline-date-template--21490149982424__ss_timeline_4GY8FQ\">Building Results</p>\n              \n            </div>\n            <div class=\"timeline-circle-template--21490149982424__ss_timeline_4GY8FQ\"></div>\n            <div class=\"timeline-right-template--21490149982424__ss_timeline_4GY8FQ\">\n              <svg class=\"triangle\" width=\"18\" height=\"42\" viewBox=\"0 0 22 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20.4645 27.5355L0 48L-2.09815e-06 0L20.4645 20.4645C22.4171 22.4171 22.4171 25.5829 20.4645 27.5355Z\" fill=\"#fff7fc\"></path></svg>\n              <div class=\"timeline-card-template--21490149982424__ss_timeline_4GY8FQ\">\n                \n                \n                \n                  <p class=\"timeline-card-text-template--21490149982424__ss_timeline_4GY8FQ\">No more guessing, feel fresh and odor-free with 24-hour protection.</p>\n                \n              </div>\n            </div>\n          </div>\n        \n          <div class=\"timeline-item-template--21490149982424__ss_timeline_4GY8FQ \">\n            <div class=\"timeline-left-template--21490149982424__ss_timeline_4GY8FQ\">\n              \n                <p class=\"timeline-title-template--21490149982424__ss_timeline_4GY8FQ\">Days 14-21</p>\n              \n              \n                <p class=\"timeline-date-template--21490149982424__ss_timeline_4GY8FQ\">Full Transformation</p>\n              \n            </div>\n            <div class=\"timeline-circle-template--21490149982424__ss_timeline_4GY8FQ\"></div>\n            <div class=\"timeline-right-template--21490149982424__ss_timeline_4GY8FQ\">\n              <svg class=\"triangle\" width=\"18\" height=\"42\" viewBox=\"0 0 22 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20.4645 27.5355L0 48L-2.09815e-06 0L20.4645 20.4645C22.4171 22.4171 22.4171 25.5829 20.4645 27.5355Z\" fill=\"#fff7fc\"></path></svg>\n              <div class=\"timeline-card-template--21490149982424__ss_timeline_4GY8FQ\">\n                \n                \n                \n                  <p class=\"timeline-card-text-template--21490149982424__ss_timeline_4GY8FQ\">Pure feminine wellness, hormonal balance, and lasting confidence, every day.</p>\n                \n              </div>\n            </div>\n          </div>\n        \n      </div>\n    </div>\n</div>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_LbKNwE": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_etUhkj": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_D6.jpg",
+            "title": "Dr. Rebecca Cohen - Academic Researcher",
+            "text": "<p>A leading expert in women’s hormonal health, Dr. Rebecca provided insights into how Bellora helps maintain a <strong>healthy vaginal microbiome</strong>. With decades of research, she guided the formula to naturally support feminine wellness.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_7r6WAh": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_D7.jpg",
+            "title": "Dr. Michelle Johnson - Natural Wellness",
+            "text": "<p>An integrative physician and midwife, Dr. Johnson helped craft Bellora<strong> </strong>using a natural approach to hormone balance. Her deep knowledge of herbal medicine and women’s health ensures that our gummies<strong> </strong>works <strong>gently and effectively</strong>, using only the best nature-backed ingredients.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_etUhkj",
+        "column_7r6WAh"
+      ],
+      "custom_css": [
+        ".slider-counter.caption {display: none;}",
+        "multicolumn-card__text p {font-size: 14px;}",
+        "h3 {font-size: 16px; color: #f96da3;}"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Our Experts Who Care",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "slider_preview": true,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff"
+      }
+    },
+    "image_slider_BRn9wN": {
+      "type": "image-slider",
+      "blocks": {
+        "image_slide_AqUAYc": {
+          "type": "image_slide",
+          "settings": {
+            "image": "shopify://shop_images/FBG_A1.jpg",
+            "link": "",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "image_slide_Hz3ghB": {
+          "type": "image_slide",
+          "settings": {
+            "image": "shopify://shop_images/FBG_A2.jpg",
+            "link": "",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "image_slide_dnY38d": {
+          "type": "image_slide",
+          "settings": {
+            "image": "shopify://shop_images/FBG_A3.jpg",
+            "link": "",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "image_slide_tKLfqD": {
+          "type": "image_slide",
+          "settings": {
+            "image": "shopify://shop_images/FBG_A4.jpg",
+            "link": "",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "image_slide_qBKREV": {
+          "type": "image_slide",
+          "settings": {
+            "image": "shopify://shop_images/FBG_A5.jpg",
+            "link": "",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "image_slide_j6fgTm": {
+          "type": "image_slide",
+          "settings": {
+            "image": "shopify://shop_images/FBG_A6.jpg",
+            "link": "",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "image_slide_PKNcAT": {
+          "type": "image_slide",
+          "settings": {
+            "image": "shopify://shop_images/FBG_A7.jpg",
+            "link": "",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "image_slide_FPrAzj": {
+          "type": "image_slide",
+          "settings": {
+            "image": "shopify://shop_images/FBG_A8.jpg",
+            "link": "",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "image_slide_nUWA7k": {
+          "type": "image_slide",
+          "settings": {
+            "image": "shopify://shop_images/FBG_A9.jpg",
+            "link": "",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        }
+      },
+      "block_order": [
+        "image_slide_AqUAYc",
+        "image_slide_Hz3ghB",
+        "image_slide_dnY38d",
+        "image_slide_tKLfqD",
+        "image_slide_qBKREV",
+        "image_slide_j6fgTm",
+        "image_slide_PKNcAT",
+        "image_slide_FPrAzj",
+        "image_slide_nUWA7k"
+      ],
+      "custom_css": [
+        "img {border-radius: 10px;}"
+      ],
+      "name": "Image/Video Slider",
+      "settings": {
+        "title": "<strong>173,000+ Happy Women</strong>",
+        "heading_size": "h2",
+        "color_scheme": "background-2",
+        "border_radius": 0,
+        "direction": "horizontal",
+        "full_page": true,
+        "infinite": true,
+        "autoplay": true,
+        "autoplay_speed": 1,
+        "center_mode": false,
+        "enable_fade": false,
+        "show_arrows": true,
+        "arrows_color_scheme": "inverse",
+        "show_dots": false,
+        "slides_desktop": 7,
+        "desktop_spacing": 8,
+        "slides_mobile": 3,
+        "mobile_spacing": 6,
+        "padding_top": 32,
+        "padding_bottom": 36,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#121212"
+      }
+    },
+    "testimonials_JaXADr": {
+      "type": "testimonials",
+      "blocks": {
+        "column_4tpzUk": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_D8.jpg",
+            "title": "",
+            "text": "<p>Reported No More Bad Smell or Discomfort After 21 Days</p>",
+            "author": ""
+          }
+        },
+        "column_F3pbNN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_D9.jpg",
+            "title": "",
+            "text": "<p>Feel Fresh and Balanced in as Little as 7 Days</p>",
+            "author": ""
+          }
+        },
+        "column_kk9xfk": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FBG_D10.jpg",
+            "title": "",
+            "text": "<p>Felt More at Ease and Balanced in Just 14 Days</p>",
+            "author": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_4tpzUk",
+        "column_F3pbNN",
+        "column_kk9xfk"
+      ],
+      "custom_css": [
+        ".multicolumn.background-primary .multicolumn-card {background: white; border: 1px black solid;}"
+      ],
+      "name": "Testimonials",
+      "settings": {
+        "trust_preview": false,
+        "title": "The Results Speak For Themselves",
+        "heading_size": "h1",
+        "text": "",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "slider_preview": true,
+        "column_alignment": "center",
+        "show_stars": false,
+        "stars_color": "#ffd700",
+        "show_quotes": false,
+        "quotes_color_scheme": "accent-1",
+        "background_style": "primary",
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39"
+      }
+    },
+    "custom_liquid_HTctrP": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style data-shopify=\"\">\n  .section-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    border-top: solid #000000 0px;\n    border-bottom: solid #000000 0px;\n    margin-top: 0px;\n    margin-bottom: 0px;\n    margin-left: 0rem;\n    margin-right: 0rem;\n    border-radius: 0px;\n    overflow: hidden;\n  }\n  \n  .section-template--21490149982424__ss_comparison_table_10_FxtDAz-settings {\n    margin: 0 auto;\n    padding-top: 27px;\n    padding-bottom: 27px;\n    padding-left: 1.5rem;\n    padding-right: 1.5rem;\n  }\n\n  .comparison-heading-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    text-align: center;\n  }\n\n  .comparison-heading-template--21490149982424__ss_comparison_table_10_FxtDAz * {\n    margin: 0px;\n    font-size: 30px;\n    font-weight: 700;\n    color: #000000;\n    line-height: 90%;\n    text-transform: unset;\n  }\n\n  .comparison-body-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    display: flex;\n    align-items: center;\n    flex-wrap: wrap;\n    margin-top: 30px;\n    gap: 10px;\n    position: relative;\n  }\n\n  .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    position: absolute;\n    left: 50%;\n    top: 14%;\n    transform: translateX(-50%);    \n    width: 40px;\n    overflow: hidden;\n  }\n\n  .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz img,\n  .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz svg {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n\n  .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz svg circle {\n    fill: #000000;\n  }\n\n  .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz svg path {\n    fill: #ffffff;\n  }\n\n  .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    flex: 0 1 calc(50% - (10px / 2));\n    overflow: hidden;\n    border-radius: 10px;\n  }\n\n  .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz img,\n  .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz svg {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n\n  .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz svg {\n    background: #AFAFAF;\n  }\n\n  .comparison-table-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    flex: 1 1 auto;\n    order: 3;\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    gap: 6px;\n  }\n\n  .comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    display: flex;\n    gap: 5px;\n    width: 100%\n  }\n\n  .comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz,\n  .comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 10px;\n    background: #ffffff;\n    border: 1px solid #f96da3;\n    padding: 14px 14px;\n    border-radius: 0px;\n    width: 100%;\n  }\n\n  .comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    width: 14px;\n    height: 14px;\n    flex-shrink: 0;\n  }\n\n  .comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz img,\n  .comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz svg {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n\n  .comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    margin: 0px;\n    font-size: 12px;\n    color: #000000;\n    line-height: 130%;\n    text-transform: unset;\n    text-align: center;\n    text-decoration: none;\n  }\n\n  .comparison-button-wrapper-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n  }\n\n  .comparison-button-inner-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    margin: 0px;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 10px;\n  }\n  \n  @media(min-width: 1024px) {\n\n    .section-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      margin-top: 0px;\n      margin-bottom: 0px;\n      margin-left: 0rem;\n      margin-right: 0rem;\n      border-radius: 0px;\n    }\n    \n    .section-template--21490149982424__ss_comparison_table_10_FxtDAz-settings {\n      padding: 0 5rem;\n      padding-top: 36px;\n      padding-bottom: 36px;\n      padding-left: 5rem;\n      padding-right: 5rem;\n    }\n\n    .comparison-heading-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      text-align: center;\n    }\n  \n    .comparison-heading-template--21490149982424__ss_comparison_table_10_FxtDAz * {\n      font-size: 36px;\n    }\n\n    .comparison-body-template--21490149982424__ss_comparison_table_10_FxtDAz {      \n      flex-wrap: nowrap;\n      gap: 16px;\n      margin-top: 30px;\n    }\n\n    .comparison-table-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      gap: 6px;\n    }\n\n    .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      flex: 0 1 360px;\n    }\n\n    .comparison-table-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      order: unset;\n    }\n\n    .comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz,\n    .comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      padding: 20px 20px;\n    }\n\n    .comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      width: 18px;\n      height: 18px;\n    }\n\n    .comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      font-size: 18px;\n    }\n    \n    .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      top: 50% !important;      \n      transform: translate(-50%, -50%);\n      width: 52px;\n    }\n\n    .comparison-button-wrapper-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      justify-content: center;\n    }\n\n  }</style>\n  <style>\n    .section-template--21490149982424__ss_comparison_table_10_FxtDAz-settings {\n      max-width: 1400px;\n    }\n  </style>\n\n\n  <style>\n    .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz {\n     aspect-ratio: 12/12; \n    }    \n    .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      top: 14%;\n    }\n  </style>\n\n\n\n  <style>\n    @media(min-width: 1024px) {\n      .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz {\n       aspect-ratio: 12/12; \n      }\n    }\n  </style>\n\n\n\n\n<div class=\"section-template--21490149982424__ss_comparison_table_10_FxtDAz comparison-template--21490149982424__ss_comparison_table_10_FxtDAz\" style=\"background-color:#fff7fc;\">\n  <div class=\"section-template--21490149982424__ss_comparison_table_10_FxtDAz-settings\">\n    \n      <div class=\"comparison-heading-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n        <h2><strong>The Bellora Difference: Feminine Care That Actually Works</strong></h2>\n      </div>\n    \n    <div class=\"comparison-body-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n      <div class=\"comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n        <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"73\" height=\"73\" viewBox=\"0 0 73 73\" fill=\"none\">\n          <g id=\"Group 11849\">\n          <circle id=\"Ellipse 5\" cx=\"36.5\" cy=\"36.5\" r=\"36.5\" fill=\"#131D18\"></circle>\n          <g id=\"VS\">\n          <path id=\"Vector\" d=\"M46.7948 34.4264C51.8466 34.8455 55.4204 35.8383 55.4204 39.39C55.4204 42.5667 52.4864 44.7287 46.883 44.7287C42.9121 44.7287 39.581 43.6477 37.1543 41.7064L39.5148 38.9267C41.3458 40.471 43.8828 41.3313 46.9712 41.3313C49.6185 41.3313 50.9421 40.846 50.9421 39.8312C50.9421 38.8385 49.7068 38.5076 46.53 38.2429C41.9414 37.8458 37.772 36.831 37.772 33.3895C37.772 30.0805 41.3458 28.2715 46.2432 28.2715C49.5523 28.2715 52.5967 29.0657 54.7145 30.5658L52.4423 33.3675C50.7215 32.1541 48.6478 31.6688 46.2432 31.6467C44.4343 31.6467 42.2503 31.9335 42.2503 33.0366C42.2503 34.0734 44.0372 34.2058 46.7948 34.4264Z\" fill=\"white\"></path>\n          <path id=\"Vector_2\" d=\"M17.5781 28.7793H22.4314L27.5274 39.8978L32.6014 28.7793H37.4106L29.8438 44.2217H25.1228L17.5781 28.7793Z\" fill=\"white\"></path>\n          </g>\n          </g>\n        </svg>\n      </div>\n      <div class=\"comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n        \n          <img src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_D11_500x.png?v=1775570520\" alt=\"\" loading=\"lazy\">\n          \n      </div>\n      <div class=\"comparison-table-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n        \n          <div class=\"comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n            <div class=\"comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                  \n                    \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_813_3325)\">\n                          <path d=\"M9 18C11.3869 18 13.6761 17.0518 15.364 15.364C17.0518 13.6761 18 11.3869 18 9C18 6.61305 17.0518 4.32387 15.364 2.63604C13.6761 0.948212 11.3869 0 9 0C6.61305 0 4.32387 0.948212 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM12.9727 7.34766L8.47266 11.8477C8.14219 12.1781 7.60781 12.1781 7.28086 11.8477L5.03086 9.59766C4.70039 9.26719 4.70039 8.73281 5.03086 8.40586C5.36133 8.07891 5.8957 8.07539 6.22266 8.40586L7.875 10.0582L11.7773 6.15234C12.1078 5.82188 12.6422 5.82188 12.9691 6.15234C13.2961 6.48281 13.2996 7.01719 12.9691 7.34414L12.9727 7.34766Z\" fill=\"#437453\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_813_3325\">\n                            <rect width=\"18\" height=\"18\" fill=\"white\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                                        \n                  \n                </div>\n                            \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">24/7 Protection</p>  \n                                                    \n            </div>\n            <div class=\"comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                    \n                      \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 15\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_408_5968)\">\n                          <path d=\"M7 1.8125C8.50842 1.8125 9.95506 2.41172 11.0217 3.47833C12.0883 4.54494 12.6875 5.99158 12.6875 7.5C12.6875 9.00842 12.0883 10.4551 11.0217 11.5217C9.95506 12.5883 8.50842 13.1875 7 13.1875C5.49158 13.1875 4.04494 12.5883 2.97833 11.5217C1.91172 10.4551 1.3125 9.00842 1.3125 7.5C1.3125 5.99158 1.91172 4.54494 2.97833 3.47833C4.04494 2.41172 5.49158 1.8125 7 1.8125ZM7 14.5C8.85652 14.5 10.637 13.7625 11.9497 12.4497C13.2625 11.137 14 9.35652 14 7.5C14 5.64348 13.2625 3.86301 11.9497 2.55025C10.637 1.2375 8.85652 0.5 7 0.5C5.14348 0.5 3.36301 1.2375 2.05025 2.55025C0.737498 3.86301 0 5.64348 0 7.5C0 9.35652 0.737498 11.137 2.05025 12.4497C3.36301 13.7625 5.14348 14.5 7 14.5ZM4.78516 5.28516C4.52812 5.54219 4.52812 5.95781 4.78516 6.21211L6.07031 7.49727L4.78516 8.78242C4.52812 9.03945 4.52812 9.45508 4.78516 9.70937C5.04219 9.96367 5.45781 9.96641 5.71211 9.70937L6.99727 8.42422L8.28242 9.70937C8.53945 9.96641 8.95508 9.96641 9.20937 9.70937C9.46367 9.45234 9.46641 9.03672 9.20937 8.78242L7.92422 7.49727L9.20937 6.21211C9.46641 5.95508 9.46641 5.53945 9.20937 5.28516C8.95234 5.03086 8.53672 5.02812 8.28242 5.28516L6.99727 6.57031L5.71211 5.28516C5.45508 5.02812 5.03945 5.02812 4.78516 5.28516Z\" fill=\"#f56b6b\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_408_5968\">\n                            <rect width=\"14\" height=\"14\" fill=\"white\" transform=\"translate(0 0.5)\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                    \n                  \n                </div>\n                   \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Temporary Fix</p>         \n                                                   \n            </div>\n          </div>\n        \n          <div class=\"comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n            <div class=\"comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                  \n                    \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_813_3325)\">\n                          <path d=\"M9 18C11.3869 18 13.6761 17.0518 15.364 15.364C17.0518 13.6761 18 11.3869 18 9C18 6.61305 17.0518 4.32387 15.364 2.63604C13.6761 0.948212 11.3869 0 9 0C6.61305 0 4.32387 0.948212 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM12.9727 7.34766L8.47266 11.8477C8.14219 12.1781 7.60781 12.1781 7.28086 11.8477L5.03086 9.59766C4.70039 9.26719 4.70039 8.73281 5.03086 8.40586C5.36133 8.07891 5.8957 8.07539 6.22266 8.40586L7.875 10.0582L11.7773 6.15234C12.1078 5.82188 12.6422 5.82188 12.9691 6.15234C13.2961 6.48281 13.2996 7.01719 12.9691 7.34414L12.9727 7.34766Z\" fill=\"#437453\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_813_3325\">\n                            <rect width=\"18\" height=\"18\" fill=\"white\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                                        \n                  \n                </div>\n                            \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Clean Ingredients</p>  \n                                                    \n            </div>\n            <div class=\"comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                    \n                      \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 15\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_408_5968)\">\n                          <path d=\"M7 1.8125C8.50842 1.8125 9.95506 2.41172 11.0217 3.47833C12.0883 4.54494 12.6875 5.99158 12.6875 7.5C12.6875 9.00842 12.0883 10.4551 11.0217 11.5217C9.95506 12.5883 8.50842 13.1875 7 13.1875C5.49158 13.1875 4.04494 12.5883 2.97833 11.5217C1.91172 10.4551 1.3125 9.00842 1.3125 7.5C1.3125 5.99158 1.91172 4.54494 2.97833 3.47833C4.04494 2.41172 5.49158 1.8125 7 1.8125ZM7 14.5C8.85652 14.5 10.637 13.7625 11.9497 12.4497C13.2625 11.137 14 9.35652 14 7.5C14 5.64348 13.2625 3.86301 11.9497 2.55025C10.637 1.2375 8.85652 0.5 7 0.5C5.14348 0.5 3.36301 1.2375 2.05025 2.55025C0.737498 3.86301 0 5.64348 0 7.5C0 9.35652 0.737498 11.137 2.05025 12.4497C3.36301 13.7625 5.14348 14.5 7 14.5ZM4.78516 5.28516C4.52812 5.54219 4.52812 5.95781 4.78516 6.21211L6.07031 7.49727L4.78516 8.78242C4.52812 9.03945 4.52812 9.45508 4.78516 9.70937C5.04219 9.96367 5.45781 9.96641 5.71211 9.70937L6.99727 8.42422L8.28242 9.70937C8.53945 9.96641 8.95508 9.96641 9.20937 9.70937C9.46367 9.45234 9.46641 9.03672 9.20937 8.78242L7.92422 7.49727L9.20937 6.21211C9.46641 5.95508 9.46641 5.53945 9.20937 5.28516C8.95234 5.03086 8.53672 5.02812 8.28242 5.28516L6.99727 6.57031L5.71211 5.28516C5.45508 5.02812 5.03945 5.02812 4.78516 5.28516Z\" fill=\"#f56b6b\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_408_5968\">\n                            <rect width=\"14\" height=\"14\" fill=\"white\" transform=\"translate(0 0.5)\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                    \n                  \n                </div>\n                   \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Harsh Chemicals</p>         \n                                                   \n            </div>\n          </div>\n        \n          <div class=\"comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n            <div class=\"comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                  \n                    \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_813_3325)\">\n                          <path d=\"M9 18C11.3869 18 13.6761 17.0518 15.364 15.364C17.0518 13.6761 18 11.3869 18 9C18 6.61305 17.0518 4.32387 15.364 2.63604C13.6761 0.948212 11.3869 0 9 0C6.61305 0 4.32387 0.948212 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM12.9727 7.34766L8.47266 11.8477C8.14219 12.1781 7.60781 12.1781 7.28086 11.8477L5.03086 9.59766C4.70039 9.26719 4.70039 8.73281 5.03086 8.40586C5.36133 8.07891 5.8957 8.07539 6.22266 8.40586L7.875 10.0582L11.7773 6.15234C12.1078 5.82188 12.6422 5.82188 12.9691 6.15234C13.2961 6.48281 13.2996 7.01719 12.9691 7.34414L12.9727 7.34766Z\" fill=\"#437453\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_813_3325\">\n                            <rect width=\"18\" height=\"18\" fill=\"white\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                                        \n                  \n                </div>\n                            \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Natural Freshness</p>  \n                                                    \n            </div>\n            <div class=\"comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                    \n                      \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 15\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_408_5968)\">\n                          <path d=\"M7 1.8125C8.50842 1.8125 9.95506 2.41172 11.0217 3.47833C12.0883 4.54494 12.6875 5.99158 12.6875 7.5C12.6875 9.00842 12.0883 10.4551 11.0217 11.5217C9.95506 12.5883 8.50842 13.1875 7 13.1875C5.49158 13.1875 4.04494 12.5883 2.97833 11.5217C1.91172 10.4551 1.3125 9.00842 1.3125 7.5C1.3125 5.99158 1.91172 4.54494 2.97833 3.47833C4.04494 2.41172 5.49158 1.8125 7 1.8125ZM7 14.5C8.85652 14.5 10.637 13.7625 11.9497 12.4497C13.2625 11.137 14 9.35652 14 7.5C14 5.64348 13.2625 3.86301 11.9497 2.55025C10.637 1.2375 8.85652 0.5 7 0.5C5.14348 0.5 3.36301 1.2375 2.05025 2.55025C0.737498 3.86301 0 5.64348 0 7.5C0 9.35652 0.737498 11.137 2.05025 12.4497C3.36301 13.7625 5.14348 14.5 7 14.5ZM4.78516 5.28516C4.52812 5.54219 4.52812 5.95781 4.78516 6.21211L6.07031 7.49727L4.78516 8.78242C4.52812 9.03945 4.52812 9.45508 4.78516 9.70937C5.04219 9.96367 5.45781 9.96641 5.71211 9.70937L6.99727 8.42422L8.28242 9.70937C8.53945 9.96641 8.95508 9.96641 9.20937 9.70937C9.46367 9.45234 9.46641 9.03672 9.20937 8.78242L7.92422 7.49727L9.20937 6.21211C9.46641 5.95508 9.46641 5.53945 9.20937 5.28516C8.95234 5.03086 8.53672 5.02812 8.28242 5.28516L6.99727 6.57031L5.71211 5.28516C5.45508 5.02812 5.03945 5.02812 4.78516 5.28516Z\" fill=\"#f56b6b\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_408_5968\">\n                            <rect width=\"14\" height=\"14\" fill=\"white\" transform=\"translate(0 0.5)\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                    \n                  \n                </div>\n                   \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Fake Fragrence</p>         \n                                                   \n            </div>\n          </div>\n        \n          <div class=\"comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n            <div class=\"comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                  \n                    \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_813_3325)\">\n                          <path d=\"M9 18C11.3869 18 13.6761 17.0518 15.364 15.364C17.0518 13.6761 18 11.3869 18 9C18 6.61305 17.0518 4.32387 15.364 2.63604C13.6761 0.948212 11.3869 0 9 0C6.61305 0 4.32387 0.948212 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM12.9727 7.34766L8.47266 11.8477C8.14219 12.1781 7.60781 12.1781 7.28086 11.8477L5.03086 9.59766C4.70039 9.26719 4.70039 8.73281 5.03086 8.40586C5.36133 8.07891 5.8957 8.07539 6.22266 8.40586L7.875 10.0582L11.7773 6.15234C12.1078 5.82188 12.6422 5.82188 12.9691 6.15234C13.2961 6.48281 13.2996 7.01719 12.9691 7.34414L12.9727 7.34766Z\" fill=\"#437453\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_813_3325\">\n                            <rect width=\"18\" height=\"18\" fill=\"white\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                                        \n                  \n                </div>\n                            \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Proven Results</p>  \n                                                    \n            </div>\n            <div class=\"comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                    \n                      \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 15\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_408_5968)\">\n                          <path d=\"M7 1.8125C8.50842 1.8125 9.95506 2.41172 11.0217 3.47833C12.0883 4.54494 12.6875 5.99158 12.6875 7.5C12.6875 9.00842 12.0883 10.4551 11.0217 11.5217C9.95506 12.5883 8.50842 13.1875 7 13.1875C5.49158 13.1875 4.04494 12.5883 2.97833 11.5217C1.91172 10.4551 1.3125 9.00842 1.3125 7.5C1.3125 5.99158 1.91172 4.54494 2.97833 3.47833C4.04494 2.41172 5.49158 1.8125 7 1.8125ZM7 14.5C8.85652 14.5 10.637 13.7625 11.9497 12.4497C13.2625 11.137 14 9.35652 14 7.5C14 5.64348 13.2625 3.86301 11.9497 2.55025C10.637 1.2375 8.85652 0.5 7 0.5C5.14348 0.5 3.36301 1.2375 2.05025 2.55025C0.737498 3.86301 0 5.64348 0 7.5C0 9.35652 0.737498 11.137 2.05025 12.4497C3.36301 13.7625 5.14348 14.5 7 14.5ZM4.78516 5.28516C4.52812 5.54219 4.52812 5.95781 4.78516 6.21211L6.07031 7.49727L4.78516 8.78242C4.52812 9.03945 4.52812 9.45508 4.78516 9.70937C5.04219 9.96367 5.45781 9.96641 5.71211 9.70937L6.99727 8.42422L8.28242 9.70937C8.53945 9.96641 8.95508 9.96641 9.20937 9.70937C9.46367 9.45234 9.46641 9.03672 9.20937 8.78242L7.92422 7.49727L9.20937 6.21211C9.46641 5.95508 9.46641 5.53945 9.20937 5.28516C8.95234 5.03086 8.53672 5.02812 8.28242 5.28516L6.99727 6.57031L5.71211 5.28516C5.45508 5.02812 5.03945 5.02812 4.78516 5.28516Z\" fill=\"#f56b6b\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_408_5968\">\n                            <rect width=\"14\" height=\"14\" fill=\"white\" transform=\"translate(0 0.5)\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                    \n                  \n                </div>\n                   \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Mixed Reviews</p>         \n                                                   \n            </div>\n          </div>\n        \n          <div class=\"comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n            <div class=\"comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                  \n                    \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_813_3325)\">\n                          <path d=\"M9 18C11.3869 18 13.6761 17.0518 15.364 15.364C17.0518 13.6761 18 11.3869 18 9C18 6.61305 17.0518 4.32387 15.364 2.63604C13.6761 0.948212 11.3869 0 9 0C6.61305 0 4.32387 0.948212 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM12.9727 7.34766L8.47266 11.8477C8.14219 12.1781 7.60781 12.1781 7.28086 11.8477L5.03086 9.59766C4.70039 9.26719 4.70039 8.73281 5.03086 8.40586C5.36133 8.07891 5.8957 8.07539 6.22266 8.40586L7.875 10.0582L11.7773 6.15234C12.1078 5.82188 12.6422 5.82188 12.9691 6.15234C13.2961 6.48281 13.2996 7.01719 12.9691 7.34414L12.9727 7.34766Z\" fill=\"#437453\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_813_3325\">\n                            <rect width=\"18\" height=\"18\" fill=\"white\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                                        \n                  \n                </div>\n                            \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Risk-Free Choice</p>  \n                                                    \n            </div>\n            <div class=\"comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                    \n                      \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 15\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_408_5968)\">\n                          <path d=\"M7 1.8125C8.50842 1.8125 9.95506 2.41172 11.0217 3.47833C12.0883 4.54494 12.6875 5.99158 12.6875 7.5C12.6875 9.00842 12.0883 10.4551 11.0217 11.5217C9.95506 12.5883 8.50842 13.1875 7 13.1875C5.49158 13.1875 4.04494 12.5883 2.97833 11.5217C1.91172 10.4551 1.3125 9.00842 1.3125 7.5C1.3125 5.99158 1.91172 4.54494 2.97833 3.47833C4.04494 2.41172 5.49158 1.8125 7 1.8125ZM7 14.5C8.85652 14.5 10.637 13.7625 11.9497 12.4497C13.2625 11.137 14 9.35652 14 7.5C14 5.64348 13.2625 3.86301 11.9497 2.55025C10.637 1.2375 8.85652 0.5 7 0.5C5.14348 0.5 3.36301 1.2375 2.05025 2.55025C0.737498 3.86301 0 5.64348 0 7.5C0 9.35652 0.737498 11.137 2.05025 12.4497C3.36301 13.7625 5.14348 14.5 7 14.5ZM4.78516 5.28516C4.52812 5.54219 4.52812 5.95781 4.78516 6.21211L6.07031 7.49727L4.78516 8.78242C4.52812 9.03945 4.52812 9.45508 4.78516 9.70937C5.04219 9.96367 5.45781 9.96641 5.71211 9.70937L6.99727 8.42422L8.28242 9.70937C8.53945 9.96641 8.95508 9.96641 9.20937 9.70937C9.46367 9.45234 9.46641 9.03672 9.20937 8.78242L7.92422 7.49727L9.20937 6.21211C9.46641 5.95508 9.46641 5.53945 9.20937 5.28516C8.95234 5.03086 8.53672 5.02812 8.28242 5.28516L6.99727 6.57031L5.71211 5.28516C5.45508 5.02812 5.03945 5.02812 4.78516 5.28516Z\" fill=\"#f56b6b\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_408_5968\">\n                            <rect width=\"14\" height=\"14\" fill=\"white\" transform=\"translate(0 0.5)\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                    \n                  \n                </div>\n                   \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">No Guarantees</p>         \n                                                   \n            </div>\n          </div>\n        \n      </div>\n      <div class=\"comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n        \n          <img src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/FBG_D12_500x.png?v=1775570519\" alt=\"\" loading=\"lazy\">\n          \n      </div>\n    </div>\n    <div class=\"comparison-button-wrapper-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n      \n    </div>      \n  </div>\n</div>",
+        "color_scheme": "background-1",
+        "padding_top": 28,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_ntngeq": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_3Qzmtb": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Mission:",
+            "heading_size": "h2"
+          }
+        },
+        "text_D8zgMD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Feminine health is essential and shouldn’t feel like a constant battle. You deserve to feel fresh, balanced, and confident every single day.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_3Qzmtb",
+        "text_D8zgMD"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/FBG_D13.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "section_color_scheme": "background-1",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
+        "padding_top": 20,
+        "padding_bottom": 0,
+        "custom_colors_background": "#2e2a39",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#ffffff",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
+      }
+    },
+    "image_with_text_Qenpci": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_R9zy8m": {
+          "type": "heading",
+          "settings": {
+            "heading": "Balance from Within",
+            "heading_size": "h2"
+          }
+        },
+        "text_dUmymB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>When your pH is off, so is everything else, odor, irritation, and discomfort take over. It’s not your fault; your body needs real support from within, not another product that just hides the symptoms</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_R9zy8m",
+        "text_dUmymB"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/FBG_D14.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "section_color_scheme": "background-1",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
+        "padding_top": 12,
+        "padding_bottom": 0,
+        "custom_colors_background": "#2e2a39",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#ffffff",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
+      }
+    },
+    "image_with_text_npJird": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_JHEPyq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Take Back Control",
+            "heading_size": "h2"
+          }
+        },
+        "caption_WX6RQr": {
+          "type": "caption",
+          "settings": {
+            "caption": "Designed By Women For Women",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_imReDD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our gummies targets the root cause with probiotics and nutrients to restore balance and support healthy vaginal flora. Say goodbye to odor, discomfort, and overthinking. Hello to fresh, clean confidence every day.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JHEPyq",
+        "caption_WX6RQr",
+        "text_imReDD"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/FBG_D15.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "section_color_scheme": "background-1",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
+        "padding_top": 12,
+        "padding_bottom": 0,
+        "custom_colors_background": "#2e2a39",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#ffffff",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
+      }
+    },
+    "17595222578c3ad44a": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_YYTB8c": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_YYTB8c"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "custom_liquid_Y4cerx": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\n.jdgm-histogram__row[data-rating=\"5\"] .jdgm-histogram__frequency {\n  white-space: nowrap;\n}\n\n.jdgm-histogram__row[data-rating=\"5\"] .jdgm-histogram__frequency::before {\n  content: \"31\"; /* espace insécable */\n  display: inline;     /* au cas où le thème le met en block */\n  margin-right: 0;     /* optionnel */\n  vertical-align: baseline;\n}\n</style>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "horizontal_ticker_BcFAgk",
+    "main",
+    "related-products",
+    "testimonials_fBxg3h",
+    "collapsible_content_8CXx74",
+    "image_with_text_DGmLCR",
+    "rich_text_RnDmYP",
+    "multicolumn_LfLk4w",
+    "rich_text_iRTki4",
+    "custom_liquid_mjnqK3",
+    "multicolumn_LbKNwE",
+    "image_slider_BRn9wN",
+    "testimonials_JaXADr",
+    "custom_liquid_HTctrP",
+    "image_with_text_ntngeq",
+    "image_with_text_Qenpci",
+    "image_with_text_npJird",
+    "17595222578c3ad44a",
+    "custom_liquid_Y4cerx"
+  ]
+}

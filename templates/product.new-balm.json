@@ -1,0 +1,923 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "text_tibK9R": {
+          "type": "text",
+          "settings": {
+            "text": "<strong>KOREAN SKINCARE</strong>",
+            "text_style": "uppercase",
+            "margin_top": 6,
+            "margin_bottom": 3
+          }
+        },
+        "title": {
+          "type": "title",
+          "disabled": true,
+          "settings": {
+            "text_size": "h2",
+            "title_alignment": "left",
+            "uppercase_title": false,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "custom_liquid_76agAE": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"product__title\" style=\"--margin-top: 0.5rem;--margin-bottom: 1rem;\">\n                <h1 class=\"h2\">The “Filler In A Stick” Women Are Using Instead of Injections</h1>\n</div>"
+          }
+        },
+        "judge_me_reviews_preview_badge_qmPRCH": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "rating_stars_eT6Tpw": {
+          "type": "rating_stars",
+          "disabled": true,
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#007f4e",
+            "bg_stars_style": "full",
+            "bg_star_color": "#ececec",
+            "label": "4.8 | Based on<strong> 15,356 Users</strong>",
+            "size": 15,
+            "alignment": "flex-start",
+            "margin_top": 9,
+            "margin_bottom": 9,
+            "scroll_id": "#judgeme_product_reviews"
+          }
+        },
+        "text_LetppV": {
+          "type": "text",
+          "settings": {
+            "text": "Restore lost volume in your under-eyes, lips, and smile lines in just 2 weeks, without needles, downtime, or expensive clinic visits.",
+            "text_style": "body",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "icon_with_text_Wie6Vw": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_size": "body",
+            "icon_1": "check_mark",
+            "image_1": "shopify://shop_images/check_circle_24dp_000000.svg",
+            "heading_1": "Look instantly more rested and less “hollow”",
+            "highlight_1": false,
+            "icon_2": "check_mark",
+            "image_2": "shopify://shop_images/check_circle_24dp_000000.svg",
+            "heading_2": "Visibly plumper skin where volume has faded",
+            "highlight_2": false,
+            "icon_3": "check_mark",
+            "image_3": "shopify://shop_images/check_circle_24dp_000000.svg",
+            "heading_3": "Smooth fine lines without heavy makeup",
+            "highlight_3": false,
+            "margin_top": 18,
+            "margin_bottom": 0
+          }
+        },
+        "icon_with_text_h4fTzQ": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_size": "body",
+            "icon_1": "check_mark",
+            "image_1": "shopify://shop_images/check_circle_24dp_000000.svg",
+            "heading_1": "The glow and fullness you had in your 20s, back",
+            "highlight_1": false,
+            "icon_2": "none",
+            "heading_2": "",
+            "highlight_2": false,
+            "icon_3": "none",
+            "heading_3": "",
+            "highlight_3": false,
+            "margin_top": 0,
+            "margin_bottom": 18
+          }
+        },
+        "custom_liquid_BUcUHP": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"bsq-badge\">\n                  <div class=\"bsq-badge-content\">\n                    <p class=\"bsq-badge-text\">\n                      Beware of fakes - <span class=\"green-text\">Bellora™</span> Uses\n                          authentic natural ingredients\n                    </p>\n                  </div>\n                </div>\n<style>\n                  .bsq-badge {\n                    margin-top: 15px;\n                    margin-bottom: 5px;\n                  }\n                  .bsq-badge-content {\n                    background: #ffeaae;\n                    padding: 10px;\n                    border-radius: 5px;\n                    border: 1px dashed #000000;\n                  }\n                  .bsq-badge-text {\n                    margin: 0;\n                    font-weight: 600;\n                    line-height: 22px;\n                    letter-spacing: 0;\n                    text-align: center;\n                    text-transform: capitalize;\n                    color: #000000;\n                  }\n                  .bsq-badge-text .green-text {\n                    color: #007f4e;\n                    font-weight: 500;\n                  }\n                  @media (max-width: 1330.98px) {\n                    .bsq-badge-content {\n                      padding: 8px 19px 7px;\n                    }\n                    .bsq-badge-content {\n                      width: -webkit-fit-content;\n                      width: -moz-fit-content;\n                      width: fit-content;\n                    }\n                    .bsq-badge-text {\n                      text-align: left;\n                    }\n                  }\n                \n                  @media (max-width: 767px) {\n                    .bsq-badge {\n                      margin-right: 6px;\n                    }\n                  }\n                </style>"
+          }
+        },
+        "custom_liquid_rLxYrM": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n    /* Urgency text css */\n    .sell-out-bar {\n        margin-top: 20px;\n    }\n    .sell-out-bar p {\n        margin: 0;\n    }\n    .sell-title {\n        font-weight: 600;\n        font-size: 17px;\n        line-height: 100%;\n        letter-spacing: 0;\n        text-transform: capitalize;\n        color: #000000;\n    }\n    .red-text {\n        color: #C60000;\n    }\n    .sell-text {\n        font-weight: 400;\n        font-size: 15px;\n        line-height: 18px;\n        letter-spacing: 0;\n        color: #000000;\n        margin-top: 5px !important;\n        margin-bottom: 7px !important;\n        padding-right: 2px;\n    }\n    .variant__countdown--in:before {\n        opacity: .2;\n        animation: pulseOut 2.5s linear;\n        animation-iteration-count: infinite;\n    }\n    .variant__countdown--in:after {\n        opacity: 1;\n    }\n\n    .product__block .variant__countdown--in:after, .product__block .variant__countdown--in:before {\n        background-color: #C60000;\n        top: 4px;\n        content: \"\";\n        display: block;\n        position: absolute;\n        left: 0;\n        width: 8px;\n        height: 8px;\n        border-radius: 50%;\n    }\n    .variant__countdown--in, .variant__countdown--low, .variant__countdown--out, .variant__countdown--unavailable {\n        padding-left: 16px;\n        position: relative;\n    }\n\n    @keyframes pulseOut {\n      0% {\n        transform: scale(0);\n        opacity: 0;\n      }\n      69% {\n        transform: scale(0);\n        opacity: 0;\n      }\n      70% {\n        transform: scale(1);\n        opacity: 0.2;\n      }\n      100% {\n        transform: scale(4);\n        opacity: 0;\n      }\n    }\n    @media (max-width: 767px) {\n        .product__block .variant__countdown--in {\n            margin-left: 7px;\n        }\n    }\n</style>\n<div class=\"sell-out-bar product__block\" style=\"display: block;\">\n  <div class=\"variant__countdown sell-out-bar-content count-is-in\">\n      <p class=\"sell-title variant__countdown--in\">Sell out Risk : <span class=\"red-text\">High</span></p>\n      <p class=\"sell-text\">This product is currently being purchased by many users. Based on the sales volume from the past 6 hours, this product is <span style=\"font-weight: 600\">likely to sell out today</span> </p>\n  </div>\n</div>\n<script>\n    document.addEventListener(\"DOMContentLoaded\", function () {\n      const sellOutBar = document.querySelector(\".sell-out-bar\");\n      const hasSeenBar = localStorage.getItem(\"hasSeenSellOutBar\");\n      if (!hasSeenBar) {\n        sellOutBar.style.display = \"block\";\n          localStorage.setItem(\"hasSeenSellOutBar\", \"true\");\n      } else {\n        sellOutBar.style.display = \"none\";\n      }\n    });\n</script>"
+          }
+        },
+        "price": {
+          "type": "price",
+          "disabled": true,
+          "settings": {
+            "layout": "price_first",
+            "price_color": "accent-1",
+            "compare_price_color": "text",
+            "hide_sale_badge": false,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "quantity_selector_yyhHqB": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {
+            "enable_quantity_discounts": true,
+            "headline": "",
+            "preselected": "option_1",
+            "display_badge": "option_2",
+            "badge_text": "Most Popular",
+            "badge_full_width": true,
+            "enable_variant_selectors": false,
+            "enable_variant_selectors_on_quantity_of_1": false,
+            "update_prices": false,
+            "skip_unavailable": false,
+            "color_scheme": "custom-qtyb-c",
+            "custom_color": "#2b4629",
+            "option_1_quantity": 1,
+            "option_1_sold_out": false,
+            "option_1_label": "",
+            "option_1_benefit": "",
+            "option_1_caption": "1 Month Supply",
+            "option_1_percentage_off_text": "0",
+            "option_1_fixed_amount_off": "0",
+            "option_1_compare_price": "compare_price",
+            "option_2_quantity": 3,
+            "option_2_sold_out": false,
+            "option_2_label": "Buy 2, Get 1 Free",
+            "option_2_benefit": "Only 2 Left",
+            "option_2_caption": "3 Months Supply",
+            "option_2_percentage_off_text": "33.3333",
+            "option_2_fixed_amount_off": "",
+            "option_2_compare_price": "compare_price",
+            "option_3_quantity": 6,
+            "option_3_sold_out": true,
+            "option_3_label": "Buy 3, Get 3 Free",
+            "option_3_benefit": "",
+            "option_3_caption": "6 Months Supply",
+            "option_3_percentage_off_text": "50",
+            "option_3_fixed_amount_off": "",
+            "option_3_compare_price": "compare_price",
+            "option_4_quantity": 0,
+            "option_4_sold_out": false,
+            "option_4_label": "",
+            "option_4_benefit": "",
+            "option_4_caption": "You save [amount_saved]",
+            "option_4_percentage_off_text": "0",
+            "option_4_fixed_amount_off": "0",
+            "option_4_compare_price": "compare_price",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "kaching_bundles_app_block_pVDELM": {
+          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
+          "settings": {
+            "product": "{{product}}",
+            "manual_deal_block_id": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "skip_cart": false,
+            "display_price": false,
+            "uppercase_text": true,
+            "enable_custom_color": false,
+            "custom_color": "#ddbea9",
+            "margin_top": 24,
+            "margin_bottom": 24
+          }
+        },
+        "custom_liquid_4W99Rr": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  .badge-bar {\n    margin-top: 6px;\n    padding: 12px 0;\n    border-top: 1px solid #e2e2e2;\n    display: flex;\n    justify-content: space-between;\n    text-align: center;\n    font-family: inherit;\n  }\n\n  .badge-bar .item {\n    flex: 1;\n    font-size: 13px;\n    font-weight: 500;\n    line-height: 1.4;\n  }\n\n  .badge-bar .item img {\n    width: 24px;\n    height: 24px;\n    margin: 0 auto 2px;\n    display: block;\n  }\n\n  .badge-bar .middle {\n    border-right: 1px solid #e2e2e2;\n    padding-right: 10px;\n  }\n\n  @media screen and (max-width: 500px) {\n    .badge-bar {\n      gap: 4px;\n    }\n\n    .badge-bar .item p {\n      font-size: 12px;\n    }\n\n    .badge-bar .item img {\n      width: 22px;\n      height: 22px;\n    }\n  }\n</style>\n<div class=\"badge-bar\">\n\n  <div class=\"item middle\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0726/0880/9176/files/2_28709a0b-acc7-44de-a7ad-2d12a837a27e.svg?v=1755132467\" alt=\"Happy Customers Icon\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0726/0880/9176/files/2_28709a0b-acc7-44de-a7ad-2d12a837a27e.svg?v=1755132467\" data-srcset=\"\" srcset=\"\">\n    <p>4-7 Day Delivery</p>\n  </div>\n\n  <div class=\"item\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0621/4493/8086/files/money_back_customer.png?v=1753895684\" alt=\"Money Back Icon\" class=\"lazyShow\" data-src=\"https://cdn.shopify.com/s/files/1/0621/4493/8086/files/money_back_customer.png?v=1753895684\" data-srcset=\"\" srcset=\"\">\n    <p>30 Day Money<br>Back Guarantee</p>\n  </div>\n</div>"
+          }
+        },
+        "tp_reviews_8xGj9X": {
+          "type": "tp-reviews",
+          "settings": {
+            "trust_score_label": "Excellent",
+            "rating_value": "4.8",
+            "reviews_count": "9,101",
+            "filter_label": "Showing our 5 star reviews",
+            "r1_title": "",
+            "r1_text": "<p>\"I've been a licensed esthetician for 12 years and I'm shocked this works as well as it does. The volume improvement I'm seeing on my clients rivals what I used to only see with in-office treatments. This is the real deal.\"</p>",
+            "r1_author": "Lisa Chen, Licensed Esthetician",
+            "r1_date": "3 days ago",
+            "r2_title": "",
+            "r2_text": "<p>\"I'm not a skincare person at all, but this is so easy. Twist, swipe, done. I use it every morning on my under-eyes before makeup and at night on my lips. Two weeks in and my husband asked if I got Botox. I didn't.\"</p>",
+            "r2_author": "Amanda R. | 41",
+            "r2_date": "5 days ago",
+            "r3_title": "",
+            "r3_text": "",
+            "r3_author": "",
+            "r3_date": "",
+            "r4_title": "",
+            "r4_text": "",
+            "r4_author": "",
+            "r4_date": "",
+            "r5_title": "",
+            "r5_text": "",
+            "r5_author": "",
+            "r5_date": "",
+            "padding_top": 0,
+            "padding_bottom": 12
+          }
+        },
+        "collapsible_tab_4Ndwbi": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & Delivery",
+            "heading_size": "medium",
+            "icon": "none",
+            "collapse_icon": "carret",
+            "display_top_border": true,
+            "open": false,
+            "content": "<p><strong>Shipping</strong><br/>Ships today if ordered before 4:30pm. Arrives in 3-5 days. Discreet packaging for your privacy.</p><p><strong>Returns</strong><br/>Shop with confidence! Try risk-free with our <strong>30-day money-back guarantee</strong>, no questions asked.</p>",
+            "page": "",
+            "margin_top": 15,
+            "margin_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "text_tibK9R",
+        "title",
+        "custom_liquid_76agAE",
+        "judge_me_reviews_preview_badge_qmPRCH",
+        "rating_stars_eT6Tpw",
+        "text_LetppV",
+        "icon_with_text_Wie6Vw",
+        "icon_with_text_h4fTzQ",
+        "custom_liquid_BUcUHP",
+        "custom_liquid_rLxYrM",
+        "price",
+        "quantity_selector_yyhHqB",
+        "kaching_bundles_app_block_pVDELM",
+        "buy_buttons",
+        "custom_liquid_4W99Rr",
+        "tp_reviews_8xGj9X",
+        "collapsible_tab_4Ndwbi"
+      ],
+      "custom_css": [
+        ".review-item {background-color: #f3f3f3; padding: 0.8rem 1.2rem 1rem; border-radius: 1.2rem;}",
+        "form.installment {margin-bottom: 1.5rem;}",
+        "p.product__text:not(.caption-with-letter-spacing) {font-size: 17px;}"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "display_variant_image_first": false,
+        "disable_prepend": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "hide_variants": false,
+        "desktop_thumbnails_count": 5,
+        "video_player": "play_btn",
+        "enable_video_looping": false,
+        "autoplay_videos_pause_btn": false,
+        "play_btn_color_scheme": "accent-1",
+        "mobile_thumbnails": "show",
+        "mobile_media_corner_radius": 0,
+        "mobile_spacing": false,
+        "mobile_preview_media": false,
+        "mobile_thumbnails_count": 4,
+        "mobile_pagination": "dots_under",
+        "hide_arrows": true,
+        "dots_color_scheme": "inverse",
+        "trust_badge_position": "top-right",
+        "trust_badge_size": "medium",
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_top": 36,
+        "desktop_padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 24
+      }
+    },
+    "logo_list_F6RTfi": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_LqpkUk": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/cosmo.svg",
+            "link": "",
+            "target_blank": false
+          }
+        },
+        "logo_njyXTT": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/allure.jpg",
+            "link": "",
+            "target_blank": false
+          }
+        },
+        "logo_yUk6g9": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Instyle.svg",
+            "link": "",
+            "target_blank": false
+          }
+        },
+        "logo_KDH8nY": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/ELLE.png",
+            "link": "",
+            "target_blank": false
+          }
+        }
+      },
+      "block_order": [
+        "logo_LqpkUk",
+        "logo_njyXTT",
+        "logo_yUk6g9",
+        "logo_KDH8nY"
+      ],
+      "custom_css": [
+        "h2.title {font-weight: 400;}"
+      ],
+      "name": "Featured on",
+      "settings": {
+        "title": "Raved About by Beauty & Skincare Experts",
+        "heading_size": "h2",
+        "gray_logos": false,
+        "color_scheme": "background-1",
+        "layout": "vertical",
+        "desktop_logo_height": 40,
+        "columns_mobile": 3,
+        "mobile_logo_height": 40,
+        "swipe_on_mobile": true,
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "show_dots": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#121212"
+      }
+    },
+    "testimonials_KFnNVN": {
+      "type": "testimonials",
+      "blocks": {
+        "column_wFygKW": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Lip-Old.jpg",
+            "title": "My Lips Look Like I Had Lip Filler",
+            "text": "<p>“I’m 49 and I’ve always had naturally thin lips that got worse with age. After about 2 weeks using this, my lips actually look fuller and more defined. Not overdone, just healthy and plump. A friend even asked if I’d had lip filler. I haven’t, this is the only thing I’ve changed.”</p>",
+            "author": "Jennifer S. - 49"
+          }
+        },
+        "column_xG7mLd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Eye-Old.jpg",
+            "title": "I Look Less Tired Without Doing Anything Drastic",
+            "text": "<p>“I’m 61 and had been considering under-eye filler for a while. I decided to try this first and honestly, I’m glad I did. My under-eyes look smoother and slightly fuller, and I don’t have that shadowy hollow anymore. It’s not dramatic overnight, but it builds naturally.”</p>",
+            "author": "Rachel K. - 61"
+          }
+        },
+        "column_PPhqr7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Eye-Young.jpg",
+            "title": "My Under-Eyes Don’t Look Hollow Anymore",
+            "text": "<p>“I’m 47 and my biggest concern was the hollowness under my eyes. After about 2-3 weeks, they look noticeably less sunken and I don’t look exhausted all the time. Concealer sits better and I’ve had people say I look more ‘rested’ lately.\"</p>",
+            "author": "Andrea L. - 47"
+          }
+        },
+        "column_NWdB4H": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Lip-old3.jpg",
+            "title": "Finally Got My Lip Definition Back",
+            "text": "<p>“I’m 58 and I’d lost that natural lip shape over the years. Lipstick would just disappear into lines. After two months with this balm, my lips look smoother, more defined, and slightly fuller again. It’s subtle but makes a big difference to my whole face.”</p>",
+            "author": "Mia R. - 58"
+          }
+        }
+      },
+      "block_order": [
+        "column_wFygKW",
+        "column_xG7mLd",
+        "column_PPhqr7",
+        "column_NWdB4H"
+      ],
+      "custom_css": [],
+      "name": "Testimonials",
+      "settings": {
+        "trust_preview": false,
+        "title": "Real Women, Real Volume, Real Fast",
+        "heading_size": "h1",
+        "text": "",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 2,
+        "slider_preview": true,
+        "column_alignment": "left",
+        "show_stars": true,
+        "stars_color": "#f96da3",
+        "show_quotes": false,
+        "quotes_color_scheme": "accent-2",
+        "background_style": "primary",
+        "color_scheme": "background-1",
+        "padding_top": 12,
+        "padding_bottom": 36,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39"
+      }
+    },
+    "image_with_text_njdGRc": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_N7zytE": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Ingredient Everyone Is Talking About",
+            "heading_size": "h2"
+          }
+        },
+        "text_xeVjCF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>This isn’t just another skincare trend.</p><p>This balm is powered by <strong>5% Volufiline</strong>, an ingredient originally used in body treatments to help create a fuller, more lifted look.</p><p>Now? Women are using it on their face to restore the volume they’ve lost over time.</p><p>Under-eyes that look less sunken.<br/><br/>Smile lines that look softer.<br/><br/>Lips that look naturally fuller.</p><p>No injections. No overfilled look. Just your face… but more lifted, more alive.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_N7zytE",
+        "text_xeVjCF"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/D1_b2ff59fe-8815-40c9-ae27-69518f1ff269.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "section_color_scheme": "background-1",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
+        "padding_top": 20,
+        "padding_bottom": 28,
+        "custom_colors_background": "#2e2a39",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#ffffff",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
+      }
+    },
+    "image_with_text_KUePGR": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_AR77Gg": {
+          "type": "heading",
+          "settings": {
+            "heading": "Look Less Tired, Even Without Makeup",
+            "heading_size": "h2"
+          }
+        },
+        "text_kqVJkD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Your under-eyes are the first place volume disappears.</p><p>This balm helps them look smoother, brighter, and less hollow. So you wake up looking refreshed, not exhausted.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_AR77Gg",
+        "text_kqVJkD"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/D1New.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "section_color_scheme": "background-1",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "custom_colors_background": "#2e2a39",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#ffffff",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
+      }
+    },
+    "image_with_text_VhbUmc": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_UTDNG6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Naturally Fuller Lips Without Filler",
+            "heading_size": "h2"
+          }
+        },
+        "text_Jaacgb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>No stinging gloss. No injections.</p><p>Just smoother lip lines and a visibly fuller look that builds over time, so your lips look soft, plump, and youthful again.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_UTDNG6",
+        "text_Jaacgb"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/D3b.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "section_color_scheme": "background-1",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "custom_colors_background": "#2e2a39",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#ffffff",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
+      }
+    },
+    "image_with_text_yjnDAK": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_6mVNAY": {
+          "type": "heading",
+          "settings": {
+            "heading": "Stop Trying to Hide It. Start Fixing It.",
+            "heading_size": "h1"
+          }
+        },
+        "text_LyWhxY": {
+          "type": "text",
+          "settings": {
+            "text": "<p>You’ve tried the eye creams.<br/>The serums. The concealers that crease by midday.<br/><br/>But nothing fixes the real issue, loss of volume.<br/><br/>That hollow, tired look under your eyes.<br/>The lines that make you look older than you feel.<br/>The lips that don’t look as full as they used to.<br/><br/>This is different.<br/><br/>In just 2 weeks, your skin starts to look fuller, smoother, and more alive.<br/><br/>You don’t need to hide behind makeup anymore.<br/>You just look… like you again.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6mVNAY",
+        "text_LyWhxY"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/D4new.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "section_color_scheme": "background-1",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "custom_colors_background": "#2e2a39",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#ffffff",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
+      }
+    },
+    "image_slider_iD8nXk": {
+      "type": "image-slider",
+      "blocks": {
+        "video_slide_jHRGx9": {
+          "type": "video_slide",
+          "settings": {
+            "video": "",
+            "loop": false,
+            "muted_autoplay": false,
+            "display_play_btn": true,
+            "btn_animation": false,
+            "btn_color_scheme": "accent-1",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "video_slide_KqgbFC": {
+          "type": "video_slide",
+          "settings": {
+            "video": "",
+            "loop": false,
+            "muted_autoplay": false,
+            "display_play_btn": true,
+            "btn_animation": false,
+            "btn_color_scheme": "accent-1",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "video_slide_KRgCYL": {
+          "type": "video_slide",
+          "settings": {
+            "video": "",
+            "loop": false,
+            "muted_autoplay": false,
+            "display_play_btn": true,
+            "btn_animation": false,
+            "btn_color_scheme": "accent-1",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        },
+        "video_slide_Ucak4E": {
+          "type": "video_slide",
+          "settings": {
+            "video": "",
+            "loop": false,
+            "muted_autoplay": false,
+            "display_play_btn": true,
+            "btn_animation": false,
+            "btn_color_scheme": "accent-1",
+            "description": "",
+            "desc_alignment": "center",
+            "desc_color_scheme": "background-2"
+          }
+        }
+      },
+      "block_order": [
+        "video_slide_jHRGx9",
+        "video_slide_KqgbFC",
+        "video_slide_KRgCYL",
+        "video_slide_Ucak4E"
+      ],
+      "name": "Image/Video Slider",
+      "settings": {
+        "title": "Tried and trusted by 150000+ people",
+        "heading_size": "h1",
+        "color_scheme": "background-1",
+        "border_radius": 0,
+        "direction": "horizontal",
+        "full_page": true,
+        "infinite": true,
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "center_mode": true,
+        "enable_fade": false,
+        "show_arrows": true,
+        "arrows_color_scheme": "inverse",
+        "show_dots": true,
+        "slides_desktop": 4,
+        "desktop_spacing": 28,
+        "slides_mobile": 1,
+        "mobile_spacing": 12,
+        "padding_top": 8,
+        "padding_bottom": 36,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#121212"
+      }
+    },
+    "custom_liquid_ypkjpe": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style data-shopify=\"\">\n  .section-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    border-top: solid #000000 0px;\n    border-bottom: solid #000000 0px;\n    margin-top: 0px;\n    margin-bottom: 0px;\n    margin-left: 0rem;\n    margin-right: 0rem;\n    border-radius: 0px;\n    overflow: hidden;\n  }\n  \n  .section-template--21490149982424__ss_comparison_table_10_FxtDAz-settings {\n    margin: 0 auto;\n    padding-top: 27px;\n    padding-bottom: 27px;\n    padding-left: 1.5rem;\n    padding-right: 1.5rem;\n  }\n\n  .comparison-heading-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    text-align: center;\n  }\n\n  .comparison-heading-template--21490149982424__ss_comparison_table_10_FxtDAz * {\n    margin: 0px;\n    font-size: 30px;\n    font-weight: 700;\n    color: #000000;\n    line-height: 90%;\n    text-transform: unset;\n  }\n\n  .comparison-body-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    display: flex;\n    align-items: center;\n    flex-wrap: wrap;\n    margin-top: 30px;\n    gap: 10px;\n    position: relative;\n  }\n\n  .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    position: absolute;\n    left: 50%;\n    top: 14%;\n    transform: translateX(-50%);    \n    width: 40px;\n    overflow: hidden;\n  }\n\n  .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz img,\n  .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz svg {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n\n  .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz svg circle {\n    fill: #000000;\n  }\n\n  .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz svg path {\n    fill: #ffffff;\n  }\n\n  .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    flex: 0 1 calc(50% - (10px / 2));\n    overflow: hidden;\n    border-radius: 10px;\n  }\n\n  .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz img,\n  .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz svg {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n\n  .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz svg {\n    background: #AFAFAF;\n  }\n\n  .comparison-table-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    flex: 1 1 auto;\n    order: 3;\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    gap: 6px;\n  }\n\n  .comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    display: flex;\n    gap: 5px;\n    width: 100%\n  }\n\n  .comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz,\n  .comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 10px;\n    background: #ffffff;\n    border: 1px solid #2b4629;\n    padding: 14px 14px;\n    border-radius: 0px;\n    width: 100%;\n  }\n\n  .comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    width: 14px;\n    height: 14px;\n    flex-shrink: 0;\n  }\n\n  .comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz img,\n  .comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz svg {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n\n  .comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    margin: 0px;\n    font-size: 12px;\n    color: #000000;\n    line-height: 130%;\n    text-transform: unset;\n    text-align: center;\n    text-decoration: none;\n  }\n\n  .comparison-button-wrapper-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n  }\n\n  .comparison-button-inner-template--21490149982424__ss_comparison_table_10_FxtDAz {\n    margin: 0px;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 10px;\n  }\n  \n  @media(min-width: 1024px) {\n\n    .section-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      margin-top: 0px;\n      margin-bottom: 0px;\n      margin-left: 0rem;\n      margin-right: 0rem;\n      border-radius: 0px;\n    }\n    \n    .section-template--21490149982424__ss_comparison_table_10_FxtDAz-settings {\n      padding: 0 5rem;\n      padding-top: 36px;\n      padding-bottom: 36px;\n      padding-left: 5rem;\n      padding-right: 5rem;\n    }\n\n    .comparison-heading-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      text-align: center;\n    }\n  \n    .comparison-heading-template--21490149982424__ss_comparison_table_10_FxtDAz * {\n      font-size: 36px;\n    }\n\n    .comparison-body-template--21490149982424__ss_comparison_table_10_FxtDAz {      \n      flex-wrap: nowrap;\n      gap: 16px;\n      margin-top: 30px;\n    }\n\n    .comparison-table-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      gap: 6px;\n    }\n\n    .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      flex: 0 1 360px;\n    }\n\n    .comparison-table-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      order: unset;\n    }\n\n    .comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz,\n    .comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      padding: 20px 20px;\n    }\n\n    .comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      width: 18px;\n      height: 18px;\n    }\n\n    .comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      font-size: 18px;\n    }\n    \n    .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      top: 50% !important;      \n      transform: translate(-50%, -50%);\n      width: 52px;\n    }\n\n    .comparison-button-wrapper-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      justify-content: center;\n    }\n\n  }</style>\n  <style>\n    .section-template--21490149982424__ss_comparison_table_10_FxtDAz-settings {\n      max-width: 1400px;\n    }\n  </style>\n\n\n  <style>\n    .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz {\n     aspect-ratio: 12/12; \n    }    \n    .comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz {\n      top: 14%;\n    }\n  </style>\n\n\n\n  <style>\n    @media(min-width: 1024px) {\n      .comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz {\n       aspect-ratio: 12/12; \n      }\n    }\n  </style>\n\n\n\n\n<div class=\"section-template--21490149982424__ss_comparison_table_10_FxtDAz comparison-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n  <div class=\"section-template--21490149982424__ss_comparison_table_10_FxtDAz-settings\">\n    \n      <div class=\"comparison-heading-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n        <h2><strong>Why This Works Better Than Spending $600 on Filler</strong></h2>\n      </div>\n    \n    <div class=\"comparison-body-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n      <div class=\"comparison-versus-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n        <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"73\" height=\"73\" viewBox=\"0 0 73 73\" fill=\"none\">\n          <g id=\"Group 11849\">\n          <circle id=\"Ellipse 5\" cx=\"36.5\" cy=\"36.5\" r=\"36.5\" fill=\"#131D18\"></circle>\n          <g id=\"VS\">\n          <path id=\"Vector\" d=\"M46.7948 34.4264C51.8466 34.8455 55.4204 35.8383 55.4204 39.39C55.4204 42.5667 52.4864 44.7287 46.883 44.7287C42.9121 44.7287 39.581 43.6477 37.1543 41.7064L39.5148 38.9267C41.3458 40.471 43.8828 41.3313 46.9712 41.3313C49.6185 41.3313 50.9421 40.846 50.9421 39.8312C50.9421 38.8385 49.7068 38.5076 46.53 38.2429C41.9414 37.8458 37.772 36.831 37.772 33.3895C37.772 30.0805 41.3458 28.2715 46.2432 28.2715C49.5523 28.2715 52.5967 29.0657 54.7145 30.5658L52.4423 33.3675C50.7215 32.1541 48.6478 31.6688 46.2432 31.6467C44.4343 31.6467 42.2503 31.9335 42.2503 33.0366C42.2503 34.0734 44.0372 34.2058 46.7948 34.4264Z\" fill=\"white\"></path>\n          <path id=\"Vector_2\" d=\"M17.5781 28.7793H22.4314L27.5274 39.8978L32.6014 28.7793H37.4106L29.8438 44.2217H25.1228L17.5781 28.7793Z\" fill=\"white\"></path>\n          </g>\n          </g>\n        </svg>\n      </div>\n      <div class=\"comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n        \n          <img src=\"https://maison-bellora.store/cdn/shop/files/1_500x.jpg?v=1776028809\" alt=\"\" loading=\"lazy\">\n          \n      </div>\n      <div class=\"comparison-table-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n        \n          <div class=\"comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n            <div class=\"comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                  \n                    \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_813_3325)\">\n                          <path d=\"M9 18C11.3869 18 13.6761 17.0518 15.364 15.364C17.0518 13.6761 18 11.3869 18 9C18 6.61305 17.0518 4.32387 15.364 2.63604C13.6761 0.948212 11.3869 0 9 0C6.61305 0 4.32387 0.948212 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM12.9727 7.34766L8.47266 11.8477C8.14219 12.1781 7.60781 12.1781 7.28086 11.8477L5.03086 9.59766C4.70039 9.26719 4.70039 8.73281 5.03086 8.40586C5.36133 8.07891 5.8957 8.07539 6.22266 8.40586L7.875 10.0582L11.7773 6.15234C12.1078 5.82188 12.6422 5.82188 12.9691 6.15234C13.2961 6.48281 13.2996 7.01719 12.9691 7.34414L12.9727 7.34766Z\" fill=\"#437453\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_813_3325\">\n                            <rect width=\"18\" height=\"18\" fill=\"white\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                                        \n                  \n                </div>\n                            \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Visible Volume, No Needles</p>  \n                                                    \n            </div>\n            <div class=\"comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                    \n                      \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 15\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_408_5968)\">\n                          <path d=\"M7 1.8125C8.50842 1.8125 9.95506 2.41172 11.0217 3.47833C12.0883 4.54494 12.6875 5.99158 12.6875 7.5C12.6875 9.00842 12.0883 10.4551 11.0217 11.5217C9.95506 12.5883 8.50842 13.1875 7 13.1875C5.49158 13.1875 4.04494 12.5883 2.97833 11.5217C1.91172 10.4551 1.3125 9.00842 1.3125 7.5C1.3125 5.99158 1.91172 4.54494 2.97833 3.47833C4.04494 2.41172 5.49158 1.8125 7 1.8125ZM7 14.5C8.85652 14.5 10.637 13.7625 11.9497 12.4497C13.2625 11.137 14 9.35652 14 7.5C14 5.64348 13.2625 3.86301 11.9497 2.55025C10.637 1.2375 8.85652 0.5 7 0.5C5.14348 0.5 3.36301 1.2375 2.05025 2.55025C0.737498 3.86301 0 5.64348 0 7.5C0 9.35652 0.737498 11.137 2.05025 12.4497C3.36301 13.7625 5.14348 14.5 7 14.5ZM4.78516 5.28516C4.52812 5.54219 4.52812 5.95781 4.78516 6.21211L6.07031 7.49727L4.78516 8.78242C4.52812 9.03945 4.52812 9.45508 4.78516 9.70937C5.04219 9.96367 5.45781 9.96641 5.71211 9.70937L6.99727 8.42422L8.28242 9.70937C8.53945 9.96641 8.95508 9.96641 9.20937 9.70937C9.46367 9.45234 9.46641 9.03672 9.20937 8.78242L7.92422 7.49727L9.20937 6.21211C9.46641 5.95508 9.46641 5.53945 9.20937 5.28516C8.95234 5.03086 8.53672 5.02812 8.28242 5.28516L6.99727 6.57031L5.71211 5.28516C5.45508 5.02812 5.03945 5.02812 4.78516 5.28516Z\" fill=\"#f56b6b\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_408_5968\">\n                            <rect width=\"14\" height=\"14\" fill=\"white\" transform=\"translate(0 0.5)\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                    \n                  \n                </div>\n                   \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Needles, Swelling & Downtime</p>         \n                                                   \n            </div>\n          </div>\n        \n          <div class=\"comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n            <div class=\"comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                  \n                    \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_813_3325)\">\n                          <path d=\"M9 18C11.3869 18 13.6761 17.0518 15.364 15.364C17.0518 13.6761 18 11.3869 18 9C18 6.61305 17.0518 4.32387 15.364 2.63604C13.6761 0.948212 11.3869 0 9 0C6.61305 0 4.32387 0.948212 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM12.9727 7.34766L8.47266 11.8477C8.14219 12.1781 7.60781 12.1781 7.28086 11.8477L5.03086 9.59766C4.70039 9.26719 4.70039 8.73281 5.03086 8.40586C5.36133 8.07891 5.8957 8.07539 6.22266 8.40586L7.875 10.0582L11.7773 6.15234C12.1078 5.82188 12.6422 5.82188 12.9691 6.15234C13.2961 6.48281 13.2996 7.01719 12.9691 7.34414L12.9727 7.34766Z\" fill=\"#437453\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_813_3325\">\n                            <rect width=\"18\" height=\"18\" fill=\"white\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                                        \n                  \n                </div>\n                            \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Targets Hollowness at the Source</p>  \n                                                    \n            </div>\n            <div class=\"comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                    \n                      \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 15\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_408_5968)\">\n                          <path d=\"M7 1.8125C8.50842 1.8125 9.95506 2.41172 11.0217 3.47833C12.0883 4.54494 12.6875 5.99158 12.6875 7.5C12.6875 9.00842 12.0883 10.4551 11.0217 11.5217C9.95506 12.5883 8.50842 13.1875 7 13.1875C5.49158 13.1875 4.04494 12.5883 2.97833 11.5217C1.91172 10.4551 1.3125 9.00842 1.3125 7.5C1.3125 5.99158 1.91172 4.54494 2.97833 3.47833C4.04494 2.41172 5.49158 1.8125 7 1.8125ZM7 14.5C8.85652 14.5 10.637 13.7625 11.9497 12.4497C13.2625 11.137 14 9.35652 14 7.5C14 5.64348 13.2625 3.86301 11.9497 2.55025C10.637 1.2375 8.85652 0.5 7 0.5C5.14348 0.5 3.36301 1.2375 2.05025 2.55025C0.737498 3.86301 0 5.64348 0 7.5C0 9.35652 0.737498 11.137 2.05025 12.4497C3.36301 13.7625 5.14348 14.5 7 14.5ZM4.78516 5.28516C4.52812 5.54219 4.52812 5.95781 4.78516 6.21211L6.07031 7.49727L4.78516 8.78242C4.52812 9.03945 4.52812 9.45508 4.78516 9.70937C5.04219 9.96367 5.45781 9.96641 5.71211 9.70937L6.99727 8.42422L8.28242 9.70937C8.53945 9.96641 8.95508 9.96641 9.20937 9.70937C9.46367 9.45234 9.46641 9.03672 9.20937 8.78242L7.92422 7.49727L9.20937 6.21211C9.46641 5.95508 9.46641 5.53945 9.20937 5.28516C8.95234 5.03086 8.53672 5.02812 8.28242 5.28516L6.99727 6.57031L5.71211 5.28516C5.45508 5.02812 5.03945 5.02812 4.78516 5.28516Z\" fill=\"#f56b6b\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_408_5968\">\n                            <rect width=\"14\" height=\"14\" fill=\"white\" transform=\"translate(0 0.5)\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                    \n                  \n                </div>\n                   \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Only Treats Where Injected</p>         \n                                                   \n            </div>\n          </div>\n        \n          <div class=\"comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n            <div class=\"comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                  \n                    \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_813_3325)\">\n                          <path d=\"M9 18C11.3869 18 13.6761 17.0518 15.364 15.364C17.0518 13.6761 18 11.3869 18 9C18 6.61305 17.0518 4.32387 15.364 2.63604C13.6761 0.948212 11.3869 0 9 0C6.61305 0 4.32387 0.948212 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM12.9727 7.34766L8.47266 11.8477C8.14219 12.1781 7.60781 12.1781 7.28086 11.8477L5.03086 9.59766C4.70039 9.26719 4.70039 8.73281 5.03086 8.40586C5.36133 8.07891 5.8957 8.07539 6.22266 8.40586L7.875 10.0582L11.7773 6.15234C12.1078 5.82188 12.6422 5.82188 12.9691 6.15234C13.2961 6.48281 13.2996 7.01719 12.9691 7.34414L12.9727 7.34766Z\" fill=\"#437453\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_813_3325\">\n                            <rect width=\"18\" height=\"18\" fill=\"white\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                                        \n                  \n                </div>\n                            \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Natural Ingredients, No Migration Risk</p>  \n                                                    \n            </div>\n            <div class=\"comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                    \n                      \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 15\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_408_5968)\">\n                          <path d=\"M7 1.8125C8.50842 1.8125 9.95506 2.41172 11.0217 3.47833C12.0883 4.54494 12.6875 5.99158 12.6875 7.5C12.6875 9.00842 12.0883 10.4551 11.0217 11.5217C9.95506 12.5883 8.50842 13.1875 7 13.1875C5.49158 13.1875 4.04494 12.5883 2.97833 11.5217C1.91172 10.4551 1.3125 9.00842 1.3125 7.5C1.3125 5.99158 1.91172 4.54494 2.97833 3.47833C4.04494 2.41172 5.49158 1.8125 7 1.8125ZM7 14.5C8.85652 14.5 10.637 13.7625 11.9497 12.4497C13.2625 11.137 14 9.35652 14 7.5C14 5.64348 13.2625 3.86301 11.9497 2.55025C10.637 1.2375 8.85652 0.5 7 0.5C5.14348 0.5 3.36301 1.2375 2.05025 2.55025C0.737498 3.86301 0 5.64348 0 7.5C0 9.35652 0.737498 11.137 2.05025 12.4497C3.36301 13.7625 5.14348 14.5 7 14.5ZM4.78516 5.28516C4.52812 5.54219 4.52812 5.95781 4.78516 6.21211L6.07031 7.49727L4.78516 8.78242C4.52812 9.03945 4.52812 9.45508 4.78516 9.70937C5.04219 9.96367 5.45781 9.96641 5.71211 9.70937L6.99727 8.42422L8.28242 9.70937C8.53945 9.96641 8.95508 9.96641 9.20937 9.70937C9.46367 9.45234 9.46641 9.03672 9.20937 8.78242L7.92422 7.49727L9.20937 6.21211C9.46641 5.95508 9.46641 5.53945 9.20937 5.28516C8.95234 5.03086 8.53672 5.02812 8.28242 5.28516L6.99727 6.57031L5.71211 5.28516C5.45508 5.02812 5.03945 5.02812 4.78516 5.28516Z\" fill=\"#f56b6b\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_408_5968\">\n                            <rect width=\"14\" height=\"14\" fill=\"white\" transform=\"translate(0 0.5)\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                    \n                  \n                </div>\n                   \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Synthetic Filler, Migration & Lumps</p>         \n                                                   \n            </div>\n          </div>\n        \n          <div class=\"comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n            <div class=\"comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                  \n                    \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_813_3325)\">\n                          <path d=\"M9 18C11.3869 18 13.6761 17.0518 15.364 15.364C17.0518 13.6761 18 11.3869 18 9C18 6.61305 17.0518 4.32387 15.364 2.63604C13.6761 0.948212 11.3869 0 9 0C6.61305 0 4.32387 0.948212 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM12.9727 7.34766L8.47266 11.8477C8.14219 12.1781 7.60781 12.1781 7.28086 11.8477L5.03086 9.59766C4.70039 9.26719 4.70039 8.73281 5.03086 8.40586C5.36133 8.07891 5.8957 8.07539 6.22266 8.40586L7.875 10.0582L11.7773 6.15234C12.1078 5.82188 12.6422 5.82188 12.9691 6.15234C13.2961 6.48281 13.2996 7.01719 12.9691 7.34414L12.9727 7.34766Z\" fill=\"#437453\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_813_3325\">\n                            <rect width=\"18\" height=\"18\" fill=\"white\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                                        \n                  \n                </div>\n                            \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Less than £1/day</p>  \n                                                    \n            </div>\n            <div class=\"comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                    \n                      \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 15\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_408_5968)\">\n                          <path d=\"M7 1.8125C8.50842 1.8125 9.95506 2.41172 11.0217 3.47833C12.0883 4.54494 12.6875 5.99158 12.6875 7.5C12.6875 9.00842 12.0883 10.4551 11.0217 11.5217C9.95506 12.5883 8.50842 13.1875 7 13.1875C5.49158 13.1875 4.04494 12.5883 2.97833 11.5217C1.91172 10.4551 1.3125 9.00842 1.3125 7.5C1.3125 5.99158 1.91172 4.54494 2.97833 3.47833C4.04494 2.41172 5.49158 1.8125 7 1.8125ZM7 14.5C8.85652 14.5 10.637 13.7625 11.9497 12.4497C13.2625 11.137 14 9.35652 14 7.5C14 5.64348 13.2625 3.86301 11.9497 2.55025C10.637 1.2375 8.85652 0.5 7 0.5C5.14348 0.5 3.36301 1.2375 2.05025 2.55025C0.737498 3.86301 0 5.64348 0 7.5C0 9.35652 0.737498 11.137 2.05025 12.4497C3.36301 13.7625 5.14348 14.5 7 14.5ZM4.78516 5.28516C4.52812 5.54219 4.52812 5.95781 4.78516 6.21211L6.07031 7.49727L4.78516 8.78242C4.52812 9.03945 4.52812 9.45508 4.78516 9.70937C5.04219 9.96367 5.45781 9.96641 5.71211 9.70937L6.99727 8.42422L8.28242 9.70937C8.53945 9.96641 8.95508 9.96641 9.20937 9.70937C9.46367 9.45234 9.46641 9.03672 9.20937 8.78242L7.92422 7.49727L9.20937 6.21211C9.46641 5.95508 9.46641 5.53945 9.20937 5.28516C8.95234 5.03086 8.53672 5.02812 8.28242 5.28516L6.99727 6.57031L5.71211 5.28516C5.45508 5.02812 5.03945 5.02812 4.78516 5.28516Z\" fill=\"#f56b6b\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_408_5968\">\n                            <rect width=\"14\" height=\"14\" fill=\"white\" transform=\"translate(0 0.5)\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                    \n                  \n                </div>\n                   \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">£600–£1,200 Per Session</p>         \n                                                   \n            </div>\n          </div>\n        \n          <div class=\"comparison-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n            <div class=\"comparison-left-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                  \n                    \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_813_3325)\">\n                          <path d=\"M9 18C11.3869 18 13.6761 17.0518 15.364 15.364C17.0518 13.6761 18 11.3869 18 9C18 6.61305 17.0518 4.32387 15.364 2.63604C13.6761 0.948212 11.3869 0 9 0C6.61305 0 4.32387 0.948212 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM12.9727 7.34766L8.47266 11.8477C8.14219 12.1781 7.60781 12.1781 7.28086 11.8477L5.03086 9.59766C4.70039 9.26719 4.70039 8.73281 5.03086 8.40586C5.36133 8.07891 5.8957 8.07539 6.22266 8.40586L7.875 10.0582L11.7773 6.15234C12.1078 5.82188 12.6422 5.82188 12.9691 6.15234C13.2961 6.48281 13.2996 7.01719 12.9691 7.34414L12.9727 7.34766Z\" fill=\"#437453\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_813_3325\">\n                            <rect width=\"18\" height=\"18\" fill=\"white\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                                        \n                  \n                </div>\n                            \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">Risk-Free, 30-Day Guarantee</p>  \n                                                    \n            </div>\n            <div class=\"comparison-right-value-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n              \n                <div class=\"comparison-icon-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n                    \n                      \n                      <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 15\" fill=\"none\">\n                        <g clip-path=\"url(#clip0_408_5968)\">\n                          <path d=\"M7 1.8125C8.50842 1.8125 9.95506 2.41172 11.0217 3.47833C12.0883 4.54494 12.6875 5.99158 12.6875 7.5C12.6875 9.00842 12.0883 10.4551 11.0217 11.5217C9.95506 12.5883 8.50842 13.1875 7 13.1875C5.49158 13.1875 4.04494 12.5883 2.97833 11.5217C1.91172 10.4551 1.3125 9.00842 1.3125 7.5C1.3125 5.99158 1.91172 4.54494 2.97833 3.47833C4.04494 2.41172 5.49158 1.8125 7 1.8125ZM7 14.5C8.85652 14.5 10.637 13.7625 11.9497 12.4497C13.2625 11.137 14 9.35652 14 7.5C14 5.64348 13.2625 3.86301 11.9497 2.55025C10.637 1.2375 8.85652 0.5 7 0.5C5.14348 0.5 3.36301 1.2375 2.05025 2.55025C0.737498 3.86301 0 5.64348 0 7.5C0 9.35652 0.737498 11.137 2.05025 12.4497C3.36301 13.7625 5.14348 14.5 7 14.5ZM4.78516 5.28516C4.52812 5.54219 4.52812 5.95781 4.78516 6.21211L6.07031 7.49727L4.78516 8.78242C4.52812 9.03945 4.52812 9.45508 4.78516 9.70937C5.04219 9.96367 5.45781 9.96641 5.71211 9.70937L6.99727 8.42422L8.28242 9.70937C8.53945 9.96641 8.95508 9.96641 9.20937 9.70937C9.46367 9.45234 9.46641 9.03672 9.20937 8.78242L7.92422 7.49727L9.20937 6.21211C9.46641 5.95508 9.46641 5.53945 9.20937 5.28516C8.95234 5.03086 8.53672 5.02812 8.28242 5.28516L6.99727 6.57031L5.71211 5.28516C5.45508 5.02812 5.03945 5.02812 4.78516 5.28516Z\" fill=\"#f56b6b\"></path>\n                        </g>\n                        <defs>\n                          <clipPath id=\"clip0_408_5968\">\n                            <rect width=\"14\" height=\"14\" fill=\"white\" transform=\"translate(0 0.5)\"></rect>\n                          </clipPath>\n                        </defs>\n                      </svg>\n                    \n                  \n                </div>\n                   \n              \n                <p class=\"comparison-text-template--21490149982424__ss_comparison_table_10_FxtDAz\">No Refunds If You Hate the Result</p>         \n                                                   \n            </div>\n          </div>\n        \n      </div>\n      <div class=\"comparison-image-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n        \n          <img src=\"https://cdn.shopify.com/s/files/1/0738/9990/1102/files/CBW_D6_2_500x.jpg?v=1773157627\" alt=\"\" loading=\"lazy\">\n          \n      </div>\n    </div>\n    <div class=\"comparison-button-wrapper-template--21490149982424__ss_comparison_table_10_FxtDAz\">\n      \n    </div>      \n  </div>\n</div>",
+        "color_scheme": "background-1",
+        "padding_top": 12,
+        "padding_bottom": 28
+      }
+    },
+    "collapsible_content_8CXx74": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_9bXn7E": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is this just another hyaluronic acid serum?",
+            "icon": "none",
+            "row_content": "<p>No. While HA plumps temporarily by holding water, Volufiline actually accelerates fat cell maturation to restore lost volume at the source. It is the same technology used in breast enhancement procedures, now formulated for facial volume. You are not just hydrating. You are rebuilding.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_Nfbrkb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will this work if I have very deep wrinkles or severe sagging?",
+            "icon": "none",
+            "row_content": "<p>Clinical trials showed improvement across all ages and skin types. Under-eye hollowness improved by 25.7% in 2 weeks. Smile lines improved by 9%. If you have moderate to severe aging, you will see noticeable improvement, but this works best as a preventative treatment or for early to moderate volume loss.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_pCfgG8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I use this if I have sensitive skin?",
+            "icon": "none",
+            "row_content": "<p>Yes. It is dermatologist-tested for low irritation, free from parabens, sulfates, and artificial fragrance. The pink color comes from the active ingredients, not dyes. Start with a small amount on one area and build up if you are prone to sensitivity.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_XhXgdX": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How is this different from using a regular face cream?",
+            "icon": "none",
+            "row_content": "<p>Regular creams sit on the surface. This balm contains 5% Volufiline, liposomal PDRN, and 200 Dalton micro-collagen designed to penetrate deeply and trigger cellular volume restoration. The stick format also lets you target specific areas with precision instead of spreading product where you do not need it.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_cjTBnk": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When will I see results?",
+            "icon": "none",
+            "row_content": "<p>Clinical trials showed visible improvement after just 1 use (skin hydration up 38.6%, radiance up 36.2%). For structural changes like reduced hollowness and smoother lines, most users see results within 2 weeks of consistent use.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_GLNyD6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I wear this under makeup?",
+            "icon": "none",
+            "row_content": "<p>Absolutely. The melting balm absorbs quickly without pilling. Apply it in the morning before concealer to fill in under-eye lines, or reapply throughout the day over makeup for touch-ups. Many users say their makeup applies smoother and lasts longer.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_iL2nQm": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do I need to refrigerate this or use it a certain way?",
+            "icon": "none",
+            "row_content": "<p>No refrigeration needed. Twist the bottom to dispense a small amount, then glide it directly onto clean skin. Use it as the last step in your routine, or layer it under or over makeup. A little goes a long way.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_uN5kBw": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if it does not work for me?",
+            "icon": "none",
+            "row_content": "<p>Results are backed by clinical trials, but every skin type is different. If you do not see improvement within 2 weeks, reach out to our team. We stand behind this product.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_sD4pYx": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I use this with retinol or other active ingredients?",
+            "icon": "none",
+            "row_content": "<p>Yes. This balm is designed to layer well with other skincare. If you use retinol at night, apply the balm after it absorbs. The PDRN and peptides actually complement retinol by supporting skin repair.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_9bXn7E",
+        "collapsible_row_Nfbrkb",
+        "collapsible_row_pCfgG8",
+        "collapsible_row_XhXgdX",
+        "collapsible_row_cjTBnk",
+        "collapsible_row_GLNyD6",
+        "collapsible_row_iL2nQm",
+        "collapsible_row_uN5kBw",
+        "collapsible_row_sD4pYx"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "title": "FAQs",
+        "title_highlight_color": "#dd1d1d",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "row_heading_size": "small",
+        "collapse_icon": "carret",
+        "display_top_border": true,
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_contaner_colors_background": "#ffffff",
+        "custom_container_gradient_background": "",
+        "custom_contaner_colors_text": "#2e2a39"
+      }
+    },
+    "1776127271c4227f62": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_GLPLfw": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_GLPLfw"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "logo_list_F6RTfi",
+    "testimonials_KFnNVN",
+    "image_with_text_njdGRc",
+    "image_with_text_KUePGR",
+    "image_with_text_VhbUmc",
+    "image_with_text_yjnDAK",
+    "image_slider_iD8nXk",
+    "custom_liquid_ypkjpe",
+    "collapsible_content_8CXx74",
+    "1776127271c4227f62"
+  ]
+}
