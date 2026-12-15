@@ -10,14 +10,47 @@
 {
   "sections": {
     "main": {
-      "type": "love-page",
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Contact us</p>",
+            "heading_size": "h1"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Have a question about a product or need help with an order? Send us a message below. If you’re writing about an order, include your order number so we can look it up.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "body"
+      ],
       "settings": {
-        "intro": "<p>Have a question about a product or need help with an order? Send us a message below. If you’re writing about an order, include your order number so we can look it up.</p>",
-        "show_contact_form": true
+        "padding_top": 48,
+        "padding_bottom": 32,
+        "content_alignment": "left",
+        "full_width": true
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "button_full_width": true,
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     }
   },
   "order": [
-    "main"
+    "main",
+    "form"
   ]
 }

@@ -10,10 +10,31 @@
 {
   "sections": {
     "main": {
-      "type": "love-page",
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>About Love Skin</p>",
+            "heading_size": "h1"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Love Skin is our edit of skincare and makeup for everyday wear. We choose products for the way they work together, from the first layer of serum to the last touch of lip colour.</p><p>Our starting point is usually a question. What sits well under makeup? Which lip pencil gives a soft edge? On each product page we share the texture, the finish and how we use it.</p><p>Explore <a href=\"/collections/skincare\">skincare</a> or discover <a href=\"/collections/makeup\">makeup and lash care</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "body"
+      ],
       "settings": {
-        "heading": "About Love Skin",
-        "intro": "<p>Love Skin is our edit of skincare and makeup for everyday wear. We choose products for the way they work together, from the first layer of serum to the last touch of lip colour.</p><p>Our starting point is usually a question. What sits well under makeup? Which lip pencil gives a soft edge? On each product page we share the texture, the finish and how we use it.</p><p>Explore <a href=\"/collections/skincare\">skincare</a> or discover <a href=\"/collections/makeup\">makeup and lash care</a>.</p>"
+        "padding_top": 48,
+        "padding_bottom": 32,
+        "content_alignment": "left",
+        "full_width": true
       }
     }
   },

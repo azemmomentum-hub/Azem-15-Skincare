@@ -10,15 +10,85 @@
 {
   "sections": {
     "main": {
-      "type": "love-page",
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>FAQs</p>",
+            "heading_size": "h1"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Find answers about ordering, delivery and using your products. For help with a specific order, <a href=\"/pages/contact\">contact us</a> with your order number.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "body"
+      ],
       "settings": {
-        "heading": "FAQs",
-        "intro": "<p>Find answers about ordering, delivery and using your products. For help with a specific order, <a href=\"/pages/contact\">contact us</a> with your order number.</p>",
-        "show_faq": true
+        "padding_top": 48,
+        "padding_bottom": 32,
+        "content_alignment": "left",
+        "full_width": true
+      }
+    },
+    "questions": {
+      "type": "collapsible-content",
+      "blocks": {
+        "question0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Where can I find delivery information?",
+            "row_content": "<p>Delivery options and costs are shown at checkout.</p>",
+            "icon": "none"
+          }
+        },
+        "question1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How can I check on my order?",
+            "row_content": "<p>Follow the order status link in your confirmation email. If you need help, <a href=\"/pages/contact\">contact us</a> with your order number.</p>",
+            "icon": "none"
+          }
+        },
+        "question2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I ask about a return?",
+            "row_content": "<p><a href=\"/pages/contact\">Get in touch</a> with your order number and the name of the item you’d like to return.</p>",
+            "icon": "none"
+          }
+        },
+        "question3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Where can I find ingredients and directions?",
+            "row_content": "<p>You’ll find application tips on each product page. Check the packaging for the full ingredient list and directions.</p>",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "question0",
+        "question1",
+        "question2",
+        "question3"
+      ],
+      "settings": {
+        "title": "",
+        "layout": "none",
+        "padding_top": 0,
+        "padding_bottom": 52
       }
     }
   },
   "order": [
-    "main"
+    "main",
+    "questions"
   ]
 }
