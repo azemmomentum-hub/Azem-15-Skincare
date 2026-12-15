@@ -1,0 +1,47 @@
+{{ 'love-jelly-product.css' | asset_url | stylesheet_tag }}
+{{ 'component-price.css' | asset_url | stylesheet_tag }}
+{%- assign current_variant = product.selected_or_first_available_variant -%}
+{%- assign product_form_id = 'LoveJellyProduct-' | append: section.id -%}
+
+<section class="love-jelly page-width" aria-labelledby="LoveJellyTitle-{{ section.id }}">
+  {%- if product.images.size > 0 -%}
+    <ul class="love-jelly__gallery" role="list" aria-label="Product images">
+      {%- for image in product.images -%}
+        <li>
+          {%- if forloop.first -%}
+            {{ image | image_url: width: 1200 | image_tag: widths: '480, 720, 920, 1200', sizes: '(min-width: 800px) 52vw, 100vw', fetchpriority: 'high' }}
+          {%- else -%}
+            {{ image | image_url: width: 900 | image_tag: widths: '360, 540, 720, 900', sizes: '(min-width: 800px) 25vw, 48vw', loading: 'lazy' }}
+          {%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  {%- endif -%}
+
+  <div class="love-jelly__info">
+    <p class="love-jelly__vendor">{{ product.vendor | escape }} · {{ section.settings.size_label | escape }}</p>
+    <h1 id="LoveJellyTitle-{{ section.id }}">{{ product.title | escape }}</h1>
+    {% render 'price', product: product, use_variant: true %}
+    {%- form 'product', product, id: product_form_id, class: 'love-jelly__form' -%}
+      <input type="hidden" name="id" value="{{ current_variant.id }}">
+      <button class="button button--full-width" type="submit"{% unless current_variant.available %} disabled{% endunless %}>
+        {%- if current_variant.available -%}
+          {{ 'products.product.add_to_cart' | t }}
+        {%- else -%}
+          {{ 'products.product.sold_out' | t }}
+        {%- endif -%}
+      </button>
+    {%- endform -%}
+    <div class="love-jelly__description rte">{{ product.description }}</div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Jelly cream product",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "text", "id": "size_label", "label": "Size", "default": "50 ml" }
+  ]
+}
+{% endschema %}
