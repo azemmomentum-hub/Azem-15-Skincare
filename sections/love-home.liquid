@@ -1,3 +1,4 @@
+{{ 'love-storefront.css' | asset_url | stylesheet_tag }}
 <section class="love love-hero" aria-labelledby="LoveHomeTitle-{{ section.id }}">
   <div class="love-hero__copy">
     <h1 id="LoveHomeTitle-{{ section.id }}">{{ section.settings.heading | escape | newline_to_br }}</h1>

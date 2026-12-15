@@ -83,8 +83,7 @@
         "custom_colors_solid_button_background": "#000000",
         "custom_colors_solid_button_text": "#ffffff",
         "padding_top": 56,
-        "padding_bottom": 56,
-        "anchor_id": "launch-updates"
+        "padding_bottom": 56
       }
     },
     "skin": {
