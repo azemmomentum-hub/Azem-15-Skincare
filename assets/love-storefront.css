@@ -154,3 +154,27 @@
 .love-catalog__feature .love-launch__photo { aspect-ratio: 5 / 4; }
 .love-catalog__feature .love-launch__photo img { object-fit: contain; }
 .love-catalog__feature .love-button { gap: 12px; margin-top: 22px; }
+
+.love-wordmark {
+  display: inline-flex;
+  min-width: 76px;
+  flex-direction: column;
+  align-items: center;
+  color: inherit;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.love-wordmark__name {
+  font-size: clamp(30px, 4vw, 46px);
+  letter-spacing: -0.095em;
+  line-height: 0.83;
+}
+
+.love-wordmark__descriptor {
+  margin: 7px 0 0 0.2em;
+  font: 600 8px/1 system-ui, sans-serif;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
