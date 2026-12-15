@@ -12,7 +12,81 @@
     "main": {
       "type": "love-jelly-product",
       "settings": {}
+    },
+    "jelly_texture": {
+      "type": "image-with-text",
+      "blocks": {
+        "title": {
+          "type": "heading",
+          "settings": {
+            "heading": "What a jelly moisturiser feels like",
+            "heading_size": "h2"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>It starts as a springy gel in the pot, then spreads into a thin layer as you smooth it over your skin. We reach for it when we want a dewy finish and our usual cream feels too heavy.</p><p>The formula pairs niacinamide and hydrolysed collagen with squalane, an emollient that helps soften skin.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "body"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/medicube-jelly-open.webp",
+        "height": "adapt",
+        "desktop_content_position": "middle",
+        "layout": "image_first",
+        "padding_top": 24,
+        "padding_bottom": 32,
+        "section_color_scheme": "custom",
+        "color_scheme": "custom",
+        "custom_colors_background": "#ffffff",
+        "custom_section_colors_background": "#ffffff",
+        "custom_colors_text": "#000000"
+      }
+    },
+    "jelly_routine": {
+      "type": "image-with-text",
+      "blocks": {
+        "title": {
+          "type": "heading",
+          "settings": {
+            "heading": "Where it fits in your routine",
+            "heading_size": "h2"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Morning.</strong> Smooth a thin layer over your face and neck after cleansing and applying any serum. Let it settle, then apply SPF.</p><p><strong>Evening.</strong> Pat it on after your serum as the last step of your routine.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "body"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/medicube-jelly-application.webp",
+        "height": "adapt",
+        "desktop_content_position": "middle",
+        "layout": "text_first",
+        "padding_top": 24,
+        "padding_bottom": 32,
+        "section_color_scheme": "custom",
+        "color_scheme": "custom",
+        "custom_colors_background": "#ffffff",
+        "custom_section_colors_background": "#ffffff",
+        "custom_colors_text": "#000000"
+      }
     }
   },
-  "order": ["main"]
+  "order": [
+    "main",
+    "jelly_texture",
+    "jelly_routine"
+  ]
 }

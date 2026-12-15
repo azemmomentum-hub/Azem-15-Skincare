@@ -1,3 +1,4 @@
+{{ 'component-slider.css' | asset_url | stylesheet_tag }}
 {{ 'love-jelly-product.css' | asset_url | stylesheet_tag }}
 {{ 'component-price.css' | asset_url | stylesheet_tag }}
 {%- assign current_variant = product.selected_or_first_available_variant -%}
@@ -5,10 +6,10 @@
 
 <section class="love-jelly page-width" aria-labelledby="LoveJellyTitle-{{ section.id }}">
   {%- if product.images.size > 0 -%}
-    <slider-component class="love-jelly__media">
-      <ul id="Slider-{{ section.id }}" class="love-jelly__gallery" role="list" aria-label="Product images" tabindex="0">
+    <slideshow-component class="love-jelly__media" role="region" aria-label="Product gallery">
+      <ul id="Slider-{{ section.id }}" class="slider slider--everywhere love-jelly__gallery" data-autoplay="false" role="list" aria-label="Product images" tabindex="0">
         {%- for image in product.images -%}
-          <li id="Slide-{{ section.id }}-{{ forloop.index }}">
+          <li class="slideshow__slide slider__slide" id="Slide-{{ section.id }}-{{ forloop.index }}">
             {%- assign loading = 'lazy' -%}
             {%- if forloop.first -%}{%- assign loading = 'eager' -%}{%- endif -%}
             {{ image | image_url: width: 1200 | image_tag: widths: '360, 480, 720, 920, 1200', sizes: '(min-width: 800px) 48vw, 100vw', loading: loading }}
@@ -16,19 +17,24 @@
         {%- endfor -%}
       </ul>
       {%- if product.images.size > 1 -%}
-        <div class="love-jelly__controls">
-          <button type="button" name="previous" aria-label="Previous image" aria-controls="Slider-{{ section.id }}">{% render 'icon-caret' %}</button>
-          <span aria-live="polite" aria-atomic="true">
-            <span class="slider-counter--current">1</span> / <span class="slider-counter--total">{{ product.images.size }}</span>
-          </span>
-          <button type="button" name="next" aria-label="Next image" aria-controls="Slider-{{ section.id }}">{% render 'icon-caret' %}</button>
+        <div class="slider-buttons love-jelly__controls">
+          <button type="button" class="slider-button slider-button--prev" name="previous" aria-label="Previous image" aria-controls="Slider-{{ section.id }}">{% render 'icon-caret' %}</button>
+          <div class="slider-counter slider-counter--dots">
+            <div class="slideshow__control-wrapper">
+              {%- for image in product.images -%}
+                <button type="button" class="slider-counter__link slider-counter__link--dots link{% if forloop.first %} slider-counter__link--active{% endif %}" aria-label="Show image {{ forloop.index }} of {{ forloop.length }}" aria-controls="Slider-{{ section.id }}"{% if forloop.first %} aria-current="true"{% endif %}>
+                  <span class="dot"></span>
+                </button>
+              {%- endfor -%}
+            </div>
+          </div>
+          <button type="button" class="slider-button slider-button--next" name="next" aria-label="Next image" aria-controls="Slider-{{ section.id }}">{% render 'icon-caret' %}</button>
         </div>
       {%- endif -%}
-    </slider-component>
+    </slideshow-component>
   {%- endif -%}
 
   <div class="love-jelly__info">
-    <p class="love-jelly__vendor">{{ product.vendor | escape }} · {{ section.settings.size_label | escape }}</p>
     <h1 id="LoveJellyTitle-{{ section.id }}">{{ product.title | escape }}</h1>
     {% render 'price', product: product, use_variant: true %}
     {%- form 'product', product, id: product_form_id, class: 'love-jelly__form' -%}
@@ -48,9 +54,6 @@
 {% schema %}
 {
   "name": "Jelly cream product",
-  "enabled_on": { "templates": ["product"] },
-  "settings": [
-    { "type": "text", "id": "size_label", "label": "Size", "default": "50 ml" }
-  ]
+  "enabled_on": { "templates": ["product"] }
 }
 {% endschema %}
