@@ -1,9 +1,0 @@
-{%- liquid
-  assign about_fallback = routes.root_url | append: '?view=about'
-  assign about_url = pages['about-us'].url | default: about_fallback
-  assign shop_url = collections['best-sellers'].url
--%}
-<li><a class="{{ link_class }}" href="{{ shop_url }}">Best sellers</a></li>
-<li><a class="{{ link_class }}" href="{{ collections['skincare'].url }}">Skincare</a></li>
-<li><a class="{{ link_class }}" href="{{ collections['makeup'].url }}">Makeup</a></li>
-<li><a class="{{ link_class }}" href="{{ about_url }}"{% if template.suffix == 'about' or page.handle == 'about-us' %} aria-current="page"{% endif %}>About</a></li>
