@@ -1,12 +1,9 @@
 {%- liquid
   assign about_fallback = routes.root_url | append: '?view=about'
-  assign faq_fallback = routes.root_url | append: '?view=faqs'
   assign about_url = pages['about-us'].url | default: about_fallback
-  assign faq_url = pages['faq'].url | default: faq_fallback
-  assign contact_url = pages['contact'].url | default: routes.root_url
-  assign shop_url = routes.root_url | append: '#shop'
+  assign shop_url = collections['best-sellers'].url
 -%}
-<li><a class="{{ link_class }}" href="{{ shop_url }}">Shop</a></li>
+<li><a class="{{ link_class }}" href="{{ shop_url }}">Best sellers</a></li>
+<li><a class="{{ link_class }}" href="{{ collections['skincare'].url }}">Skincare</a></li>
+<li><a class="{{ link_class }}" href="{{ collections['makeup'].url }}">Makeup</a></li>
 <li><a class="{{ link_class }}" href="{{ about_url }}"{% if template.suffix == 'about' or page.handle == 'about-us' %} aria-current="page"{% endif %}>About</a></li>
-<li><a class="{{ link_class }}" href="{{ faq_url }}"{% if template.suffix == 'faqs' or page.handle == 'faq' %} aria-current="page"{% endif %}>FAQs</a></li>
-<li><a class="{{ link_class }}" href="{{ contact_url }}"{% if page.handle == 'contact' %} aria-current="page"{% endif %}>Contact</a></li>

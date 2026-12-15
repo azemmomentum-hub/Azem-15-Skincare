@@ -11,23 +11,23 @@
   elsif request.page_type == 'index'
     case template.suffix
       when 'about'
-        assign og_title = 'About Love Skincare'
-        assign og_description = 'Meet Love Skincare and find out what to expect from the range.'
+        assign og_title = 'About Love Skin'
+        assign og_description = 'Meet Love Skin and find out what to expect from the range.'
       when 'faqs'
-        assign og_title = 'FAQs | Love Skincare'
-        assign og_description = 'Find help with orders, UK delivery, returns and Love Skincare products.'
+        assign og_title = 'FAQs | Love Skin'
+        assign og_description = 'Find help with orders, UK delivery, returns and Love Skin products.'
       else
-        assign og_title = 'Love Skincare | Everyday skincare'
-        assign og_description = 'Discover Love Skincare, explore the range and sign up for news of the first drop.'
+        assign og_title = 'Love Skin | Skincare & Makeup'
+        assign og_description = 'Shop skincare, makeup and lash care at Love Skin. Explore best sellers from Medicube, EPAIS and Wonderskin.'
     endcase
   elsif request.page_type == 'password'
     assign og_url = request.origin
-    assign og_title = 'Love Skincare | Coming soon'
+    assign og_title = 'Love Skin | Coming soon'
     assign og_description = 'Beauty essentials for the routines you make your own.'
   endif
 %}
 
-<meta property="og:site_name" content="{% if request.page_type == 'product' %}{{ shop.name | escape }}{% else %}Love Skincare{% endif %}">
+<meta property="og:site_name" content="{% if request.page_type == 'product' %}{{ shop.name | escape }}{% else %}Love Skin{% endif %}">
 <meta property="og:url" content="{{ og_url }}">
 <meta property="og:title" content="{{ og_title | escape }}">
 <meta property="og:type" content="{{ og_type }}">

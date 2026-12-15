@@ -12,8 +12,8 @@
     "main": {
       "type": "love-page",
       "settings": {
-        "heading": "About Love Skincare",
-        "intro": "<p>Love Skincare is a UK-facing beauty brand for the steps you reach for again and again. The first time you try a product, you should know what it’s for, how much to use and when to reach for it.</p><p>That’s what you’ll find on each product page as the range grows: the ingredients, clear directions and what to expect from the formula.</p><p>Want to know about the first drop? <a href=\"/#launch-updates\">Get launch updates</a>.</p>"
+        "heading": "About Love Skin",
+        "intro": "<p>Love Skin is our edit of skincare and makeup for everyday wear. We choose products for the way they work together, from the first layer of serum to the last touch of lip colour.</p><p>Our starting point is usually a question. What sits well under makeup? Which lip pencil gives a soft edge? On each product page we share the texture, the finish and how we use it.</p><p>Explore <a href=\"/collections/skincare\">skincare</a> or discover <a href=\"/collections/makeup\">makeup and lash care</a>.</p>"
       }
     }
   },

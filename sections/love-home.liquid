@@ -1,39 +1,35 @@
-{%- liquid
-  assign shop_link = section.settings.shop_link
-  if shop_link == blank
-    assign shop_link = routes.root_url | append: '#shop'
-  endif
--%}
-<section class="love love-home" aria-labelledby="LoveHomeTitle-{{ section.id }}">
-  <div class="love-hero">
-    <div class="love-hero__copy">
-      <h1 id="LoveHomeTitle-{{ section.id }}">{{ section.settings.heading | escape }}</h1>
-      {{ section.settings.intro }}
-      <a class="love-button" href="{{ shop_link }}">{{ section.settings.shop_label | escape }} <span aria-hidden="true">↗</span></a>
-    </div>
-    <div class="love-hero__image">
-      {%- if section.settings.image != blank -%}
-        {{ section.settings.image | image_url: width: 1600 | image_tag: widths: '480, 720, 960, 1200, 1600', sizes: '(min-width: 750px) 56vw, 100vw', fetchpriority: 'high' }}
-      {%- else -%}
-        <picture>
-          <source media="(max-width: 749px)" srcset="{{ 'love-editorial-hero-mobile.webp' | asset_url }}">
-          <img src="{{ 'love-editorial-hero.webp' | asset_url }}" alt="" width="1536" height="1024" fetchpriority="high">
-        </picture>
-      {%- endif -%}
-    </div>
+<section class="love love-hero" aria-labelledby="LoveHomeTitle-{{ section.id }}">
+  <div class="love-hero__copy">
+    <h1 id="LoveHomeTitle-{{ section.id }}">{{ section.settings.heading | escape | newline_to_br }}</h1>
+    {{ section.settings.intro }}
+    <a class="love-button" href="{{ section.settings.shop_link | default: '#shop' }}">{{ section.settings.shop_label | escape }}</a>
   </div>
+  {%- for block in section.blocks -%}
+    <a class="love-hero__image" href="{{ block.settings.collection.url }}" {{ block.shopify_attributes }}>
+      {%- if block.settings.image -%}
+        {{ block.settings.image | image_url: width: 1080 | image_tag: widths: '240, 360, 480, 640, 800, 1080', sizes: '(min-width: 900px) 33vw, 50vw', fetchpriority: 'high', alt: '' }}
+      {%- endif -%}
+      <span>{{ block.settings.label | default: block.settings.collection.title | escape }} <span aria-hidden="true">→</span></span>
+    </a>
+  {%- endfor -%}
 </section>
-
 {% schema %}
 {
-  "name": "Love Skincare hero",
+  "name": "Love Skin hero",
   "settings": [
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Your daily skincare, sorted." },
-    { "type": "richtext", "id": "intro", "label": "Introduction", "default": "<p>Get to know the formula, what it does and where it fits in your routine. A little more clarity for the products you use every day.</p>" },
-    { "type": "text", "id": "shop_label", "label": "Shop button label", "default": "Shop skincare" },
-    { "type": "url", "id": "shop_link", "label": "Shop link" },
-    { "type": "image_picker", "id": "image", "label": "Editorial image" }
+    { "type": "textarea", "id": "heading", "label": "Heading", "default": "Dewy skin. Soft colour." },
+    { "type": "richtext", "id": "intro", "label": "Introduction" },
+    { "type": "text", "id": "shop_label", "label": "Button label", "default": "Shop best sellers" },
+    { "type": "url", "id": "shop_link", "label": "Button link" }
   ],
-  "presets": [{ "name": "Love Skincare hero" }]
+  "max_blocks": 2,
+  "blocks": [{
+    "type": "category", "name": "Shop category",
+    "settings": [
+      {"type":"collection","id":"collection","label":"Collection"},
+      {"type":"image_picker","id":"image","label":"Image"},
+      {"type":"text","id":"label","label":"Label"}
+    ]
+  }]
 }
 {% endschema %}

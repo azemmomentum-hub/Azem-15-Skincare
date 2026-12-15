@@ -27,7 +27,7 @@
           "settings": {
             "heading": "Shop",
             "menu": "love-skincare-shop",
-            "fallback_links": "<ul><li><a href=\"/#shop\">Shop skincare</a></li></ul>",
+            "fallback_links": "<ul><li><a href=\"/collections/best-sellers\">Best sellers</a></li><li><a href=\"/collections/skincare\">Skincare</a></li><li><a href=\"/collections/makeup\">Makeup &amp; lashes</a></li></ul>",
             "width_desktop": 2,
             "width_mobile": "1"
           }
@@ -37,7 +37,7 @@
           "settings": {
             "heading": "Customer care",
             "menu": "love-skincare-help",
-            "fallback_links": "<ul><li><a href=\"/?view=about\">About Love Skincare</a></li><li><a href=\"/?view=faqs\">FAQs</a></li><li><a href=\"/pages/contact\">Contact us</a></li></ul>",
+            "fallback_links": "<ul><li><a href=\"/?view=about\">About Love Skin</a></li><li><a href=\"/?view=faqs\">FAQs</a></li><li><a href=\"/pages/contact\">Contact us</a></li></ul>",
             "width_desktop": 2,
             "width_mobile": "1"
           }

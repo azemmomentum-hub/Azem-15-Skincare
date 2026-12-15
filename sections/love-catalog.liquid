@@ -1,65 +1,27 @@
-{%- liquid
-  assign catalog = section.settings.collection | default: collections['love-skincare'] | default: collections.all
-  assign catalog_count = catalog.products_count | default: 0
--%}
-<section id="shop" class="love love-catalog" aria-labelledby="LoveCatalogTitle-{{ section.id }}">
-  {%- if catalog_count > 0 -%}
-    {{ 'component-price.css' | asset_url | stylesheet_tag }}
+{%- assign catalog = section.settings.collection | default: collections['best-sellers'] -%}
+{%- if catalog.products_count > 0 -%}
+  {{ 'component-price.css' | asset_url | stylesheet_tag }}
+  {{ 'component-card.css' | asset_url | stylesheet_tag }}
+  <section id="shop" class="love love-catalog" aria-labelledby="LoveCatalogTitle-{{ section.id }}">
     <div class="love-catalog__top">
       <h2 id="LoveCatalogTitle-{{ section.id }}">{{ section.settings.heading | escape }}</h2>
-      {%- if catalog_count > 1 -%}<a class="love-link" href="{{ catalog.url }}">Shop all</a>{%- endif -%}
+      <a href="{{ catalog.url }}">View all</a>
     </div>
-    {%- if catalog_count == 1 -%}
-      {%- assign featured = catalog.products.first -%}
-      <article class="love-launch love-catalog__feature">
-        {%- if featured.featured_image != blank -%}
-          <a class="love-launch__photo" href="{{ featured.url }}" aria-label="{{ featured.title | escape }}">
-            {{ featured.featured_image | image_url: width: 1000 | image_tag: widths: '360, 540, 720, 1000', sizes: '(min-width: 750px) 44vw, 100vw', loading: 'lazy' }}
-          </a>
-        {%- endif -%}
-        <div class="love-launch__copy">
-          <h3>{{ featured.title | escape }}</h3>
-          {% render 'price', product: featured, hide_currency_code: true %}
-          <a class="love-button" href="{{ featured.url }}">View product <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-    {%- else -%}
-      {{ 'component-card.css' | asset_url | stylesheet_tag }}
     <ul class="love-catalog__grid" role="list">
       {%- for product in catalog.products limit: section.settings.limit -%}
-        <li>{% render 'card-product', card_product: product, media_aspect_ratio: 'square', show_secondary_image: true, show_vendor: false, show_rating: false, lazy_load: true, section_id: section.id %}</li>
+        <li>{% render 'card-product', card_product: product, media_aspect_ratio: 'square', show_secondary_image: true, show_vendor: true, show_rating: false, lazy_load: true, section_id: section.id %}</li>
       {%- endfor -%}
     </ul>
-    {%- endif -%}
-  {%- else -%}
-    <div class="love-launch">
-      <div class="love-launch__photo">
-        {%- if section.settings.launch_image != blank -%}
-          {{ section.settings.launch_image | image_url: width: 1000 | image_tag: widths: '360, 540, 720, 1000', sizes: '(min-width: 750px) 45vw, 100vw', loading: 'lazy' }}
-        {%- else -%}
-          <img src="{{ 'love-editorial-still.webp' | asset_url }}" alt="" width="1200" height="800" loading="lazy">
-        {%- endif -%}
-      </div>
-      <div class="love-launch__copy">
-        <h2 id="LoveCatalogTitle-{{ section.id }}">{{ section.settings.launch_heading | escape }}</h2>
-        {{ section.settings.launch_description }}
-        <a class="love-link" href="#launch-updates">Get launch updates <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-  {%- endif -%}
-</section>
-
+  </section>
+{%- endif -%}
 {% schema %}
 {
-  "name": "Love Skincare collection",
+  "name": "Love Skin collection",
   "settings": [
-    { "type": "text", "id": "heading", "label": "Collection heading", "default": "Shop skincare" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Best sellers" },
     { "type": "collection", "id": "collection", "label": "Featured collection" },
-    { "type": "range", "id": "limit", "label": "Products to show", "min": 2, "max": 8, "step": 1, "default": 4 },
-    { "type": "text", "id": "launch_heading", "label": "Heading before launch", "default": "First drop coming soon." },
-    { "type": "richtext", "id": "launch_description", "label": "Text before launch", "default": "<p>Get the launch email for the first look at what’s arriving and how to use it.</p>" },
-    { "type": "image_picker", "id": "launch_image", "label": "Image before launch" }
+    { "type": "range", "id": "limit", "label": "Products to show", "min": 2, "max": 8, "step": 1, "default": 5 }
   ],
-  "presets": [{ "name": "Love Skincare collection" }]
+  "presets": [{ "name": "Love Skin collection" }]
 }
 {% endschema %}
