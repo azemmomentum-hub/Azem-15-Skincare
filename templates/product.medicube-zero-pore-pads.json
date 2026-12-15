@@ -1,0 +1,92 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "love-jelly-product",
+      "settings": {}
+    },
+    "jelly_texture": {
+      "type": "image-with-text",
+      "blocks": {
+        "title": {
+          "type": "heading",
+          "settings": {
+            "heading": "One pad, two textures",
+            "heading_size": "h2"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The embossed side gives you a little more grip as you sweep it over the skin. Flip it over for a smoother second pass. The liquid combines lactic acid (AHA) with salicylic acid (BHA).</p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "body"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/medicube-pads-10.webp",
+        "height": "adapt",
+        "desktop_content_position": "middle",
+        "layout": "image_first",
+        "padding_top": 24,
+        "padding_bottom": 32,
+        "section_color_scheme": "custom",
+        "color_scheme": "custom",
+        "custom_colors_background": "#ffffff",
+        "custom_section_colors_background": "#ffffff",
+        "custom_colors_text": "#000000"
+      }
+    },
+    "jelly_routine": {
+      "type": "image-with-text",
+      "blocks": {
+        "title": {
+          "type": "heading",
+          "settings": {
+            "heading": "The step after cleansing",
+            "heading_size": "h2"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Sweep the embossed side lightly over clean skin, avoiding the eye area. Turn the pad over for a second pass with the smooth side, then follow with moisturiser. Follow the directions on the jar and wear SPF during the day.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "body"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/medicube-pads-9.webp",
+        "height": "adapt",
+        "desktop_content_position": "middle",
+        "layout": "text_first",
+        "padding_top": 24,
+        "padding_bottom": 32,
+        "section_color_scheme": "custom",
+        "color_scheme": "custom",
+        "custom_colors_background": "#ffffff",
+        "custom_section_colors_background": "#ffffff",
+        "custom_colors_text": "#000000"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "jelly_texture",
+    "jelly_routine"
+  ]
+}
