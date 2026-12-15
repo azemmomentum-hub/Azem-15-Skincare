@@ -10,8 +10,11 @@
 {
   "sections": {
     "main": {
-      "type": "love-page",
-      "settings": {}
+      "type": "main-page",
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
