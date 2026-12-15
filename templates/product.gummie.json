@@ -74,10 +74,6 @@
             "margin_bottom": 9
           }
         },
-        "judge_me_reviews_preview_badge_PhBJBw": {
-          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {}
-        },
         "custom_liquid_tkmCTq": {
           "type": "custom_liquid",
           "name": "30k bought",
@@ -160,13 +156,6 @@
             "custom_liquid": "<div class=\"c-subscribtion__low-stock-warning\">\n  <div class=\"c-subscribtion__low-stock-title\">\n    <svg width=\"22\" height=\"22\" viewBox=\"0 0 22 22\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path d=\"M10.668 0.25C13.4527 0.25 16.1235 1.35625 18.0926 3.32538C20.0617 5.29451 21.168 7.96523 21.168 10.75C21.168 13.5348 20.0617 16.2055 18.0926 18.1746C16.1235 20.1438 13.4527 21.25 10.668 21.25C7.8832 21.25 5.21248 20.1438 3.24335 18.1746C1.27422 16.2055 0.167969 13.5348 0.167969 10.75C0.167969 7.96523 1.27422 5.29451 3.24335 3.32538C5.21248 1.35625 7.8832 0.25 10.668 0.25ZM10.668 19.75C13.0549 19.75 15.3441 18.8018 17.0319 17.114C18.7198 15.4261 19.668 13.1369 19.668 10.75C19.668 8.36305 18.7198 6.07387 17.0319 4.38604C15.3441 2.69821 13.0549 1.75 10.668 1.75C8.28102 1.75 5.99184 2.69821 4.30401 4.38604C2.61618 6.07387 1.66797 8.36305 1.66797 10.75C1.66797 13.1369 2.61618 15.4261 4.30401 17.114C5.99184 18.8018 8.28102 19.75 10.668 19.75ZM11.793 15.625C11.793 15.9234 11.6744 16.2095 11.4635 16.4205C11.2525 16.6315 10.9663 16.75 10.668 16.75C10.3696 16.75 10.0835 16.6315 9.87247 16.4205C9.6615 16.2095 9.54297 15.9234 9.54297 15.625C9.54297 15.3266 9.6615 15.0405 9.87247 14.8295C10.0835 14.6185 10.3696 14.5 10.668 14.5C10.9663 14.5 11.2525 14.6185 11.4635 14.8295C11.6744 15.0405 11.793 15.3266 11.793 15.625ZM10.668 4.75C10.8669 4.75 11.0576 4.82902 11.1983 4.96967C11.339 5.11032 11.418 5.30109 11.418 5.5V12.25C11.418 12.4489 11.339 12.6397 11.1983 12.7803C11.0576 12.921 10.8669 13 10.668 13C10.4691 13 10.2783 12.921 10.1376 12.7803C9.99699 12.6397 9.91797 12.4489 9.91797 12.25V5.5C9.91797 5.30109 9.99699 5.11032 10.1376 4.96967C10.2783 4.82902 10.4691 4.75 10.668 4.75Z\" fill=\"#38264B\"></path>\n    </svg>\n    WARNING: Low Stock Notice   \n  </div>\n  <div class=\"c-subscribtion__low-stock-text\">\n    Due to extreme demand and limited raw materials, this product sold out 12 times. We encourage you to take advantage of the limited sale and buy before sold out.\n  </div>\n</div>\n<style>\n\t.c-subscribtion__low-stock-warning {\n\t\tmargin-top: 12px;\n\t    padding: 24px 15px;\n\t    border-radius: 5px;\n\t    border: 1.32px solid #ADADAD;\n\t    display: flex;\n\t    flex-direction: column;\n\t    row-gap: 5px;\n\t    background-color: #fff;\n\t    color: #777;\n\t}\n\t.c-subscribtion__low-stock-title {\n\t    display: flex;\n\t    justify-content: center;\n\t    align-items: center;\n\t    column-gap: 7px;\n\t    font-size: 16px;\n\t    font-weight: 400;\n\t    color: #000;\n\t    font-family: \" PP Mori\",sans-serif;\n\t    text-transform: uppercase;\n\t}\n\t.c-subscribtion__low-stock-title svg {\n\t    display: block;\n\t    width: 22px;\n\t    height: 22px;\n\t    flex-shrink: 0;\n\t    color: #38264b;\n\t}\n\t.c-subscribtion__low-stock-text, .c-subscribtion__low-stock-note {\n\t    color: #777;\n\t    font-size: 18px;\n\t    font-weight: 400;\n\t    text-align: center;\n\t}\n\t@media (max-width: 768px) {\n\t\t.c-subscribtion__low-stock-warning {\n\t\t    order: 2;\n\t\t    justify-content: center;\n\t\t    align-items: center;\n\t\t    text-align: center;\n\t\t    gap: 12px;\n\t\t}\n\t\t.c-subscribtion__low-stock-title {\n\t\t    justify-content: flex-start;\n\t\t}\n\t\t.c-subscribtion__low-stock-text, .c-subscribtion__low-stock-note {\n\t\t    color: #676767;\n\t\t    font-size: 16px;\n\t\t    font-weight: 400;\n\n\t\t}\n\t}\n\t\n</style>"
           }
         },
-        "kaching_bundles_app_block_Yx3YRt": {
-          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
-          "settings": {
-            "product": "{{product}}",
-            "manual_deal_block_id": ""
-          }
-        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -236,39 +225,22 @@
             "margin_top": 15,
             "margin_bottom": 0
           }
-        },
-        "subscriptions_app_block_Ygd8HJ": {
-          "type": "shopify://apps/subscriptions/blocks/app-block/a3bfe9ec-96f8-4508-a003-df608a36d2ad",
-          "settings": {
-            "widget_style": "card",
-            "widget_style_card_selector": "radio_button",
-            "subscription_policy_url": "",
-            "color_text_body": "#6D7175",
-            "dividers_color": "#8F8D8D",
-            "background_color": "#FFFFFF",
-            "border_thickness": 1,
-            "border_radius": 0,
-            "product": "{{product}}"
-          }
         }
       },
       "block_order": [
         "text_wKqm7z",
         "title",
-        "judge_me_reviews_preview_badge_PhBJBw",
         "custom_liquid_tkmCTq",
         "text_riLNbK",
         "custom_liquid_iaNDcX",
         "quantity_selector_7wXrEE",
         "custom_liquid_KcLjca",
-        "kaching_bundles_app_block_Yx3YRt",
         "buy_buttons",
         "custom_liquid_Q9ikVi",
         "custom_liquid_THdYQz",
         "collapsible_tab_Wtgb7e",
         "collapsible_tab_cipUgd",
-        "collapsible_tab_3yac8T",
-        "subscriptions_app_block_Ygd8HJ"
+        "collapsible_tab_3yac8T"
       ],
       "custom_css": [
         ".review-item {background-color: #f3f3f3; padding: 0.8rem 1.2rem 1rem; border-radius: 1.2rem;}",
@@ -1146,20 +1118,6 @@
     },
     "17595222578c3ad44a": {
       "type": "apps",
-      "blocks": {
-        "judge_me_reviews_review_widget_YYTB8c": {
-          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-            "review_data": "sample_data",
-            "max_width": 1200,
-            "show_shop_reviews": false,
-            "empty_state": "empty_widget"
-          }
-        }
-      },
-      "block_order": [
-        "judge_me_reviews_review_widget_YYTB8c"
-      ],
       "settings": {
         "include_margins": true
       }

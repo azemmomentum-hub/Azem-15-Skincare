@@ -38,10 +38,6 @@
             "custom_liquid": "<div class=\"product__title\" style=\"--margin-top: 0.5rem;--margin-bottom: 1rem;\">\n                <h1 class=\"h2\">The “Filler In A Stick” Women Are Using Instead of Injections</h1>\n</div>"
           }
         },
-        "judge_me_reviews_preview_badge_qmPRCH": {
-          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {}
-        },
         "rating_stars_eT6Tpw": {
           "type": "rating_stars",
           "disabled": true,
@@ -183,13 +179,6 @@
             "margin_bottom": 15
           }
         },
-        "kaching_bundles_app_block_pVDELM": {
-          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
-          "settings": {
-            "product": "{{product}}",
-            "manual_deal_block_id": ""
-          }
-        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -260,7 +249,6 @@
         "text_tibK9R",
         "title",
         "custom_liquid_76agAE",
-        "judge_me_reviews_preview_badge_qmPRCH",
         "rating_stars_eT6Tpw",
         "text_LetppV",
         "icon_with_text_Wie6Vw",
@@ -269,7 +257,6 @@
         "custom_liquid_rLxYrM",
         "price",
         "quantity_selector_yyhHqB",
-        "kaching_bundles_app_block_pVDELM",
         "buy_buttons",
         "custom_liquid_4W99Rr",
         "tp_reviews_8xGj9X",
@@ -666,7 +653,6 @@
         "video_slide_jHRGx9": {
           "type": "video_slide",
           "settings": {
-            "video": "",
             "loop": false,
             "muted_autoplay": false,
             "display_play_btn": true,
@@ -680,7 +666,6 @@
         "video_slide_KqgbFC": {
           "type": "video_slide",
           "settings": {
-            "video": "",
             "loop": false,
             "muted_autoplay": false,
             "display_play_btn": true,
@@ -694,7 +679,6 @@
         "video_slide_KRgCYL": {
           "type": "video_slide",
           "settings": {
-            "video": "",
             "loop": false,
             "muted_autoplay": false,
             "display_play_btn": true,
@@ -708,7 +692,6 @@
         "video_slide_Ucak4E": {
           "type": "video_slide",
           "settings": {
-            "video": "",
             "loop": false,
             "muted_autoplay": false,
             "display_play_btn": true,
@@ -887,20 +870,6 @@
     },
     "1776127271c4227f62": {
       "type": "apps",
-      "blocks": {
-        "judge_me_reviews_review_widget_GLPLfw": {
-          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-            "review_data": "sample_data",
-            "max_width": 1200,
-            "show_shop_reviews": false,
-            "empty_state": "empty_widget"
-          }
-        }
-      },
-      "block_order": [
-        "judge_me_reviews_review_widget_GLPLfw"
-      ],
       "settings": {
         "include_margins": true
       }
