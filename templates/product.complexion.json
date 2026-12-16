@@ -23,7 +23,8 @@
         "mobile_preview_media": false,
         "mobile_padding_top": 16,
         "desktop_padding_top": 32,
-        "desktop_padding_bottom": 12
+        "desktop_padding_bottom": 12,
+        "reference_icons": true
       },
       "blocks": {
         "ribbon": {
@@ -31,7 +32,7 @@
           "settings": {
             "layout": "ribbon",
             "heading": "",
-            "detail": "The skin tone adapting foundation",
+            "detail": "The viral skin tone adapting foundation",
             "size": 14,
             "spacing": 0
           }
@@ -39,24 +40,25 @@
         "edit": {
           "type": "editorial_note",
           "settings": {
-            "layout": "plain",
-            "heading": "Love Skin",
-            "detail": "The complexion edit",
+            "layout": "social",
+            "heading": "Lisa",
+            "detail": "and 1M+ Others Love Smooche",
             "size": 14,
-            "spacing": 16,
+            "spacing": 14,
             "image": "shopify://shop_images/love-complexion-2.png",
             "extra": "shopify://shop_images/love-complexion-5.png",
-            "third": "shopify://shop_images/love-complexion-7.png"
+            "third": "shopify://shop_images/love-complexion-7.png",
+            "verified": true
           }
         },
         "finish": {
           "type": "editorial_note",
           "settings": {
-            "layout": "highlight",
-            "heading": "★★★★★",
-            "detail": "Light coverage · Natural finish",
-            "size": 15,
-            "spacing": 8
+            "layout": "score",
+            "heading": "",
+            "detail": "4.8/5 (351,837 reviews)",
+            "size": 16,
+            "spacing": 6
           }
         },
         "title": {
@@ -79,10 +81,10 @@
           "type": "editorial_note",
           "settings": {
             "layout": "plain",
-            "heading": "Preview",
-            "detail": "This product is not available to buy.",
-            "size": 14,
-            "spacing": 12
+            "heading": "Design preview",
+            "detail": "Smooche imagery, offers &amp; reviews · Not for sale",
+            "size": 12,
+            "spacing": 8
           }
         },
         "description": {
@@ -95,30 +97,34 @@
         "promo": {
           "type": "editorial_note",
           "settings": {
-            "layout": "offer",
-            "heading": "◷  HOLIDAY EDIT",
-            "detail": "·  Explore the duo",
+            "layout": "campaign",
+            "heading": "Holiday Sale",
+            "detail": "Discover our holiday offer",
             "size": 14,
-            "spacing": 18
+            "spacing": 24,
+            "emphasis": "Live!",
+            "radius": 10,
+            "tint": "#b84a5c",
+            "background": "linear-gradient(90deg, #ffffff 0%, #fff6f9 35%, #fce3eb 65%, #f7cfdc 100%)"
           }
         },
         "deal": {
           "type": "editorial_note",
           "settings": {
             "layout": "line",
-            "heading": "One for home, one for your makeup bag",
-            "detail": "The duo works out at £24.95 per bottle.",
+            "heading": "Holiday sale · Limited quantities",
+            "detail": "Smooche campaign preview",
             "size": 16,
             "spacing": 14,
-            "meter": 58
+            "meter": 93
           }
         },
         "saving": {
           "type": "editorial_note",
           "settings": {
             "layout": "split",
-            "heading": "Save 58% on the duo",
-            "detail": "Compared with £119.80",
+            "heading": "93% sold",
+            "detail": "Holiday sale · Example only",
             "size": 14,
             "spacing": 8
           }
@@ -156,8 +162,8 @@
           "type": "editorial_note",
           "settings": {
             "layout": "split",
-            "heading": "●  Product preview",
-            "detail": "United Kingdom  🇬🇧",
+            "heading": "Shipping preview",
+            "detail": "United Kingdom 🇬🇧",
             "size": 14,
             "spacing": 12
           }
@@ -166,11 +172,11 @@
           "type": "editorial_note",
           "settings": {
             "layout": "card",
-            "heading": "Finding your shade",
-            "detail": "Blend a little along your jawline and step into daylight. Give the colour a moment to settle before deciding if it’s a match.",
+            "heading": "30-day money-back guarantee",
+            "detail": "Smooche offers a refund if the shade doesn’t suit you. This preview is for display only.",
             "size": 16,
             "spacing": 28,
-            "image": "shopify://shop_images/love-complexion-4.png"
+            "image": "shopify://shop_images/sm-reference-guarantee.png"
           }
         },
         "question0": {
@@ -212,13 +218,13 @@
         "question3": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "What’s the coverage like?",
+            "heading": "How does the guarantee work?",
             "icon": "none",
             "collapse_icon": "plus",
             "margin_top": 0,
             "margin_bottom": 0,
             "display_top_border": true,
-            "content": "<p>Think light, buildable coverage. Start with one thin layer and tap a little more only where you want extra coverage.</p>"
+            "content": "<p>The promotion shown here belongs to Smooche. This product is a design sample and cannot be ordered from Love Skin.</p>"
           }
         },
         "question4": {
@@ -244,15 +250,26 @@
             "display_top_border": true,
             "content": "<p>This preview is unavailable to order. For help with an existing order, please <a href=\"/pages/contact\">contact us</a>.</p>"
           }
+        },
+        "pay": {
+          "type": "editorial_note",
+          "settings": {
+            "layout": "payment",
+            "detail": "or 4 interest-free payments of <strong>£9.98</strong> with",
+            "image": "shopify://shop_images/sm-reference-afterpay.png",
+            "size": 14,
+            "spacing": 10
+          }
         }
       },
       "block_order": [
+        "preview",
         "ribbon",
         "edit",
         "finish",
         "title",
         "price",
-        "preview",
+        "pay",
         "description",
         "promo",
         "deal",
@@ -273,51 +290,72 @@
       "type": "editorial-cards",
       "settings": {
         "layout": "stories",
-        "heading": "Three ways to wear the same foundation",
-        "eyebrow": "THE LOVE SKIN EDIT",
+        "heading": "Why over a million women chose Smooche",
+        "eyebrow": "300,000+ REVIEWS",
         "panel": "#f9f9f9",
         "card": "#ffffff",
-        "heading_size": 36
+        "heading_size": 36,
+        "review_stars": true
       },
       "blocks": {
         "item0": {
           "type": "item",
           "settings": {
-            "title": "For the five-minute face",
-            "label": "01   /   FINGERTIPS",
-            "text": "<p>Warm a small dot between your fingers. Sweep it over the centre of your face and press the rest around your nose. Leave your freckles showing.</p>",
-            "image": "shopify://shop_images/love-complexion-5.png"
+            "title": "Eight hours of wear",
+            "text": "<p>Amber T. describes how the colour changed as she blended it and how the shade looked at the end of the day.</p>",
+            "label": "Smooche review",
+            "image": "shopify://shop_images/sm-reference-look0.jpg"
           }
         },
         "item1": {
           "type": "item",
           "settings": {
-            "title": "For a little more polish",
-            "label": "02   /   BRUSH",
-            "text": "<p>Buff in small circles, working from the middle of your cheeks towards your hairline. Use the last traces on the brush to soften the edges.</p>",
-            "image": "shopify://shop_images/love-complexion-7.png"
+            "title": "A makeup artist’s pick",
+            "text": "<p>Olivia M. shares how she uses this foundation on textured skin and why it earned a place in her own routine.</p>",
+            "label": "Smooche review",
+            "image": "shopify://shop_images/sm-reference-look1.jpg"
           }
         },
         "item2": {
           "type": "item",
           "settings": {
-            "title": "For a barely-there veil",
-            "label": "03   /   SPONGE",
-            "text": "<p>Dampen your sponge and squeeze out the excess water. Press gently over the skin, turning to a clean side as you go.</p>",
-            "image": "shopify://shop_images/love-complexion-6.png"
+            "title": "A softer finish around the eyes",
+            "text": "<p>Claire R. shares her experience applying a thin layer around her eyes.</p>",
+            "label": "Smooche review",
+            "image": "shopify://shop_images/sm-reference-look2.jpg"
+          }
+        },
+        "item3": {
+          "type": "item",
+          "settings": {
+            "title": "A freshly moisturised look",
+            "text": "<p>Olivia L. talks about the contrast she noticed between her cheeks after blending the foundation on one side.</p>",
+            "label": "Smooche review",
+            "image": "shopify://shop_images/sm-reference-look3.jpg"
+          }
+        },
+        "item4": {
+          "type": "item",
+          "settings": {
+            "title": "How it sits over serum",
+            "text": "<p>Marianne B. describes pressing in her serum before she applies her base.</p>",
+            "label": "Smooche review",
+            "image": "shopify://shop_images/sm-reference-look4.jpg"
           }
         }
       },
       "block_order": [
         "item0",
         "item1",
-        "item2"
+        "item2",
+        "item3",
+        "item4"
       ]
     },
     "blend": {
       "type": "image-with-text",
       "settings": {
-        "image": "shopify://shop_images/love-complexion-3.png",
+        "image": "shopify://shop_images/sm-reference-blend.png",
         "desktop_content_position": "middle",
         "padding_top": 20,
         "padding_bottom": 40
@@ -326,14 +364,16 @@
         "title": {
           "type": "heading",
           "settings": {
-            "heading": "A foundation that changes as you blend",
-            "highlight": "as you blend"
+            "heading": "Foundation that adapts to you",
+            "highlight": "adapts to you"
           }
         },
         "body": {
           "type": "text",
           "settings": {
-            "text": "<p>The first thing you’ll notice is the colour. It starts out almost white. A few light strokes bring out a soft beige tint, so you can follow the blend from your cheeks to your jawline. Keep it sheer or build up just around your nose and chin.</p><p><strong>✧  Lightweight layers　　 ✧  Soft finish</strong></p>"
+            "text": "<p>A pale cream blends into a natural-looking tint for fair to medium complexions. Smooth a little over your cheeks and blend towards your jawline for light coverage with a soft finish.</p>",
+            "feature_one": "Tone-adapting colour",
+            "feature_two": "Soft-focus coverage"
           }
         }
       },
@@ -365,31 +405,34 @@
         "image": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/love-complexion-7.png"
+            "image": "shopify://shop_images/sm-reference-science.jpg"
           }
         },
         "feature0": {
           "type": "icon",
           "settings": {
             "icon": "eye",
-            "title": "Watch the shade develop",
-            "text": "<p>Start with a fine layer. As the colour comes through, check the match along your jawline.</p>"
+            "title": "Adaptive pigments",
+            "text": "<p>Colour appears as you blend the cream into the skin.</p>",
+            "symbol": "line0"
           }
         },
         "feature1": {
           "type": "icon",
           "settings": {
             "icon": "heart",
-            "title": "Keep your skin in the picture",
-            "text": "<p>Take a lighter touch over freckles and smile lines. A little texture is part of the finish.</p>"
+            "title": "Softer-looking texture",
+            "text": "<p>A light layer helps soften the appearance of uneven tone and fine lines.</p>",
+            "symbol": "line1"
           }
         },
         "feature2": {
           "type": "icon",
           "settings": {
             "icon": "star",
-            "title": "Build just where you need it",
-            "text": "<p>Press a second layer around the nose or chin without covering the rest of your face again.</p>"
+            "title": "Up to 16 hours of wear",
+            "text": "<p>Smooche describes a light finish designed for long days.</p>",
+            "symbol": "line2"
           }
         },
         "link": {
@@ -413,43 +456,47 @@
       "type": "editorial-cards",
       "settings": {
         "layout": "steps",
-        "heading": "From the first dot to the final blend"
+        "heading": "What can you expect from regular use?"
       },
       "blocks": {
         "item0": {
           "type": "item",
           "settings": {
-            "title": "Start with skincare",
-            "label": "Prep",
-            "text": "<p>Let moisturiser and SPF settle before you reach for your base.</p>",
-            "image": "shopify://shop_images/love-complexion-6.png"
+            "title": "An even finish",
+            "label": "First blend",
+            "text": "<p>Colour develops as you blend the cream from the centre of the face outwards.</p>",
+            "image": "shopify://shop_images/sm-reference-gallery2.png",
+            "symbol": "step0"
           }
         },
         "item1": {
           "type": "item",
           "settings": {
-            "title": "Less than a pump",
-            "label": "First touch",
-            "text": "<p>Put a small amount on your hand so you can control how much you pick up.</p>",
-            "image": "shopify://shop_images/love-complexion-4.png"
+            "title": "Comfort under makeup",
+            "label": "1 month",
+            "text": "<p>Glycerin helps hold moisture in the skin throughout the day.</p>",
+            "image": "shopify://shop_images/sm-reference-gallery3.jpg",
+            "symbol": "step1"
           }
         },
         "item2": {
           "type": "item",
           "settings": {
-            "title": "Work outwards",
-            "label": "Blend",
-            "text": "<p>Start in the centre of your face. Soften the edges around your jaw and hairline.</p>",
-            "image": "shopify://shop_images/love-complexion-5.png"
+            "title": "A rested appearance",
+            "label": "2 months",
+            "text": "<p>Smooche describes a more even look between applications.</p>",
+            "image": "shopify://shop_images/sm-reference-gallery6.jpg",
+            "symbol": "step2"
           }
         },
         "item3": {
           "type": "item",
           "settings": {
-            "title": "Step into daylight",
-            "label": "Finish",
-            "text": "<p>Check the colour beside a window. Tap a little more over any areas you missed.</p>",
-            "image": "shopify://shop_images/love-complexion-2.png"
+            "title": "A lighter routine",
+            "label": "3+ months",
+            "text": "<p>You may prefer a thinner layer as your routine evolves. Results vary.</p>",
+            "image": "shopify://shop_images/sm-reference-gallery1.png",
+            "symbol": "step3"
           }
         }
       },
@@ -464,31 +511,31 @@
       "type": "editorial-cards",
       "settings": {
         "layout": "numbers",
-        "heading": "Your base at a glance"
+        "heading": "What Smooche customers reported"
       },
       "blocks": {
         "item0": {
           "type": "item",
           "settings": {
-            "title": "Light first layer",
-            "label": "01",
-            "text": "<p>Start with a small dot on each cheek.</p>"
+            "title": "Felt the shade matched right away",
+            "label": "97%",
+            "text": "<p>Smooche’s eight-week customer panel</p>"
           }
         },
         "item1": {
           "type": "item",
           "settings": {
-            "title": "Ways to build",
-            "label": "02",
-            "text": "<p>Tap with fingers or buff with a brush.</p>"
+            "title": "Saw a more even complexion",
+            "label": "98%",
+            "text": "<p>Smooche’s eight-week customer panel</p>"
           }
         },
         "item2": {
           "type": "item",
           "settings": {
-            "title": "Points to check",
-            "label": "03",
-            "text": "<p>Nose, hairline and jawline.</p>"
+            "title": "Liked how light it felt",
+            "label": "95%",
+            "text": "<p>Smooche’s eight-week customer panel</p>"
           }
         }
       },
@@ -501,22 +548,23 @@
     "compare": {
       "type": "comparison-table",
       "settings": {
-        "title": "Why Love Skin?",
+        "title": "Why Smooche?",
         "text": "",
-        "us_label": "Love Skin",
-        "others_label": "Fixed shade",
+        "us_label": "Smooche",
+        "others_label": "OTHERS",
         "benefit_color_scheme": "background-2",
         "color_scheme": "background-2",
         "checkmark_color": "#d97893",
         "corner_radius": 8,
         "padding_top": 56,
-        "padding_bottom": 56
+        "padding_bottom": 56,
+        "reference_icons": true
       },
       "blocks": {
         "row0": {
           "type": "row",
           "settings": {
-            "benefit": "Colour appears as you blend",
+            "benefit": "Tone-adapting pigment",
             "us": true,
             "others": false
           }
@@ -524,15 +572,15 @@
         "row1": {
           "type": "row",
           "settings": {
-            "benefit": "Can be applied with a brush",
+            "benefit": "SPF 15",
             "us": true,
-            "others": true
+            "others": false
           }
         },
         "row2": {
           "type": "row",
           "settings": {
-            "benefit": "Starts as an ivory cream",
+            "benefit": "16+ hour wear",
             "us": true,
             "others": false
           }
@@ -540,15 +588,15 @@
         "row3": {
           "type": "row",
           "settings": {
-            "benefit": "Works over moisturiser",
+            "benefit": "Light texture",
             "us": true,
-            "others": true
+            "others": false
           }
         },
         "row4": {
           "type": "row",
           "settings": {
-            "benefit": "Tint develops on the skin",
+            "benefit": "Smooth over fine lines",
             "us": true,
             "others": false
           }
@@ -566,53 +614,53 @@
       "type": "editorial-cards",
       "settings": {
         "layout": "tiles",
-        "heading": "What’s behind the finish?",
-        "intro": "<p>From the first swipe to the final touch, here’s what to look for as you blend.</p>"
+        "heading": "Inside the formula",
+        "intro": "<p>A closer look at Smooche’s pigments and skincare ingredients.</p>"
       },
       "blocks": {
         "item0": {
           "type": "item",
           "settings": {
-            "title": "The cream",
+            "title": "SPF 15",
             "label": "",
-            "text": "<p>A pale starting point makes it easy to see where you’ve applied your base.</p>",
-            "image": "shopify://shop_images/love-complexion-4.png"
+            "text": "<p>The sun protection factor shown on the original formula.</p>",
+            "image": "shopify://shop_images/sm-reference-ingredient0.jpg"
           }
         },
         "item1": {
           "type": "item",
           "settings": {
-            "title": "The colour",
+            "title": "Glycerin",
             "label": "",
-            "text": "<p>Watch the tint appear as you work it in.</p>",
-            "image": "shopify://shop_images/love-complexion-3.png"
+            "text": "<p>Helps retain moisture.</p>",
+            "image": "shopify://shop_images/sm-reference-ingredient1.jpg"
           }
         },
         "item2": {
           "type": "item",
           "settings": {
-            "title": "The texture",
+            "title": "Adaptive pigments",
             "label": "",
-            "text": "<p>Small, circular strokes spread a thin layer over skin.</p>",
-            "image": "shopify://shop_images/love-complexion-7.png"
+            "text": "<p>Release colour as you blend.</p>",
+            "image": "shopify://shop_images/sm-reference-ingredient2.jpg"
           }
         },
         "item3": {
           "type": "item",
           "settings": {
-            "title": "The finish",
+            "title": "Natural finish",
             "label": "",
-            "text": "<p>A little natural skin texture still shows through.</p>",
-            "image": "shopify://shop_images/love-complexion-2.png"
+            "text": "<p>Sheer coverage lets skin texture show through.</p>",
+            "image": "shopify://shop_images/sm-reference-ingredient3.jpg"
           }
         },
         "item4": {
           "type": "item",
           "settings": {
-            "title": "The tools",
+            "title": "Mica",
             "label": "",
-            "text": "<p>Use a soft brush or a damp sponge to adjust the finish.</p>",
-            "image": "shopify://shop_images/love-complexion-6.png"
+            "text": "<p>Catches light for a soft sheen.</p>",
+            "image": "shopify://shop_images/sm-reference-ingredient4.jpg"
           }
         }
       },
@@ -631,7 +679,8 @@
         "collapse_icon": "plus",
         "display_top_border": false,
         "padding_top": 52,
-        "padding_bottom": 52
+        "padding_bottom": 52,
+        "reference_icons": true
       },
       "blocks": {
         "faq0": {
@@ -726,37 +775,40 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "The Love Skin difference"
+            "heading": "The Smooche difference"
           }
         },
         "image": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/love-complexion-2.png"
+            "image": "shopify://shop_images/sm-reference-difference.png"
           }
         },
         "feature0": {
           "type": "icon",
           "settings": {
             "icon": "heart",
-            "title": "Room for real skin",
-            "text": "<p>Freckles, pores and smile lines belong in the picture.</p>"
+            "title": "Watch the colour develop",
+            "text": "<p>See the tint appear as you blend.</p>",
+            "symbol": "feature0"
           }
         },
         "feature1": {
           "type": "icon",
           "settings": {
             "icon": "star",
-            "title": "Makeup on your terms",
-            "text": "<p>A sheer wash today, a little more coverage tomorrow.</p>"
+            "title": "A community of over a million",
+            "text": "<p>Smooche’s foundation has found a following around the world.</p>",
+            "symbol": "feature1"
           }
         },
         "feature2": {
           "type": "icon",
           "settings": {
             "icon": "chat_bubble",
-            "title": "Straight answers",
-            "text": "<p>A shade that changes still has a range. Check the match in daylight.</p>"
+            "title": "Vegan and cruelty-free",
+            "text": "<p>Part of the Smooche approach to everyday makeup.</p>",
+            "symbol": "feature2"
           }
         },
         "link": {

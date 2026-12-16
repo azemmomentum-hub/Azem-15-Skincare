@@ -39,7 +39,9 @@
               >
                 {% if section.settings.icon_position != 'next-to-title' %}
                   <div class="icons-with-text__icon__icon icons-with-text__icon__icon--{{ section.settings.icon_size }} color-{{ section.settings.icon_color }}">
-                    {%- if block.settings.image != blank -%}
+                    {%- if block.settings.symbol != blank and block.settings.symbol != 'none' -%}
+                    <span class="editorial-symbol{% if block.settings.symbol contains 'line' %} editorial-symbol--line{% endif %}" aria-hidden="true">{% render 'editorial-icon', symbol: block.settings.symbol %}</span>
+                  {%- elsif block.settings.image != blank -%}
                       <img
                         src="{{ block.settings.image | image_url: width: 300 }}"
                         {% if block.settings.image.alt != blank %}
@@ -60,7 +62,9 @@
                   <h3 class="icons-with-text__icon__title {{ section.settings.icon_heading_size }}">
                     {% if section.settings.icon_position == 'next-to-title' %}
                       <div class="icons-with-text__icon__icon icons-with-text__icon__icon--title icons-with-text__icon__icon--{{ section.settings.icon_size }} color-{{ section.settings.icon_color }}">
-                        {%- if block.settings.image != blank -%}
+                        {%- if block.settings.symbol != blank and block.settings.symbol != 'none' -%}
+                    <span class="editorial-symbol{% if block.settings.symbol contains 'line' %} editorial-symbol--line{% endif %}" aria-hidden="true">{% render 'editorial-icon', symbol: block.settings.symbol %}</span>
+                  {%- elsif block.settings.image != blank -%}
                           <img
                             src="{{ block.settings.image | image_url: width: 300 }}"
                             {% if block.settings.image.alt != blank %}
@@ -165,7 +169,10 @@
   "name": "Icons with content",
   "class": "section",
   "disabled_on": {
-    "groups": ["header", "footer"]
+    "groups": [
+      "header",
+      "footer"
+    ]
   },
   "settings": [
     {
@@ -184,7 +191,7 @@
           "value": "background-1",
           "label": "t:sections.all.colors.background_1.label"
         },
-        { 
+        {
           "value": "background-2",
           "label": "t:sections.all.colors.background_2.label"
         },
@@ -481,7 +488,7 @@
       "id": "custom_colors_solid_button_text",
       "default": "#ffffff",
       "label": "Solid button label"
-    },
+    }
   ],
   "blocks": [
     {
@@ -688,6 +695,42 @@
           "id": "text",
           "default": "<p>Pair text with an icon to focus on your chosen product, collection, or blog post</p>",
           "label": "Text"
+        },
+        {
+          "type": "select",
+          "id": "symbol",
+          "label": "Editorial icon",
+          "default": "none",
+          "options": [
+            {
+              "value": "none",
+              "label": "Use theme icon or image"
+            },
+            {
+              "value": "line0",
+              "label": "Adaptive pigment"
+            },
+            {
+              "value": "line1",
+              "label": "Soft focus"
+            },
+            {
+              "value": "line2",
+              "label": "Wear time"
+            },
+            {
+              "value": "feature0",
+              "label": "Results"
+            },
+            {
+              "value": "feature1",
+              "label": "Customers"
+            },
+            {
+              "value": "feature2",
+              "label": "Cruelty free"
+            }
+          ]
         }
       ]
     },

@@ -7,7 +7,7 @@
     <div class="beauty-track" tabindex="0" role="region" aria-label="{{ section.settings.heading | escape }}">
       {% for block in section.blocks %}
         <article {{ block.shopify_attributes }}>
-          {% if mode == 'steps' %}<h3>{{ block.settings.label | escape }}</h3>{% endif %}
+          {% if mode == 'steps' %}{% if block.settings.symbol != blank and block.settings.symbol != 'none' %}<span class="editorial-symbol" aria-hidden="true">{% render 'editorial-icon', symbol: block.settings.symbol %}</span>{% endif %}<h3>{{ block.settings.label | escape }}</h3>{% endif %}
           <div class="beauty-card">
             {%- if block.settings.video != blank -%}
               {{ block.settings.video | video_tag: controls: true, preload: 'none', image_size: '640x', playsinline: true }}
@@ -15,7 +15,7 @@
               {{ block.settings.image | image_url: width: 960 | image_tag: loading: 'lazy', sizes: '(max-width: 749px) 80vw, 360px', widths: '240,360,540,720,960' }}
             {%- endif -%}
             <div class="beauty-copy">
-              {% if mode != 'steps' and block.settings.label != blank %}<strong>{{ block.settings.label | escape }}</strong>{% endif %}
+              {% if mode != 'steps' and block.settings.label != blank %}<strong>{% if mode == 'stories' and section.settings.review_stars %}<span class="editorial-score"><span aria-hidden="true">{% for n in (1..5) %}{% render 'editorial-icon', symbol: 'star' %}{% endfor %}</span></span>{% endif %}{{ block.settings.label | escape }}</strong>{% endif %}
               <h3>{{ block.settings.title | escape }}</h3>
               {{ block.settings.text }}
               {% if block.settings.link != blank %}<a href="{{ block.settings.link }}">{{ block.settings.cta | escape }}</a>{% endif %}
@@ -25,9 +25,9 @@
       {% endfor %}
     </div>
     {% if mode != 'steps' and section.blocks.size > 1 %}
-      <div class="beauty-nav">
-        <button type="button" aria-label="Previous slide" data-step="-1">{% render 'icon-caret' %}</button>
-        <button type="button" aria-label="Next slide" data-step="1">{% render 'icon-caret' %}</button>
+      <div class="beauty-nav beauty-nav--arrows">
+        <button type="button" aria-label="Previous slide" data-step="-1">{% render 'editorial-icon', symbol: 'prev' %}</button>
+        <button type="button" aria-label="Next slide" data-step="1">{% render 'editorial-icon', symbol: 'next' %}</button>
       </div>
     {% endif %}
   </div>
@@ -197,6 +197,12 @@
       "step": 2,
       "unit": "px",
       "default": 10
+    },
+    {
+      "type": "checkbox",
+      "id": "review_stars",
+      "label": "Display review stars",
+      "default": false
     }
   ],
   "blocks": [
@@ -239,6 +245,34 @@
           "type": "url",
           "id": "link",
           "label": "Link"
+        },
+        {
+          "type": "select",
+          "id": "symbol",
+          "label": "Timeline icon",
+          "default": "none",
+          "options": [
+            {
+              "value": "none",
+              "label": "None"
+            },
+            {
+              "value": "step0",
+              "label": "First use"
+            },
+            {
+              "value": "step1",
+              "label": "Month one"
+            },
+            {
+              "value": "step2",
+              "label": "Month two"
+            },
+            {
+              "value": "step3",
+              "label": "Month three"
+            }
+          ]
         }
       ]
     }

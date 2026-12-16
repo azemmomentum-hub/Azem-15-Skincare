@@ -142,7 +142,7 @@
                     {% if section.settings.collapse_icon == 'carret' %}
                       {% render 'icon-caret' %}
                     {% else %}
-                      {% render 'icon-plus' %}
+                      {% if section.settings.reference_icons %}<span class="editorial-symbol editorial-symbol--plus" aria-hidden="true">{% render 'editorial-icon', symbol: 'plus' %}{% render 'editorial-icon', symbol: 'minus' %}</span>{% else %}{% render 'icon-plus' %}{% endif %}
                     {% endif %}
                   </summary>
                 </details>
@@ -172,7 +172,10 @@
   "tag": "section",
   "class": "section",
   "disabled_on": {
-    "groups": ["header", "footer"]
+    "groups": [
+      "header",
+      "footer"
+    ]
   },
   "settings": [
     {
@@ -500,6 +503,12 @@
       "id": "custom_contaner_colors_text",
       "default": "#2E2A39",
       "label": "Text"
+    },
+    {
+      "type": "checkbox",
+      "id": "reference_icons",
+      "label": "Use reference icons",
+      "default": false
     }
   ],
   "blocks": [

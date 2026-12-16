@@ -118,3 +118,55 @@
  #MainContent .quantity-break__label,#MainContent .quantity-break__price{font-size:16px}
  #MainContent .quantity-break__benefit{margin-left:4px;padding:1px 5px;font-size:10px}
 }
+
+/* Product information blocks. Sizes follow the width of the information column. */
+#MainContent .editorial-social,.editorial-social>span,.editorial-social>div,.editorial-score,.editorial-score>span{display:flex;align-items:center}
+#MainContent .editorial-social{gap:8px;font-size:var(--note-size);line-height:1.2}
+.editorial-social img{width:25px;height:25px;border-radius:50%;border:2px solid white;object-fit:cover}
+.editorial-social img+img{margin-left:-8px}
+.editorial-social>div{gap:3px;flex-wrap:wrap}
+.editorial-social strong{font:var(--font-heading-weight) 1em/1.2 var(--font-heading-family)}
+.editorial-social svg{width:14px;height:14px;flex:none}
+.editorial-score{gap:6px;line-height:20px}
+.editorial-score>span{gap:2px;color:#df8096}
+.editorial-score svg{height:16px;width:16px}
+#MainContent .campaign-wrap{container-type:inline-size}
+.campaign-panel,.campaign-panel>span{display:flex;justify-content:center;align-items:center;gap:2px var(--space-sale);min-width:0}
+.campaign-panel{--space-sale:8px;flex-wrap:wrap;min-height:42px;padding:6px 8px;border:1px solid #f0d3dd;border-radius:var(--sale-radius);background:var(--sale-bg);color:#1c1418;line-height:20px;text-align:center}
+.campaign-panel :is(svg,img){width:15px;height:15px;flex:none;color:var(--ink-sale)}
+.campaign-panel strong{font-size:15px;font-weight:500;-webkit-text-stroke:.5px #1c1418;letter-spacing:.07em;text-transform:uppercase}
+.campaign-panel em,.campaign-panel b{font-style:normal;color:var(--ink-sale);-webkit-text-stroke:0}
+.campaign-panel b{font-weight:400;font-size:13px}
+.campaign-panel>span+span{color:#7a5a66;font-size:12.5px}
+@container (max-width:419px){
+ .campaign-panel{--space-sale:5px;padding-inline:6px}
+ .campaign-panel strong{font-size:12.5px;letter-spacing:.06em}
+ .campaign-panel>span+span{font-size:12px}
+}
+@container (max-width:349px){
+ .campaign-panel>span+span{flex-basis:100%}
+ .campaign-panel b{display:none}
+}
+#MainContent .pdp-note--payment{font-size:var(--note-size);gap:5px;flex-wrap:wrap}
+#MainContent .pdp-note--payment img{order:2;width:60px;height:21px;object-fit:contain;border-radius:0}
+#MainContent .pdp-note--payment strong{display:none}
+#MainContent .editorial-symbol{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle}
+.editorial-symbol svg{width:24px;height:24px}
+.editorial-symbol--line{background:#fff1f4;color:#d97792;width:42px;height:42px;border-radius:10px}
+.editorial-symbol--line svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.editorial-symbol--brand svg{width:110px;height:30px}
+.editorial-symbol--small svg{width:20px;height:20px}
+.editorial-symbol--plus svg{width:19px;height:19px;stroke-width:10}
+details:not([open]) .editorial-symbol--plus svg+svg,details[open] .editorial-symbol--plus svg:first-child{display:none}
+#MainContent .editorial-pair{display:flex;align-items:center;gap:20px;font-size:15px;font-weight:600;margin-top:22px}
+.editorial-pair>span{display:flex;align-items:center;gap:9px}
+#MainContent .beauty-nav button svg{transform:none;width:16px;height:16px}
+#MainContent .beauty--steps article:has(.editorial-symbol):after{display:none}
+.beauty--steps .editorial-symbol{position:absolute;left:50%;top:0;transform:translateX(-50%);background:#fff;color:var(--rose);border-radius:50%;border:1px solid #f4c9d4;width:34px;height:34px}
+@media(max-width:749px){.beauty--steps .editorial-symbol{left:10px;width:25px;height:25px}.beauty--steps .editorial-symbol svg{width:16px;height:16px}}
+
+#MainContent .accordion__summary .editorial-symbol--plus{position:absolute;right:0;top:calc(50% - 10px)}
+#MainContent .icons-with-text__icon__icon:has(.editorial-symbol--line){--icon-size:42px}
+#MainContent .icons-with-text__icon__icon .editorial-symbol--line svg{width:24px;height:24px}
+#MainContent .beauty-copy .editorial-score{margin-bottom:10px}
+#MainContent .product__info-container:has(.editorial-social) .pdp-note--plain{font-size:12px;color:#69404d}

@@ -118,6 +118,12 @@
               {%- when 'text' -%}
                 <div class="image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
                   {{ block.settings.text }}
+                  {% if block.settings.feature_one != blank or block.settings.feature_two != blank %}
+                    <div class="editorial-pair">
+                      {% if block.settings.feature_one != blank %}<span><span class="editorial-symbol editorial-symbol--small" aria-hidden="true">{% render 'editorial-icon', symbol: 'sparkle' %}</span>{{ block.settings.feature_one | escape }}</span>{% endif %}
+                      {% if block.settings.feature_two != blank %}<span><span class="editorial-symbol editorial-symbol--small" aria-hidden="true">{% render 'editorial-icon', symbol: 'cover' %}</span>{{ block.settings.feature_two | escape }}</span>{% endif %}
+                    </div>
+                  {% endif %}
                 </div>
               {%- when 'button' -%}
                 {%- if block.settings.button_label != blank -%}
@@ -146,7 +152,10 @@
   "name": "t:sections.image-with-text.name",
   "class": "section",
   "disabled_on": {
-    "groups": ["header", "footer"]
+    "groups": [
+      "header",
+      "footer"
+    ]
   },
   "settings": [
     {
@@ -612,6 +621,16 @@
           ],
           "default": "body",
           "label": "t:sections.image-with-text.blocks.text.settings.text_style.label"
+        },
+        {
+          "type": "text",
+          "id": "feature_one",
+          "label": "First icon label"
+        },
+        {
+          "type": "text",
+          "id": "feature_two",
+          "label": "Second icon label"
         }
       ]
     },
