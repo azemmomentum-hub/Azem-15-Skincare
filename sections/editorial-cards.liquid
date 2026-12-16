@@ -200,6 +200,25 @@
  .edit-stories .ed-progress{display:block}
  .edit-stories .ed-nav{margin:16px 16px 0}
 }
+.edit-steps{border-top:1px solid #e5e5e5}
+.edit-steps .page-width{border:0}
+.edit-steps h2{max-width:14.8em;letter-spacing:-.026em}
+.ed-date{text-transform:capitalize}
+.ed-symbol svg{width:24px;height:24px}
+.edit-steps .ed-content{align-content:start}
+@media(min-width:750px){
+ .edit-stories .ed-list{min-height:368px}
+ .edit-stories article:nth-child(2) .ed-content{gap:12px;padding-block:26px}
+ .edit-stories article:nth-child(2) .ed-media{height:331px}
+ .edit-stories .ed-media{align-self:center}
+}
+@media(max-width:749px){
+ .edit-stories .ed-content{min-height:395px}
+ .edit-stories .ed-product{margin-top:auto}
+ .edit-steps h2{max-width:14.8em}
+ .edit-numbers h3{font-size:15px}
+ .edit-tiles{padding-bottom:calc(var(--pad-mobile) + 8px)}
+}
 {% endstylesheet %}
 {% javascript %}
 if (!customElements.get('editorial-track')) customElements.define('editorial-track', class extends HTMLElement {

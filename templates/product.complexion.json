@@ -163,7 +163,7 @@
           "settings": {
             "layout": "card",
             "heading": "30-day money-back guarantee",
-            "detail": "Smooche offers a refund within 30 days if the foundation doesn’t blend with your complexion.*",
+            "detail": "If the shade doesn’t blend with your complexion, Smooche offers a refund within 30 days.*",
             "size": 16,
             "spacing": 28,
             "image": "shopify://shop_images/sm-reference-guarantee.png"
@@ -307,7 +307,7 @@
         "item0": {
           "type": "item",
           "settings": {
-            "title": "The Colour Held For Eight Hours",
+            "title": "The Colour Stayed True For Eight Hours",
             "text": "<p>Amber tried it on the back of her hand and watched the colour shift. Eight hours later, the shade on her face still looked the same, without an orange cast.</p>",
             "label": "Amber T.",
             "image": "shopify://shop_images/sm-reference-look0.jpg",
@@ -392,7 +392,7 @@
         "body": {
           "type": "text",
           "settings": {
-            "text": "<p>A white cream turns into a soft, natural tint as you blend. Designed for fair to medium skin, it helps to even out redness and soften the look of fine lines and blemishes. A thin layer gives you light coverage and SPF 15. Start at the centre of your face and work outwards, adding a touch more wherever you want it.</p>",
+            "text": "<p>A white cream turns into a soft, natural tint as you blend. Designed for fair to medium skin, it helps to even out redness and soften the look of fine lines and blemishes. A thin layer gives you light coverage and SPF 15. Start at the centre of your face and work outwards, adding a touch more wherever you want it. For a softer edge along your jaw, use what’s left on your brush and check the shade in natural light.</p>",
             "feature_one": "Adapts to your tone",
             "feature_two": "Blurs blemishes"
           }
@@ -420,8 +420,8 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "How you get a flawless finish with every blend.",
-            "highlight": "flawless finish"
+            "heading": "How you get a smooth finish every time.",
+            "highlight": "smooth finish"
           }
         },
         "image": {
@@ -481,7 +481,7 @@
       "type": "editorial-cards",
       "settings": {
         "layout": "steps",
-        "heading": "What should I expect when I use Color Changing Foundation regularly?",
+        "heading": "What Should I Expect From Consistent Use of the Color Changing Foundation?",
         "heading_size": 36,
         "mobile_title": 24,
         "spacing": 40,
@@ -493,7 +493,7 @@
         "item0": {
           "type": "item",
           "settings": {
-            "title": "An even finish from the first application",
+            "title": "A smooth finish from the first blend",
             "label": "First Blend",
             "text": "<p>The cream starts out white and develops colour as you blend, giving you a more even-looking complexion in seconds.</p>",
             "symbol": "step0",
@@ -512,9 +512,9 @@
         "item2": {
           "type": "item",
           "settings": {
-            "title": "A fresher look without foundation",
+            "title": "Fresher-looking bare skin",
             "label": "2 months",
-            "text": "<p>With continued use, Smooche describes a more rested, even-looking complexion between applications.</p>",
+            "text": "<p>With continued use, skin can look more even and rested between applications.</p>",
             "symbol": "step2"
           }
         },
