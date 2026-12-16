@@ -22,7 +22,7 @@
         "copy": {
           "type": "text",
           "settings": {
-            "text": "<p>Think of the things you pack for a weekend away. The moisturiser you scoop into a tiny pot. The lip pencil you’ve sharpened down to the last inch. Those are the pieces we look for at Love Skin.</p><p>We bring together skincare and makeup from brands including Medicube, EPAIS and Wonderskin. Our edit is small by choice. We want you to know how each product feels, how it wears and where it fits into your day.</p>"
+            "text": "<p>We love the five minutes in front of the mirror before the rest of the house wakes up. We love the chaos of four friends trying to get ready in front of the same mirror, too.</p><p>There’s room for both at Love Skin. What matters to us is that the time you spend on skincare and makeup feels like yours.</p>"
           }
         }
       },
@@ -41,47 +41,41 @@
         "padding_bottom": 36
       }
     },
-    "details": {
+    "values": {
       "type": "multicolumn",
       "blocks": {
-        "pads": {
+        "language": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/medicube-pads-10.webp",
-            "title": "The feel of a pad",
-            "text": "<p>A raised weave on one side, a smooth finish on the other. We like a toner pad that lets us choose which side to use around the nose and chin.</p>",
-            "link_label": "Explore Zero Pore Pads",
-            "link": "/products/medicube-zero-pore-pads"
+            "title": "The words we use",
+            "text": "<p>Freckles, pores and the lines around our eyes are ordinary parts of a face. We won’t call them flaws or tell you that looking younger is the point of looking after your skin.</p>",
+            "link_label": ""
           }
         },
-        "jelly": {
+        "choice": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/medicube-jelly-open.webp",
-            "title": "The finish of a cream",
-            "text": "<p>A moisturiser earns its spot on our dressing table when it leaves a little sheen on bare skin and sits comfortably under makeup.</p>",
-            "link_label": "Explore Jelly Cream",
-            "link": "/products/medicube-collagen-niacinamide-jelly-cream"
+            "title": "The freedom to change your mind",
+            "text": "<p>You can spend half an hour on a red lip on Friday and go bare-faced on Saturday. Neither choice says anything about how confident you are.</p>",
+            "link_label": ""
           }
         },
-        "brush": {
+        "advice": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/medicube-epais-9.webp",
-            "title": "The curve of a brush",
-            "text": "<p>With lash serum, the wand matters as much as the tube. A slim brush makes it easier to reach the shorter lashes at the corners.</p>",
-            "link_label": "Explore Eyelash Essential Serum",
-            "link": "/products/epais-eyelash-essential-serum"
+            "title": "The advice we give",
+            "text": "<p>If you ask us whether you need another step in your routine, we’ll start by asking what already works for you. Sometimes the best advice is to leave things as they are.</p>",
+            "link_label": ""
           }
         }
       },
       "block_order": [
-        "pads",
-        "jelly",
-        "brush"
+        "language",
+        "choice",
+        "advice"
       ],
       "settings": {
-        "title": "The details we look for",
+        "title": "What matters to us",
         "heading_size": "h1",
         "image_ratio": "square",
         "image_width": "full",
@@ -91,74 +85,46 @@
         "background_style": "none",
         "button_label": "",
         "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 44,
+        "padding_bottom": 44
       }
     },
-    "makeup": {
+    "shared": {
       "type": "image-with-text",
       "blocks": {
         "title": {
           "type": "heading",
           "settings": {
-            "heading": "One pencil, two ways",
+            "heading": "The things we pass on",
             "heading_size": "h1"
           }
         },
         "copy": {
           "type": "text",
           "settings": {
-            "text": "<p>Some mornings we trace the edge of the lips with a warm tan pencil and soften it with a fingertip. For a more defined look, we fill in the whole lip and add a dab of gloss in the centre.</p><p>That’s the kind of detail we put on our product pages. A shade name tells you what’s in the pencil. A close-up and a few words about how to wear it help you decide if it belongs in your bag.</p>"
-          }
-        },
-        "shop": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop makeup & lashes",
-            "button_link": "/collections/makeup"
+            "text": "<p>Maybe you still tap in your moisturiser the way your mum did. Maybe you’re the one who taught her how to do winged eyeliner.</p><p>We like the way these little rituals travel in both directions. You can forget the name on the bottle and still remember exactly who showed you what to do.</p>"
           }
         }
       },
       "block_order": [
         "title",
-        "copy",
-        "shop"
+        "copy"
       ],
       "settings": {
-        "image": "shopify://shop_images/medicube-liner-5.webp",
+        "image": "shopify://shop_images/love-skin-generations.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "desktop_content_position": "middle",
         "layout": "text_first",
         "mobile_image_quanlity": "1",
         "padding_top": 40,
-        "padding_bottom": 36
-      }
-    },
-    "favourites": {
-      "type": "featured-collection",
-      "settings": {
-        "title": "Our best sellers",
-        "heading_size": "h1",
-        "collection": "best-sellers",
-        "products_to_show": 5,
-        "columns_desktop": 5,
-        "columns_mobile": "2",
-        "swipe_on_mobile": true,
-        "image_ratio": "square",
-        "show_secondary_image": true,
-        "show_vendor": true,
-        "show_view_all": false,
-        "enable_quick_add": false,
-        "padding_top": 40,
-        "padding_bottom": 64
+        "padding_bottom": 68
       }
     }
   },
   "order": [
     "story",
-    "details",
-    "makeup",
-    "favourites"
+    "values",
+    "shared"
   ]
 }
