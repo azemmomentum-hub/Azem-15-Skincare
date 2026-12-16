@@ -9,86 +9,286 @@
  */
 {
   "sections": {
-    "main": {
+    "intro": {
       "type": "rich-text",
       "blocks": {
-        "heading": {
+        "title": {
           "type": "heading",
           "settings": {
-            "heading": "<p>FAQs</p>",
-            "heading_size": "h1"
+            "heading": "<p>Frequently asked questions</p>",
+            "heading_size": "h0"
           }
         },
-        "body": {
+        "copy": {
           "type": "text",
           "settings": {
-            "text": "<p>Find answers about ordering, delivery and using your products. For help with a specific order, <a href=\"/pages/contact\">contact us</a> with your order number.</p>"
+            "text": "<p>Looking for a product tip or an update on your order? You can also <a href=\"/pages/contact\">ask us directly</a>.</p>"
           }
         }
       },
       "block_order": [
-        "heading",
-        "body"
+        "title",
+        "copy"
       ],
       "settings": {
-        "padding_top": 48,
-        "padding_bottom": 32,
-        "content_alignment": "left",
+        "padding_top": 56,
+        "padding_bottom": 24,
+        "content_alignment": "center",
         "full_width": true
       }
     },
-    "questions": {
+    "products": {
       "type": "collapsible-content",
       "blocks": {
-        "question0": {
+        "row0": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Where can I find delivery information?",
-            "row_content": "<p>Delivery options and costs are shown at checkout.</p>",
-            "icon": "none"
+            "heading": "What can I find at Love Skin?",
+            "icon": "none",
+            "row_content": "<p>Our <a href=\"/collections/skincare\">skincare edit</a> includes toner pads, serums and moisturisers. For lip colour and lash care, head to <a href=\"/collections/makeup\">makeup &amp; lashes</a>.</p>"
           }
         },
-        "question1": {
+        "row1": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "How can I check on my order?",
-            "row_content": "<p>Follow the order status link in your confirmation email. If you need help, <a href=\"/pages/contact\">contact us</a> with your order number.</p>",
-            "icon": "none"
+            "heading": "Which goes on first, serum or Jelly Cream?",
+            "icon": "none",
+            "row_content": "<p>We apply <a href=\"/products/medicube-nad-egf-firming-serum\">NAD+ EGF Firming Serum</a> after cleansing, then smooth a thin layer of <a href=\"/products/medicube-collagen-niacinamide-jelly-cream\">Jelly Cream</a> over it. In the morning, follow with SPF before makeup.</p>"
           }
         },
-        "question2": {
+        "row2": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "How do I ask about a return?",
-            "row_content": "<p><a href=\"/pages/contact\">Get in touch</a> with your order number and the name of the item you’d like to return.</p>",
-            "icon": "none"
+            "heading": "What shade is Saddle?",
+            "icon": "none",
+            "row_content": "<p><a href=\"/products/wonderskin-360-contour-lip-liner-saddle\">Saddle</a> is a warm tan with a matte finish. For a softer line, blend the edges inwards just after applying. Your natural lip colour will affect how the shade looks on you.</p>"
           }
         },
-        "question3": {
+        "row3": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Where can I find ingredients and directions?",
-            "row_content": "<p>You’ll find application tips on each product page. Check the packaging for the full ingredient list and directions.</p>",
-            "icon": "none"
+            "heading": "Is the EPAIS lash serum tinted?",
+            "icon": "none",
+            "row_content": "<p>The <a href=\"/products/epais-eyelash-essential-serum\">Eyelash Essential Serum</a> we stock is clear. The 15 ml tube comes with a wand for brushing the serum through bare lashes.</p>"
+          }
+        },
+        "row4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Where can I check the ingredients?",
+            "icon": "none",
+            "row_content": "<p>Check the packaging for the full ingredient list. If you’re looking for a particular ingredient before ordering, <a href=\"/pages/contact\">send us the product name</a> and the ingredient you’d like us to check.</p>"
           }
         }
       },
       "block_order": [
-        "question0",
-        "question1",
-        "question2",
-        "question3"
+        "row0",
+        "row1",
+        "row2",
+        "row3",
+        "row4"
       ],
       "settings": {
-        "title": "",
+        "title": "Skincare &amp; makeup",
+        "heading_size": "h2",
+        "heading_alignment": "left",
         "layout": "none",
-        "padding_top": 0,
-        "padding_bottom": 52
+        "collapse_icon": "plus",
+        "open_first_collapsible_row": false,
+        "display_top_border": true,
+        "padding_top": 32,
+        "padding_bottom": 8
+      }
+    },
+    "orders": {
+      "type": "collapsible-content",
+      "blocks": {
+        "row0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I know my order went through?",
+            "icon": "none",
+            "row_content": "<p>Look for a confirmation email with your order number. If it hasn’t arrived, check your junk folder, then contact us with the email address you used at checkout so we can look it up.</p>"
+          }
+        },
+        "row1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I change my delivery address or cancel an order?",
+            "icon": "none",
+            "row_content": "<p><a href=\"/pages/contact\">Contact us</a> as soon as possible with your order number and the change you need. We’ll check whether it’s still possible before dispatch.</p>"
+          }
+        },
+        "row2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Which payment methods can I use?",
+            "icon": "none",
+            "row_content": "<p>The payment options available to you appear at checkout. If you’re using a digital wallet, check the delivery address saved there before confirming your order.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "row0",
+        "row1",
+        "row2"
+      ],
+      "settings": {
+        "title": "Orders &amp; payment",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "none",
+        "collapse_icon": "plus",
+        "open_first_collapsible_row": false,
+        "display_top_border": true,
+        "padding_top": 32,
+        "padding_bottom": 8
+      }
+    },
+    "delivery": {
+      "type": "collapsible-content",
+      "blocks": {
+        "row0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you deliver to my address?",
+            "icon": "none",
+            "row_content": "<p>Enter your full delivery address and postcode at checkout to see the available services and their prices before you pay.</p>"
+          }
+        },
+        "row1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When will my order arrive?",
+            "icon": "none",
+            "row_content": "<p>Check the delivery estimate for the service you selected at checkout. Once your parcel is on its way, the courier’s tracking page will have the latest updates.</p>"
+          }
+        },
+        "row2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I track my parcel?",
+            "icon": "none",
+            "row_content": "<p>Open the order status link in your confirmation email. If tracking is available, you’ll find the courier link there once your parcel has been dispatched.</p>"
+          }
+        },
+        "row3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "My tracking says delivered. Where’s my parcel?",
+            "icon": "none",
+            "row_content": "<p>Check the courier’s delivery photo or safe place note, then ask anyone who might have accepted the parcel for you. If you still can’t find it, <a href=\"/pages/contact\">get in touch</a> with your order number.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "row0",
+        "row1",
+        "row2",
+        "row3"
+      ],
+      "settings": {
+        "title": "Delivery &amp; tracking",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "none",
+        "collapse_icon": "plus",
+        "open_first_collapsible_row": false,
+        "display_top_border": true,
+        "padding_top": 32,
+        "padding_bottom": 8
+      }
+    },
+    "returns": {
+      "type": "collapsible-content",
+      "blocks": {
+        "row0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I start a return?",
+            "icon": "none",
+            "row_content": "<p>Send us your order number and the name of the item you’d like to return through our <a href=\"/pages/contact\">contact form</a>. We’ll send you the return instructions and the address to use.</p>"
+          }
+        },
+        "row1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if an item arrives damaged or incorrect?",
+            "icon": "none",
+            "row_content": "<p>Keep the item and packaging, and tell us what arrived and what you expected. Include your order number so we can check the order and help put it right.</p>"
+          }
+        },
+        "row2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How can I check the status of a refund?",
+            "icon": "none",
+            "row_content": "<p>If you’ve received a refund confirmation, check the account you used to pay. If you’re still waiting, send us your order number and the date of the confirmation so we can check the status.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "row0",
+        "row1",
+        "row2"
+      ],
+      "settings": {
+        "title": "Returns &amp; refunds",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "none",
+        "collapse_icon": "plus",
+        "open_first_collapsible_row": false,
+        "display_top_border": true,
+        "padding_top": 32,
+        "padding_bottom": 8
+      }
+    },
+    "contact": {
+      "type": "rich-text",
+      "blocks": {
+        "title": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Still need help?</p>",
+            "heading_size": "h1"
+          }
+        },
+        "copy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For order enquiries, please include your order number. For product advice, tell us what you’re using now and the finish you’re after.</p>"
+          }
+        },
+        "contact": {
+          "type": "button",
+          "settings": {
+            "button_label": "Contact us",
+            "button_link": "/pages/contact",
+            "button_style_secondary": false,
+            "button_label_2": ""
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "copy",
+        "contact"
+      ],
+      "settings": {
+        "padding_top": 56,
+        "padding_bottom": 60,
+        "content_alignment": "center",
+        "full_width": true
       }
     }
   },
   "order": [
-    "main",
-    "questions"
+    "intro",
+    "products",
+    "orders",
+    "delivery",
+    "returns",
+    "contact"
   ]
 }
