@@ -1,0 +1,788 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {
+        "media_size": "large",
+        "constrain_to_viewport": false,
+        "gallery_layout": "thumbnail_slider",
+        "image_zoom": "lightbox",
+        "desktop_thumbnails_count": 8,
+        "mobile_thumbnails": "show",
+        "mobile_thumbnails_count": 4,
+        "mobile_media_corner_radius": 8,
+        "mobile_preview_media": false,
+        "mobile_padding_top": 16,
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 12
+      },
+      "blocks": {
+        "ribbon": {
+          "type": "editorial_note",
+          "settings": {
+            "layout": "ribbon",
+            "heading": "",
+            "detail": "The skin tone adapting foundation",
+            "size": 14,
+            "spacing": 0
+          }
+        },
+        "edit": {
+          "type": "editorial_note",
+          "settings": {
+            "layout": "plain",
+            "heading": "Love Skin",
+            "detail": "The complexion edit",
+            "size": 14,
+            "spacing": 16,
+            "image": "shopify://shop_images/love-complexion-2.png"
+          }
+        },
+        "finish": {
+          "type": "editorial_note",
+          "settings": {
+            "layout": "plain",
+            "heading": "✦  ✦  ✦  ✦  ✦",
+            "detail": "Light coverage · Natural finish",
+            "size": 15,
+            "spacing": 8
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 6
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "layout": "price_second",
+            "hide_sale_badge": true,
+            "margin_top": 6,
+            "margin_bottom": 6
+          }
+        },
+        "preview": {
+          "type": "editorial_note",
+          "settings": {
+            "layout": "plain",
+            "heading": "Preview",
+            "detail": "This product is not available to buy.",
+            "size": 14,
+            "spacing": 12
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "margin_top": 12,
+            "margin_bottom": 18
+          }
+        },
+        "promo": {
+          "type": "editorial_note",
+          "settings": {
+            "layout": "offer",
+            "heading": "◷  HOLIDAY EDIT",
+            "detail": "·  Explore the duo",
+            "size": 14,
+            "spacing": 18
+          }
+        },
+        "deal": {
+          "type": "editorial_note",
+          "settings": {
+            "layout": "line",
+            "heading": "One for home, one for your makeup bag",
+            "detail": "The duo works out at £24.95 per bottle.",
+            "size": 16,
+            "spacing": 14,
+            "meter": 58
+          }
+        },
+        "saving": {
+          "type": "editorial_note",
+          "settings": {
+            "layout": "split",
+            "heading": "Save 58% on the duo",
+            "detail": "Compared with £119.80",
+            "size": 14,
+            "spacing": 8
+          }
+        },
+        "bundles": {
+          "type": "quantity_selector",
+          "settings": {
+            "enable_quantity_discounts": true,
+            "headline": "",
+            "display_badge": "option_2",
+            "badge_text": "Best value",
+            "enable_variant_selectors": false,
+            "color_scheme": "accent-2",
+            "option_1_label": "1 bottle",
+            "option_2_label": "2 bottles",
+            "option_1_benefit": "SAVE £20",
+            "option_2_benefit": "SAVE £69.90",
+            "option_1_caption": "Single",
+            "option_2_caption": "Duo",
+            "option_2_fixed_amount_off": "29.90",
+            "option_3_quantity": 0,
+            "option_4_quantity": 0,
+            "margin_top": 30,
+            "margin_bottom": 18
+          }
+        },
+        "buy": {
+          "type": "buy_buttons",
+          "settings": {
+            "margin_top": 18,
+            "margin_bottom": 12
+          }
+        },
+        "info": {
+          "type": "editorial_note",
+          "settings": {
+            "layout": "split",
+            "heading": "●  Product preview",
+            "detail": "United Kingdom  🇬🇧",
+            "size": 14,
+            "spacing": 12
+          }
+        },
+        "promise": {
+          "type": "editorial_note",
+          "settings": {
+            "layout": "card",
+            "heading": "A note on choosing your shade",
+            "detail": "Blend a little along your jawline and step into daylight. Give the colour a moment to settle before deciding if it’s a match.",
+            "size": 16,
+            "spacing": 28,
+            "image": "shopify://shop_images/love-complexion-4.png"
+          }
+        },
+        "question0": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What makes it different?",
+            "icon": "none",
+            "collapse_icon": "plus",
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "display_top_border": false,
+            "content": "<p>The cream starts out pale. As you blend, colour appears and spreads across the skin, so you can see exactly where you’ve applied it.</p>"
+          }
+        },
+        "question1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do I know if the shade suits me?",
+            "icon": "none",
+            "collapse_icon": "plus",
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "display_top_border": true,
+            "content": "<p>Blend a small amount along your jawline and check it in daylight. A colour-changing base still has a shade range. Look for a soft transition between your face and neck.</p>"
+          }
+        },
+        "question2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do I apply it?",
+            "icon": "none",
+            "collapse_icon": "plus",
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "display_top_border": true,
+            "content": "<p>Start with a small amount on the back of your hand. Dot it over your cheeks and blend outwards with your fingers, a brush or a damp sponge.</p>"
+          }
+        },
+        "question3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What’s the coverage like?",
+            "icon": "none",
+            "collapse_icon": "plus",
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "display_top_border": true,
+            "content": "<p>Think light, buildable coverage. Start with one thin layer and tap a little more only where you want extra coverage.</p>"
+          }
+        },
+        "question4": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Where can I find the ingredients?",
+            "icon": "none",
+            "collapse_icon": "plus",
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "display_top_border": true,
+            "content": "<p>This is a preview. The final ingredient list is not yet available. Always check the packaging before use.</p>"
+          }
+        },
+        "question5": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping and returns",
+            "icon": "none",
+            "collapse_icon": "plus",
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "display_top_border": true,
+            "content": "<p>This preview is unavailable to order. For help with an existing order, please <a href=\"/pages/contact\">contact us</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "ribbon",
+        "edit",
+        "finish",
+        "title",
+        "price",
+        "preview",
+        "description",
+        "promo",
+        "deal",
+        "saving",
+        "bundles",
+        "buy",
+        "info",
+        "promise",
+        "question0",
+        "question1",
+        "question2",
+        "question3",
+        "question4",
+        "question5"
+      ]
+    },
+    "looks": {
+      "type": "editorial-cards",
+      "settings": {
+        "layout": "stories",
+        "heading": "Three ways to wear the same foundation",
+        "eyebrow": "THE LOVE SKIN EDIT",
+        "panel": "#f9f9f9",
+        "card": "#ffffff",
+        "heading_size": 36
+      },
+      "blocks": {
+        "item0": {
+          "type": "item",
+          "settings": {
+            "title": "For the five-minute face",
+            "label": "01   /   FINGERTIPS",
+            "text": "<p>Warm a small dot between your fingers. Sweep it over the centre of your face and press the rest around your nose. Leave your freckles showing.</p>",
+            "image": "shopify://shop_images/love-complexion-5.png"
+          }
+        },
+        "item1": {
+          "type": "item",
+          "settings": {
+            "title": "For a little more polish",
+            "label": "02   /   BRUSH",
+            "text": "<p>Buff in small circles, working from the middle of your cheeks towards your hairline. Use the last traces on the brush to soften the edges.</p>",
+            "image": "shopify://shop_images/love-complexion-7.png"
+          }
+        },
+        "item2": {
+          "type": "item",
+          "settings": {
+            "title": "For a barely-there veil",
+            "label": "03   /   SPONGE",
+            "text": "<p>Dampen your sponge and squeeze out the excess water. Press gently over the skin, turning to a clean side as you go.</p>",
+            "image": "shopify://shop_images/love-complexion-6.png"
+          }
+        }
+      },
+      "block_order": [
+        "item0",
+        "item1",
+        "item2"
+      ]
+    },
+    "blend": {
+      "type": "image-with-text",
+      "settings": {
+        "image": "shopify://shop_images/love-complexion-3.png",
+        "desktop_content_position": "middle",
+        "padding_top": 20,
+        "padding_bottom": 40
+      },
+      "blocks": {
+        "title": {
+          "type": "heading",
+          "settings": {
+            "heading": "A foundation that changes as you blend"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The first thing you’ll notice is the colour. It starts out almost white. A few light strokes bring out a soft beige tint, so you can follow the blend from your cheeks to your jawline. Keep it sheer or build up just around your nose and chin.</p><p><strong>✧  Lightweight layers　　 ✧  Soft finish</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "body"
+      ]
+    },
+    "finish": {
+      "type": "icons-with-content",
+      "settings": {
+        "layout": "text_first",
+        "mobile_layout": "image_first",
+        "icon_position": "next-to-text",
+        "icon_color": "accent-2",
+        "icon_size": "s",
+        "padding_top": 48,
+        "padding_bottom": 48,
+        "color_scheme": "background-1"
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "The secret to a soft, even finish"
+          }
+        },
+        "image": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/love-complexion-7.png"
+          }
+        },
+        "feature0": {
+          "type": "icon",
+          "settings": {
+            "icon": "eye",
+            "title": "Watch the shade develop",
+            "text": "<p>Start with a fine layer. As the colour comes through, check the match along your jawline.</p>"
+          }
+        },
+        "feature1": {
+          "type": "icon",
+          "settings": {
+            "icon": "heart",
+            "title": "Keep your skin in the picture",
+            "text": "<p>Take a lighter touch over freckles and smile lines. A little texture is part of the finish.</p>"
+          }
+        },
+        "feature2": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "title": "Build just where you need it",
+            "text": "<p>Press a second layer around the nose or chin without covering the rest of your face again.</p>"
+          }
+        },
+        "link": {
+          "type": "button",
+          "settings": {
+            "button_label": "Explore the foundation",
+            "button_link": "#MainContent"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "image",
+        "feature0",
+        "feature1",
+        "feature2",
+        "link"
+      ]
+    },
+    "method": {
+      "type": "editorial-cards",
+      "settings": {
+        "layout": "steps",
+        "heading": "From the first dot to the final blend"
+      },
+      "blocks": {
+        "item0": {
+          "type": "item",
+          "settings": {
+            "title": "Start with skincare",
+            "label": "Prep",
+            "text": "<p>Let moisturiser and SPF settle before you reach for your base.</p>",
+            "image": "shopify://shop_images/love-complexion-6.png"
+          }
+        },
+        "item1": {
+          "type": "item",
+          "settings": {
+            "title": "Less than a pump",
+            "label": "First touch",
+            "text": "<p>Put a small amount on your hand so you can control how much you pick up.</p>",
+            "image": "shopify://shop_images/love-complexion-4.png"
+          }
+        },
+        "item2": {
+          "type": "item",
+          "settings": {
+            "title": "Work outwards",
+            "label": "Blend",
+            "text": "<p>Start in the centre of your face. Soften the edges around your jaw and hairline.</p>",
+            "image": "shopify://shop_images/love-complexion-5.png"
+          }
+        },
+        "item3": {
+          "type": "item",
+          "settings": {
+            "title": "Step into daylight",
+            "label": "Finish",
+            "text": "<p>Check the colour beside a window. Tap a little more over any areas you missed.</p>",
+            "image": "shopify://shop_images/love-complexion-2.png"
+          }
+        }
+      },
+      "block_order": [
+        "item0",
+        "item1",
+        "item2",
+        "item3"
+      ]
+    },
+    "figures": {
+      "type": "editorial-cards",
+      "settings": {
+        "layout": "numbers",
+        "heading": "Your base at a glance"
+      },
+      "blocks": {
+        "item0": {
+          "type": "item",
+          "settings": {
+            "title": "Light first layer",
+            "label": "01",
+            "text": "<p>Start with a small dot on each cheek.</p>"
+          }
+        },
+        "item1": {
+          "type": "item",
+          "settings": {
+            "title": "Ways to build",
+            "label": "02",
+            "text": "<p>Tap with fingers or buff with a brush.</p>"
+          }
+        },
+        "item2": {
+          "type": "item",
+          "settings": {
+            "title": "Points to check",
+            "label": "03",
+            "text": "<p>Nose, hairline and jawline.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item0",
+        "item1",
+        "item2"
+      ]
+    },
+    "compare": {
+      "type": "comparison-table",
+      "settings": {
+        "title": "Why Love Skin?",
+        "text": "",
+        "us_label": "Love Skin",
+        "others_label": "Fixed shade",
+        "benefit_color_scheme": "background-2",
+        "color_scheme": "background-2",
+        "checkmark_color": "#d97893",
+        "corner_radius": 8,
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "row0": {
+          "type": "row",
+          "settings": {
+            "benefit": "Colour appears as you blend",
+            "us": true,
+            "others": false
+          }
+        },
+        "row1": {
+          "type": "row",
+          "settings": {
+            "benefit": "Can be applied with a brush",
+            "us": true,
+            "others": true
+          }
+        },
+        "row2": {
+          "type": "row",
+          "settings": {
+            "benefit": "Starts as an ivory cream",
+            "us": true,
+            "others": false
+          }
+        },
+        "row3": {
+          "type": "row",
+          "settings": {
+            "benefit": "Works over moisturiser",
+            "us": true,
+            "others": true
+          }
+        },
+        "row4": {
+          "type": "row",
+          "settings": {
+            "benefit": "Tint develops on the skin",
+            "us": true,
+            "others": false
+          }
+        }
+      },
+      "block_order": [
+        "row0",
+        "row1",
+        "row2",
+        "row3",
+        "row4"
+      ]
+    },
+    "inside": {
+      "type": "editorial-cards",
+      "settings": {
+        "layout": "tiles",
+        "heading": "What’s behind the finish?",
+        "intro": "<p>From the first swipe to the final touch, here’s what to look for as you blend.</p>"
+      },
+      "blocks": {
+        "item0": {
+          "type": "item",
+          "settings": {
+            "title": "The cream",
+            "label": "",
+            "text": "<p>A pale starting point makes it easy to see where you’ve applied your base.</p>",
+            "image": "shopify://shop_images/love-complexion-4.png"
+          }
+        },
+        "item1": {
+          "type": "item",
+          "settings": {
+            "title": "The colour",
+            "label": "",
+            "text": "<p>Watch the tint appear as you work it in.</p>",
+            "image": "shopify://shop_images/love-complexion-3.png"
+          }
+        },
+        "item2": {
+          "type": "item",
+          "settings": {
+            "title": "The texture",
+            "label": "",
+            "text": "<p>Small, circular strokes spread a thin layer over skin.</p>",
+            "image": "shopify://shop_images/love-complexion-7.png"
+          }
+        },
+        "item3": {
+          "type": "item",
+          "settings": {
+            "title": "The finish",
+            "label": "",
+            "text": "<p>A little natural skin texture still shows through.</p>",
+            "image": "shopify://shop_images/love-complexion-2.png"
+          }
+        },
+        "item4": {
+          "type": "item",
+          "settings": {
+            "title": "The tools",
+            "label": "",
+            "text": "<p>Use a soft brush or a damp sponge to adjust the finish.</p>",
+            "image": "shopify://shop_images/love-complexion-6.png"
+          }
+        }
+      },
+      "block_order": [
+        "item0",
+        "item1",
+        "item2",
+        "item3",
+        "item4"
+      ]
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "settings": {
+        "title": "Frequently asked questions",
+        "collapse_icon": "plus",
+        "display_top_border": false,
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "faq0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I apply it?",
+            "icon": "none",
+            "row_content": "<p>Start with a small amount on the back of your hand. Dot it over your cheeks and blend outwards with your fingers, a brush or a damp sponge.</p>"
+          }
+        },
+        "faq1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I know if the shade suits me?",
+            "icon": "none",
+            "row_content": "<p>Blend a small amount along your jawline and check it in daylight. A colour-changing base still has a shade range. Look for a soft transition between your face and neck.</p>"
+          }
+        },
+        "faq2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What’s the coverage like?",
+            "icon": "none",
+            "row_content": "<p>Think light, buildable coverage. Start with one thin layer and tap a little more only where you want extra coverage.</p>"
+          }
+        },
+        "faq3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How can I keep the finish fresh?",
+            "icon": "none",
+            "row_content": "<p>Give your moisturiser time to sink in before applying your base. If you tend to get shiny, dust a little powder just over the T-zone.</p>"
+          }
+        },
+        "faq4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I wear my usual SPF underneath?",
+            "icon": "none",
+            "row_content": "<p>Yes. Apply your usual sun protection as the last step of your skincare routine and let it settle before you start your makeup.</p>"
+          }
+        },
+        "faq5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I use a brush instead of my fingers?",
+            "icon": "none",
+            "row_content": "<p>Yes. Use a soft buffing brush for a polished finish or press with a slightly damp sponge for a lighter veil.</p>"
+          }
+        },
+        "faq6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What makes it different?",
+            "icon": "none",
+            "row_content": "<p>The cream starts out pale. As you blend, colour appears and spreads across the skin, so you can see exactly where you’ve applied it.</p>"
+          }
+        },
+        "faq7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Where can I find the ingredients?",
+            "icon": "none",
+            "row_content": "<p>This is a preview. The final ingredient list is not yet available. Always check the packaging before use.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq0",
+        "faq1",
+        "faq2",
+        "faq3",
+        "faq4",
+        "faq5",
+        "faq6",
+        "faq7"
+      ]
+    },
+    "difference": {
+      "type": "icons-with-content",
+      "settings": {
+        "layout": "image_first",
+        "mobile_layout": "image_first",
+        "icon_position": "next-to-text",
+        "icon_color": "accent-2",
+        "icon_size": "s",
+        "padding_top": 48,
+        "padding_bottom": 48,
+        "color_scheme": "background-2"
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Love Skin difference"
+          }
+        },
+        "image": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/love-complexion-2.png"
+          }
+        },
+        "feature0": {
+          "type": "icon",
+          "settings": {
+            "icon": "heart",
+            "title": "Room for real skin",
+            "text": "<p>Freckles, pores and smile lines belong in the picture.</p>"
+          }
+        },
+        "feature1": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "title": "Makeup on your terms",
+            "text": "<p>A sheer wash today, a little more coverage tomorrow.</p>"
+          }
+        },
+        "feature2": {
+          "type": "icon",
+          "settings": {
+            "icon": "chat_bubble",
+            "title": "Straight answers",
+            "text": "<p>A shade that changes still has a range. Check the match in daylight.</p>"
+          }
+        },
+        "link": {
+          "type": "button",
+          "settings": {
+            "button_label": "View the duo",
+            "button_link": "#MainContent"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "image",
+        "feature0",
+        "feature1",
+        "feature2",
+        "link"
+      ]
+    }
+  },
+  "order": [
+    "main",
+    "looks",
+    "blend",
+    "finish",
+    "method",
+    "figures",
+    "compare",
+    "inside",
+    "faq",
+    "difference"
+  ]
+}
