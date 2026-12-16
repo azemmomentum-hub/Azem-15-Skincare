@@ -189,9 +189,24 @@
           "settings": {
             "image": "shopify://shop_images/sm-reference-guarantee.png",
             "heading": "30-day money-back guarantee",
-            "detail": "If the shade doesn’t blend with your complexion, Smooche offers a refund within 30 days.*",
+            "detail": "Try it worry-free. If our skin-adapting foundation doesn't blend seamlessly with your tone, you'll get your money back*",
             "size": 16,
             "spacing": 28
+          }
+        },
+        "collapsible_tab_EAp6c7": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Before & Afters",
+            "heading_size": "medium",
+            "icon": "none",
+            "collapse_icon": "plus",
+            "display_top_border": false,
+            "open": true,
+            "content": "",
+            "page": "",
+            "margin_top": 15,
+            "margin_bottom": 0
           }
         },
         "question0": {
@@ -332,6 +347,7 @@
         "buy",
         "info",
         "promise",
+        "collapsible_tab_EAp6c7",
         "question0",
         "question1",
         "question2",
