@@ -2298,6 +2298,17 @@
         "default": true
       },
       {
+        "type": "select",
+        "id": "product_font_source",
+        "label": "Product page font source",
+        "options": [
+          { "value": "futura_pt", "label": "Futura PT" },
+          { "value": "shopify", "label": "Shopify fonts" }
+        ],
+        "default": "futura_pt",
+        "info": "Choose Shopify fonts to use the font pickers below."
+      },
+      {
         "type": "font_picker",
         "id": "product_body_font",
         "label": "Product body font",

@@ -5,16 +5,28 @@
 >
   {% if settings.editorial_products %}
     {{ 'product-editorial.css' | asset_url | stylesheet_tag }}
-    {% assign medium_font = settings.product_body_font | font_modify: 'weight', '500' %}
+    {% assign product_font_source = settings.product_font_source | default: 'futura_pt' %}
     {% style %}
-      {{ settings.product_body_font | font_face: font_display: 'swap' }}
-      {{ settings.product_title_font | font_face: font_display: 'swap' }}
-      {% if medium_font %}{{ medium_font | font_face: font_display: 'swap' }}{% endif %}
+      {% if product_font_source == 'futura_pt' %}
+        {% render 'futura-pt-font-faces' %}
+      {% else %}
+        {% assign medium_font = settings.product_body_font | font_modify: 'weight', '500' %}
+        {{ settings.product_body_font | font_face: font_display: 'swap' }}
+        {{ settings.product_title_font | font_face: font_display: 'swap' }}
+        {% if medium_font %}{{ medium_font | font_face: font_display: 'swap' }}{% endif %}
+      {% endif %}
       #MainContent {
-        --font-body-family: {{ settings.product_body_font.family | json }}, {{ settings.product_body_font.fallback_families }};
-        --font-heading-family: {{ settings.product_title_font.family | json }}, {{ settings.product_title_font.fallback_families }};
-        --font-body-weight: {{ settings.product_body_font.weight }};
-        --font-heading-weight: {{ settings.product_title_font.weight }};
+        {% if product_font_source == 'futura_pt' %}
+          --font-body-family: 'Futura PT', {{ settings.type_body_font.family | json }}, sans-serif;
+          --font-heading-family: 'Futura PT', {{ settings.type_header_font.family | json }}, sans-serif;
+          --font-body-weight: 400;
+          --font-heading-weight: 600;
+        {% else %}
+          --font-body-family: {{ settings.product_body_font.family | json }}, {{ settings.product_body_font.fallback_families }};
+          --font-heading-family: {{ settings.product_title_font.family | json }}, {{ settings.product_title_font.fallback_families }};
+          --font-body-weight: {{ settings.product_body_font.weight }};
+          --font-heading-weight: {{ settings.product_title_font.weight }};
+        {% endif %}
         font-family: var(--font-body-family);
         font-weight: var(--font-body-weight);
         --rose: {{ settings.product_rose }};
