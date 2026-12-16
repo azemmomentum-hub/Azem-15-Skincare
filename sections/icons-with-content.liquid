@@ -96,7 +96,13 @@
           {% case block.type %}
             {%- when 'heading' -%}
               <h2 class="icon-with-content__heading {{ block.settings.heading_size }}" {{ block.shopify_attributes }}>
-                {{ block.settings.heading | escape }}
+                {%- if block.settings.highlight != blank -%}
+                  {%- assign part = block.settings.highlight | escape -%}
+                  {%- capture marked -%}<mark style="background:{{ settings.product_rose }};color:white;padding:0 .14em;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ part }}</mark>{%- endcapture -%}
+                  {{ block.settings.heading | escape | replace: part, marked }}
+                {%- else -%}
+                  {{ block.settings.heading | escape }}
+                {%- endif -%}
               </h2>
             {%- when 'caption' -%}
               <p
@@ -695,6 +701,11 @@
           "id": "heading",
           "default": "Content heading",
           "label": "t:sections.image-with-text.blocks.heading.settings.heading.label"
+        },
+        {
+          "type": "text",
+          "id": "highlight",
+          "label": "Words to highlight in the heading"
         },
         {
           "type": "select",

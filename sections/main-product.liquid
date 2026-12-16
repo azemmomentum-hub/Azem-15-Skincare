@@ -125,6 +125,8 @@
             {% when 'editorial_note' %}
               <div class="pdp-note pdp-note--{{ block.settings.layout }}" style="--note-space:{{ block.settings.spacing }}px;--note-size:{{ block.settings.size }}px" {{ block.shopify_attributes }}>
                 {% if block.settings.image %}{{ block.settings.image | image_url: width: 120 | image_tag: loading: 'lazy', widths: '60,120' }}{% endif %}
+                {% if block.settings.extra %}{{ block.settings.extra | image_url: width: 70 | image_tag: loading: 'lazy' }}{% endif %}
+                {% if block.settings.third %}{{ block.settings.third | image_url: width: 70 | image_tag: loading: 'lazy' }}{% endif %}
                 {% if block.settings.heading != blank %}<strong>{{ block.settings.heading | escape }}</strong>{% endif %}
                 {% if block.settings.detail != blank %}<span>{{ block.settings.detail }}</span>{% endif %}
                 {% if block.settings.meter > 0 %}<meter value="{{ block.settings.meter }}" min="0" max="100" aria-label="{{ block.settings.heading | escape }}"></meter>{% endif %}
@@ -1213,6 +1215,103 @@
   "class": "section",
   "blocks": [
     {
+      "type": "editorial_note",
+      "name": "Editorial note",
+      "settings": [
+        {
+          "type": "select",
+          "id": "layout",
+          "label": "Style",
+          "default": "ribbon",
+          "options": [
+            {
+              "value": "ribbon",
+              "label": "Ribbon"
+            },
+            {
+              "value": "plain",
+              "label": "Inline"
+            },
+            {
+              "value": "offer",
+              "label": "Offer"
+            },
+            {
+              "value": "card",
+              "label": "Inset card"
+            },
+            {
+              "value": "split",
+              "label": "Two columns"
+            },
+            {
+              "value": "line",
+              "label": "Progress"
+            },
+            {
+              "value": "highlight",
+              "label": "Accent label"
+            }
+          ]
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "extra",
+          "label": "Second image"
+        },
+        {
+          "type": "image_picker",
+          "id": "third",
+          "label": "Third image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Text size",
+          "min": 10,
+          "max": 22,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
+        },
+        {
+          "type": "range",
+          "id": "meter",
+          "label": "Progress (0 hides bar)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 0,
+          "unit": "%"
+        }
+      ]
+    },
+    {
       "type": "@app"
     },
     {
@@ -1692,7 +1791,7 @@
         },
         {
           "type": "paragraph",
-          "content": "[Tutorial on how to set up](https://help.Shinetheme.com/product-page/quantity-breaks)"
+          "content": "[Tutorial on how to set up](https:\/\/help.Shinetheme.com\/product-page\/quantity-breaks)"
         },
         {
           "type": "text",
@@ -2194,7 +2293,7 @@
           ],
           "label": "Swatches custom colors",
           "default": "disabled",
-          "info": "Disabled displays the variant images in swatches. Varaint images alt text displays CSS values from each image's alt text. Custom colors list takes the list of the custom CSS values from the setting bellow. Watch the tutorial for CSS values [here](https://youtu.be/Xo_ZFzRCk3o)"
+          "info": "Disabled displays the variant images in swatches. Varaint images alt text displays CSS values from each image's alt text. Custom colors list takes the list of the custom CSS values from the setting bellow. Watch the tutorial for CSS values [here](https:\/\/youtu.be\/Xo_ZFzRCk3o)"
         },
         {
           "type": "text",
@@ -2303,7 +2402,7 @@
         }
       ]
     },
-    {
+ {
       "type": "sticky_atc",
       "name": "Sticky Add To Cart",
       "limit": 1,
@@ -2696,126 +2795,52 @@
           "label": "Footer filter label",
           "default": "Showing our 5 star reviews"
         },
+
         {
           "type": "header",
           "content": "Review 1"
         },
-        {
-          "type": "text",
-          "id": "r1_title",
-          "label": "Title"
-        },
-        {
-          "type": "richtext",
-          "id": "r1_text",
-          "label": "Text"
-        },
-        {
-          "type": "text",
-          "id": "r1_author",
-          "label": "Author"
-        },
-        {
-          "type": "text",
-          "id": "r1_date",
-          "label": "Date"
-        },
+        { "type": "text", "id": "r1_title", "label": "Title" },
+        { "type": "richtext", "id": "r1_text", "label": "Text" },
+        { "type": "text", "id": "r1_author", "label": "Author" },
+        { "type": "text", "id": "r1_date", "label": "Date" },
+
         {
           "type": "header",
           "content": "Review 2"
         },
-        {
-          "type": "text",
-          "id": "r2_title",
-          "label": "Title"
-        },
-        {
-          "type": "richtext",
-          "id": "r2_text",
-          "label": "Text"
-        },
-        {
-          "type": "text",
-          "id": "r2_author",
-          "label": "Author"
-        },
-        {
-          "type": "text",
-          "id": "r2_date",
-          "label": "Date"
-        },
+        { "type": "text", "id": "r2_title", "label": "Title" },
+        { "type": "richtext", "id": "r2_text", "label": "Text" },
+        { "type": "text", "id": "r2_author", "label": "Author" },
+        { "type": "text", "id": "r2_date", "label": "Date" },
+
         {
           "type": "header",
           "content": "Review 3"
         },
-        {
-          "type": "text",
-          "id": "r3_title",
-          "label": "Title"
-        },
-        {
-          "type": "richtext",
-          "id": "r3_text",
-          "label": "Text"
-        },
-        {
-          "type": "text",
-          "id": "r3_author",
-          "label": "Author"
-        },
-        {
-          "type": "text",
-          "id": "r3_date",
-          "label": "Date"
-        },
+        { "type": "text", "id": "r3_title", "label": "Title" },
+        { "type": "richtext", "id": "r3_text", "label": "Text" },
+        { "type": "text", "id": "r3_author", "label": "Author" },
+        { "type": "text", "id": "r3_date", "label": "Date" },
+
         {
           "type": "header",
           "content": "Review 4"
         },
-        {
-          "type": "text",
-          "id": "r4_title",
-          "label": "Title"
-        },
-        {
-          "type": "richtext",
-          "id": "r4_text",
-          "label": "Text"
-        },
-        {
-          "type": "text",
-          "id": "r4_author",
-          "label": "Author"
-        },
-        {
-          "type": "text",
-          "id": "r4_date",
-          "label": "Date"
-        },
+        { "type": "text", "id": "r4_title", "label": "Title" },
+        { "type": "richtext", "id": "r4_text", "label": "Text" },
+        { "type": "text", "id": "r4_author", "label": "Author" },
+        { "type": "text", "id": "r4_date", "label": "Date" },
+
         {
           "type": "header",
           "content": "Review 5"
         },
-        {
-          "type": "text",
-          "id": "r5_title",
-          "label": "Title"
-        },
-        {
-          "type": "richtext",
-          "id": "r5_text",
-          "label": "Text"
-        },
-        {
-          "type": "text",
-          "id": "r5_author",
-          "label": "Author"
-        },
-        {
-          "type": "text",
-          "id": "r5_date",
-          "label": "Date"
-        },
+        { "type": "text", "id": "r5_title", "label": "Title" },
+        { "type": "richtext", "id": "r5_text", "label": "Text" },
+        { "type": "text", "id": "r5_author", "label": "Author" },
+        { "type": "text", "id": "r5_date", "label": "Date" },
+
         {
           "type": "header",
           "content": "Spacing"
@@ -5162,89 +5187,6 @@
           "unit": "px",
           "label": "Bottom margin",
           "default": 18
-        }
-      ]
-    },
-    {
-      "type": "editorial_note",
-      "name": "Editorial note",
-      "settings": [
-        {
-          "type": "select",
-          "id": "layout",
-          "label": "Style",
-          "default": "ribbon",
-          "options": [
-            {
-              "value": "ribbon",
-              "label": "Ribbon"
-            },
-            {
-              "value": "plain",
-              "label": "Inline"
-            },
-            {
-              "value": "offer",
-              "label": "Offer"
-            },
-            {
-              "value": "card",
-              "label": "Inset card"
-            },
-            {
-              "value": "split",
-              "label": "Two columns"
-            },
-            {
-              "value": "line",
-              "label": "Progress"
-            }
-          ]
-        },
-        {
-          "type": "image_picker",
-          "id": "image",
-          "label": "Image"
-        },
-        {
-          "type": "text",
-          "id": "heading",
-          "label": "Heading"
-        },
-        {
-          "type": "inline_richtext",
-          "id": "detail",
-          "label": "Text"
-        },
-        {
-          "type": "range",
-          "id": "size",
-          "label": "Text size",
-          "min": 10,
-          "max": 22,
-          "step": 1,
-          "unit": "px",
-          "default": 15
-        },
-        {
-          "type": "range",
-          "id": "spacing",
-          "label": "Vertical spacing",
-          "min": 0,
-          "max": 40,
-          "step": 1,
-          "unit": "px",
-          "default": 12
-        },
-        {
-          "type": "range",
-          "id": "meter",
-          "label": "Progress (0 hides bar)",
-          "min": 0,
-          "max": 100,
-          "step": 1,
-          "default": 0,
-          "unit": "%"
         }
       ]
     }

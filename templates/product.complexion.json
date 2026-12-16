@@ -44,14 +44,16 @@
             "detail": "The complexion edit",
             "size": 14,
             "spacing": 16,
-            "image": "shopify://shop_images/love-complexion-2.png"
+            "image": "shopify://shop_images/love-complexion-2.png",
+            "extra": "shopify://shop_images/love-complexion-5.png",
+            "third": "shopify://shop_images/love-complexion-7.png"
           }
         },
         "finish": {
           "type": "editorial_note",
           "settings": {
-            "layout": "plain",
-            "heading": "✦  ✦  ✦  ✦  ✦",
+            "layout": "highlight",
+            "heading": "★★★★★",
             "detail": "Light coverage · Natural finish",
             "size": 15,
             "spacing": 8
@@ -164,7 +166,7 @@
           "type": "editorial_note",
           "settings": {
             "layout": "card",
-            "heading": "A note on choosing your shade",
+            "heading": "Finding your shade",
             "detail": "Blend a little along your jawline and step into daylight. Give the colour a moment to settle before deciding if it’s a match.",
             "size": 16,
             "spacing": 28,
@@ -186,7 +188,7 @@
         "question1": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "How do I know if the shade suits me?",
+            "heading": "Does it work on my skin?",
             "icon": "none",
             "collapse_icon": "plus",
             "margin_top": 0,
@@ -324,7 +326,8 @@
         "title": {
           "type": "heading",
           "settings": {
-            "heading": "A foundation that changes as you blend"
+            "heading": "A foundation that changes as you blend",
+            "highlight": "as you blend"
           }
         },
         "body": {
@@ -355,7 +358,8 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "The secret to a soft, even finish"
+            "heading": "The secret to a soft, even finish",
+            "highlight": "soft, even finish"
           }
         },
         "image": {

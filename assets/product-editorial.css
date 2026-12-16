@@ -91,3 +91,30 @@
  #MainContent .image-with-text__content{padding:24px 0 0}
  #MainContent .comparison-table :is(td,th){font-size:13px;padding:12px 5px}
 }
+#MainContent .icon-with-content__heading{grid-row:1;order:-1}
+#MainContent .icon-with-content__icons{grid-row:2}
+#MainContent .pdp-note--highlight strong{font-size:19px;line-height:1;color:var(--rose);letter-spacing:1px}
+#MainContent .pdp-note--plain img{width:24px;height:24px;border:1px solid white}
+#MainContent .pdp-note--plain img+img{margin-left:-14px}
+#MainContent .pdp-note--plain img:last-of-type{margin-right:4px}
+#MainContent .product-page-price .badge{background:var(--rose);color:white;text-transform:uppercase;font-size:11px;letter-spacing:.03em;padding:4px 8px;line-height:1;border:none}
+#MainContent .price__sale .price-item--sale{font-family:var(--font-heading-family);font-weight:var(--font-heading-weight)}
+#MainContent .product__media-icon{opacity:0}
+#MainContent .product__modal-opener:hover .product__media-icon,#MainContent .product__modal-opener:focus-within .product__media-icon{opacity:1}
+#MainContent .quantity-break__label-text,#MainContent .quantity-break__price{font-family:var(--font-heading-family);font-weight:var(--font-heading-weight)}
+#MainContent .quantity-break__badge:not(.quantity-break__badge--full-width){top:-12px}
+#MainContent .quantity-break__price{line-height:1.35}
+#MainContent .quantity-break__compare-price{line-height:1}
+#MainContent .quantity-breaks-container input:focus-visible+.quantity-break{outline:2px solid currentColor}
+@media(max-width:749px){
+ #MainContent .icon-with-content__heading{order:0}
+ #MainContent .icon-with-content__icons{order:1}
+ #MainContent .icon-with-content__content .button{order:2}
+ #MainContent .product__media-list .product__media-item .product__media-icon{display:none}
+}
+@media(max-width:370px){
+ #MainContent .quantity-break{padding-left:38px;padding-right:8px}
+ #MainContent .quantity-break:before{left:18px;width:16px;height:16px}
+ #MainContent .quantity-break__label,#MainContent .quantity-break__price{font-size:16px}
+ #MainContent .quantity-break__benefit{margin-left:4px;padding:1px 5px;font-size:10px}
+}
