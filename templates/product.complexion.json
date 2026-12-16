@@ -11,21 +11,6 @@
   "sections": {
     "main": {
       "type": "main-product",
-      "settings": {
-        "media_size": "large",
-        "constrain_to_viewport": false,
-        "gallery_layout": "thumbnail_slider",
-        "image_zoom": "lightbox",
-        "desktop_thumbnails_count": 8,
-        "mobile_thumbnails": "show",
-        "mobile_thumbnails_count": 4,
-        "mobile_media_corner_radius": 8,
-        "mobile_preview_media": false,
-        "mobile_padding_top": 16,
-        "desktop_padding_top": 32,
-        "desktop_padding_bottom": 12,
-        "reference_icons": true
-      },
       "blocks": {
         "ribbon": {
           "type": "product_ribbon",
@@ -39,13 +24,13 @@
         "edit": {
           "type": "product_social",
           "settings": {
+            "image": "shopify://shop_images/love-complexion-2.png",
+            "extra": "shopify://shop_images/love-complexion-5.png",
+            "third": "shopify://shop_images/love-complexion-7.png",
             "heading": "Lisa",
             "detail": "and 1M+ Others Love Smooche",
             "size": 14,
             "spacing": 14,
-            "image": "shopify://shop_images/love-complexion-2.png",
-            "extra": "shopify://shop_images/love-complexion-5.png",
-            "third": "shopify://shop_images/love-complexion-7.png",
             "verified": true
           }
         },
@@ -60,6 +45,9 @@
         "title": {
           "type": "title",
           "settings": {
+            "text_size": "h1",
+            "title_alignment": "left",
+            "uppercase_title": false,
             "margin_top": 0,
             "margin_bottom": 6
           }
@@ -68,9 +56,21 @@
           "type": "price",
           "settings": {
             "layout": "price_second",
+            "price_color": "accent-1",
+            "compare_price_color": "text",
             "hide_sale_badge": true,
             "margin_top": 6,
             "margin_bottom": 6
+          }
+        },
+        "pay": {
+          "type": "product_payment",
+          "settings": {
+            "image": "shopify://shop_images/sm-reference-afterpay.png",
+            "heading": "",
+            "detail": "or 4 interest-free payments of <strong>£9.98</strong> with",
+            "size": 14,
+            "spacing": 10
           }
         },
         "description": {
@@ -87,9 +87,9 @@
             "detail": "Discover our holiday offer",
             "spacing": 24,
             "emphasis": "Live!",
-            "radius": 10,
             "tint": "#b84a5c",
-            "background": "linear-gradient(90deg, #ffffff 0%, #fff6f9 35%, #fce3eb 65%, #f7cfdc 100%)"
+            "background": "linear-gradient(90deg, #ffffff 0%, #fff6f9 35%, #fce3eb 65%, #f7cfdc 100%)",
+            "radius": 10
           }
         },
         "deal": {
@@ -116,19 +116,48 @@
           "settings": {
             "enable_quantity_discounts": true,
             "headline": "",
+            "preselected": "option_1",
             "display_badge": "option_2",
             "badge_text": "Best value",
+            "badge_full_width": false,
             "enable_variant_selectors": false,
+            "enable_variant_selectors_on_quantity_of_1": false,
+            "update_prices": false,
+            "skip_unavailable": false,
             "color_scheme": "accent-2",
+            "custom_color": "#2e2a39",
+            "option_1_quantity": 1,
+            "option_1_sold_out": false,
             "option_1_label": "1 bottle",
-            "option_2_label": "2 bottles",
             "option_1_benefit": "SAVE £20",
-            "option_2_benefit": "SAVE £69.90",
             "option_1_caption": "Single",
+            "option_1_percentage_off_text": "0",
+            "option_1_fixed_amount_off": "0",
+            "option_1_compare_price": "compare_price",
+            "option_2_quantity": 2,
+            "option_2_sold_out": false,
+            "option_2_label": "2 bottles",
+            "option_2_benefit": "SAVE £69.90",
             "option_2_caption": "Duo",
+            "option_2_percentage_off_text": "0",
             "option_2_fixed_amount_off": "29.90",
+            "option_2_compare_price": "compare_price",
             "option_3_quantity": 0,
+            "option_3_sold_out": false,
+            "option_3_label": "",
+            "option_3_benefit": "",
+            "option_3_caption": "You save [amount_saved]",
+            "option_3_percentage_off_text": "0",
+            "option_3_fixed_amount_off": "0",
+            "option_3_compare_price": "compare_price",
             "option_4_quantity": 0,
+            "option_4_sold_out": false,
+            "option_4_label": "",
+            "option_4_benefit": "",
+            "option_4_caption": "You save [amount_saved]",
+            "option_4_percentage_off_text": "0",
+            "option_4_fixed_amount_off": "0",
+            "option_4_compare_price": "compare_price",
             "margin_top": 30,
             "margin_bottom": 18
           }
@@ -136,6 +165,12 @@
         "buy": {
           "type": "buy_buttons",
           "settings": {
+            "show_dynamic_checkout": false,
+            "skip_cart": false,
+            "display_price": false,
+            "uppercase_text": true,
+            "enable_custom_color": false,
+            "custom_color": "#6d388b",
             "margin_top": 18,
             "margin_bottom": 12
           }
@@ -152,92 +187,101 @@
         "promise": {
           "type": "product_card",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-guarantee.png",
             "heading": "30-day money-back guarantee",
             "detail": "If the shade doesn’t blend with your complexion, Smooche offers a refund within 30 days.*",
             "size": 16,
-            "spacing": 28,
-            "image": "shopify://shop_images/sm-reference-guarantee.png"
+            "spacing": 28
           }
         },
         "question0": {
           "type": "collapsible_tab",
           "settings": {
             "heading": "What makes it different?",
+            "heading_size": "medium",
             "icon": "none",
             "collapse_icon": "plus",
-            "margin_top": 0,
-            "margin_bottom": 0,
             "display_top_border": false,
-            "content": "<p>The cream starts out pale. As you blend, colour appears and spreads across the skin, so you can see exactly where you’ve applied it.</p>"
+            "open": false,
+            "content": "<p>The cream starts out pale. As you blend, colour appears and spreads across the skin, so you can see exactly where you’ve applied it.</p>",
+            "page": "",
+            "margin_top": 0,
+            "margin_bottom": 0
           }
         },
         "question1": {
           "type": "collapsible_tab",
           "settings": {
             "heading": "Does it work on my skin?",
+            "heading_size": "medium",
             "icon": "none",
             "collapse_icon": "plus",
-            "margin_top": 0,
-            "margin_bottom": 0,
             "display_top_border": true,
-            "content": "<p>Blend a small amount along your jawline and check it in daylight. A colour-changing base still has a shade range. Look for a soft transition between your face and neck.</p>"
+            "open": false,
+            "content": "<p>Blend a small amount along your jawline and check it in daylight. A colour-changing base still has a shade range. Look for a soft transition between your face and neck.</p>",
+            "page": "",
+            "margin_top": 0,
+            "margin_bottom": 0
           }
         },
         "question2": {
           "type": "collapsible_tab",
           "settings": {
             "heading": "How do I apply it?",
+            "heading_size": "medium",
             "icon": "none",
             "collapse_icon": "plus",
-            "margin_top": 0,
-            "margin_bottom": 0,
             "display_top_border": true,
-            "content": "<p>Start with a small amount on the back of your hand. Dot it over your cheeks and blend outwards with your fingers, a brush or a damp sponge.</p>"
+            "open": false,
+            "content": "<p>Start with a small amount on the back of your hand. Dot it over your cheeks and blend outwards with your fingers, a brush or a damp sponge.</p>",
+            "page": "",
+            "margin_top": 0,
+            "margin_bottom": 0
           }
         },
         "question3": {
           "type": "collapsible_tab",
           "settings": {
             "heading": "How does the guarantee work?",
+            "heading_size": "medium",
             "icon": "none",
             "collapse_icon": "plus",
-            "margin_top": 0,
-            "margin_bottom": 0,
             "display_top_border": true,
-            "content": "<p>For a Smooche order, contact the original retailer with your order number within 30 days to request a return.</p>"
+            "open": false,
+            "content": "<p>For a Smooche order, contact the original retailer with your order number within 30 days to request a return.</p>",
+            "page": "",
+            "margin_top": 0,
+            "margin_bottom": 0
           }
         },
         "question4": {
           "type": "collapsible_tab",
           "settings": {
             "heading": "Ingredients",
+            "heading_size": "medium",
             "icon": "none",
             "collapse_icon": "plus",
-            "margin_top": 0,
-            "margin_bottom": 0,
             "display_top_border": true,
-            "content": "<p>The formula features glycerin, mica and encapsulated pigments. Check the packaging for the full list before use.</p>"
+            "open": false,
+            "content": "<p>The formula features glycerin, mica and encapsulated pigments. Check the packaging for the full list before use.</p>",
+            "page": "",
+            "margin_top": 0,
+            "margin_bottom": 0
           }
         },
         "question5": {
           "type": "collapsible_tab",
           "settings": {
             "heading": "Shipping and returns",
+            "heading_size": "medium",
             "icon": "none",
             "collapse_icon": "plus",
-            "margin_top": 0,
-            "margin_bottom": 0,
             "display_top_border": true,
-            "content": "<p>For a delivery update or a return, <a href=\"/pages/contact\">get in touch</a> with your order number.</p>"
-          }
-        },
-        "pay": {
-          "type": "product_payment",
-          "settings": {
-            "detail": "or 4 interest-free payments of <strong>£9.98</strong> with",
-            "image": "shopify://shop_images/sm-reference-afterpay.png",
-            "size": 14,
-            "spacing": 10
+            "open": false,
+            "content": "<p>For a delivery update or a return, <a href=\"/pages/contact\">get in touch</a> with your order number.</p>",
+            "page": "",
+            "margin_top": 0,
+            "margin_bottom": 0
           }
         },
         "sticky": {
@@ -246,10 +290,30 @@
             "function": "scroll_#ProductInfo-id",
             "display_when": "after_scroll",
             "button_label": "Shop now",
+            "enable_custom_btn_color": false,
+            "custom_btn_color": "#dd1d1d",
+            "color_scheme": "background-1",
+            "star_color": "#ffcc00",
+            "stars_label": "(xxxx Reviews)",
+            "picker_type": "combined",
             "desktop_show_image": true,
-            "mobile_show_image": true,
+            "desktop_show_title": true,
+            "desktop_rating_stars": false,
+            "desktop_show_price": true,
             "desktop_show_sale_badge": false,
-            "mobile_show_sale_badge": false
+            "desktop_variant_picker": false,
+            "desktop_full_button_width": false,
+            "desktop_show_price_in_button": false,
+            "desktop_transparent_bg": false,
+            "mobile_show_image": true,
+            "mobile_show_title": true,
+            "mobile_rating_stars": false,
+            "mobile_show_price": true,
+            "mobile_show_sale_badge": false,
+            "mobile_variant_picker": false,
+            "mobile_full_button_width": false,
+            "mobile_show_price_in_button": false,
+            "mobile_transparent_bg": false
           }
         }
       },
@@ -275,81 +339,106 @@
         "question4",
         "question5",
         "sticky"
-      ]
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "display_variant_image_first": false,
+        "disable_prepend": false,
+        "media_size": "large",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "desktop_thumbnails_count": 8,
+        "video_player": "play_btn",
+        "enable_video_looping": false,
+        "autoplay_videos_pause_btn": false,
+        "play_btn_color_scheme": "accent-1",
+        "mobile_thumbnails": "show",
+        "mobile_media_corner_radius": 8,
+        "mobile_spacing": false,
+        "mobile_preview_media": false,
+        "mobile_thumbnails_count": 5,
+        "mobile_pagination": "dots_overlay",
+        "hide_arrows": true,
+        "dots_color_scheme": "inverse",
+        "trust_badge_position": "top-right",
+        "trust_badge_size": "medium",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 12,
+        "reference_icons": true
+      }
     },
     "looks": {
       "type": "photo-video-stories",
-      "settings": {
-        "heading": "Trusted by 1,000,000+ women who finally found something that works",
-        "eyebrow": "300,000+ REVIEWS",
-        "panel": "#f9f9f9",
-        "card": "#ffffff",
-        "heading_size": 36,
-        "review_stars": true,
-        "mobile_title": 32,
-        "spacing": 32,
-        "spacing_mobile": 32,
-        "show_product": true
-      },
       "blocks": {
         "item0": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-look0.jpg",
+            "label": "Amber T.",
             "title": "The Colour Stayed True For Eight Hours",
             "text": "<p>Amber tried it on the back of her hand and watched the colour shift. Eight hours later, the shade on her face still looked the same, without an orange cast.</p>",
-            "label": "Amber T.",
-            "image": "shopify://shop_images/sm-reference-look0.jpg",
-            "buyer": true,
+            "cta": "Shop now",
+            "link": "",
             "clip": "https://smooche.com/cdn/shop/videos/c/vp/43e0f6484a4b45a08fed8078280871e7/43e0f6484a4b45a08fed8078280871e7.HD-1080p-2.5Mbps-97900995.mp4?v=0",
-            "cta": "Shop now"
+            "buyer": true
           }
         },
         "item1": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-look1.jpg",
+            "label": "Olivia M.",
             "title": "A Makeup Artist’s Go-To Foundation",
             "text": "<p>After years of applying foundation to clients, Olivia wanted something that would glide over texture. At 53, she now wears this one herself.</p>",
-            "label": "Olivia M.",
-            "image": "shopify://shop_images/sm-reference-look1.jpg",
-            "buyer": true,
+            "cta": "Shop now",
+            "link": "",
             "clip": "https://smooche.com/cdn/shop/videos/c/vp/88d49199f410441eb42151e8aa0d62ca/88d49199f410441eb42151e8aa0d62ca.HD-1080p-2.5Mbps-97901333.mp4?v=0",
-            "cta": "Shop now"
+            "buyer": true
           }
         },
         "item2": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-look2.jpg",
+            "label": "Claire R.",
             "title": "A Softer Look Around The Eyes",
             "text": "<p>Claire noticed a difference along the fine lines around her eyes. The finish looked softer there, even up close.</p>",
-            "label": "Claire R.",
-            "image": "shopify://shop_images/sm-reference-look2.jpg",
-            "buyer": true,
+            "cta": "Shop now",
+            "link": "",
             "clip": "https://smooche.com/cdn/shop/videos/c/vp/41b77ec426134227829d7762a7af3f49/41b77ec426134227829d7762a7af3f49.HD-1080p-2.5Mbps-97901334.mp4?v=0",
-            "cta": "Shop now"
+            "buyer": true
           }
         },
         "item3": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-look3.jpg",
+            "label": "Olivia L.",
             "title": "A Finish Like A Fresh Facial",
             "text": "<p>Olivia applied the cream to one side of her face. In seconds she could see a glow where she usually noticed redness, and the layer felt light.</p>",
-            "label": "Olivia L.",
-            "image": "shopify://shop_images/sm-reference-look3.jpg",
-            "buyer": true,
+            "cta": "Shop now",
+            "link": "",
             "clip": "https://smooche.com/cdn/shop/videos/c/vp/e2d5882c4bbd40f3b195f3cf22e60b5d/e2d5882c4bbd40f3b195f3cf22e60b5d.HD-1080p-7.2Mbps-98701496.mp4?v=0",
-            "cta": "Shop now"
+            "buyer": true
           }
         },
         "item4": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-look4.jpg",
+            "label": "Marianne B.",
             "title": "A Base That Sits Well Over Serum",
             "text": "<p>At 59, Marianne pays particular attention to where foundation settles. She presses in a peptide serum first, then blends her foundation over it.</p>",
-            "label": "Marianne B.",
-            "image": "shopify://shop_images/sm-reference-look4.jpg",
-            "buyer": true,
+            "cta": "Shop now",
+            "link": "",
             "clip": "https://smooche.com/cdn/shop/videos/c/vp/c8ec111d0a9a4247bdcab056b7ce2f7b/c8ec111d0a9a4247bdcab056b7ce2f7b.HD-1080p-7.2Mbps-98701667.mp4?v=0",
-            "cta": "Shop now"
+            "buyer": true
           }
         }
       },
@@ -359,28 +448,42 @@
         "item2",
         "item3",
         "item4"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "300,000+ REVIEWS",
+        "heading": "Trusted by 1,000,000+ women who finally found something that works",
+        "intro": "",
+        "panel": "#f9f9f9",
+        "card": "#ffffff",
+        "ink": "#151515",
+        "heading_size": 36,
+        "spacing": 32,
+        "radius": 10,
+        "review_stars": true,
+        "accent": "#df8096",
+        "mobile_title": 32,
+        "spacing_mobile": 32,
+        "note": "",
+        "verification": "Verified buyer",
+        "show_product": true
+      }
     },
     "blend": {
       "type": "image-with-text",
-      "settings": {
-        "image": "shopify://shop_images/sm-reference-blend.png",
-        "desktop_content_position": "middle",
-        "padding_top": 20,
-        "padding_bottom": 20
-      },
       "blocks": {
         "title": {
           "type": "heading",
           "settings": {
             "heading": "Foundation that adapts to you",
-            "highlight": "adapts to you"
+            "highlight": "adapts to you",
+            "heading_size": "h1"
           }
         },
         "body": {
           "type": "text",
           "settings": {
             "text": "<p>A white cream turns into a soft, natural tint as you blend. Designed for fair to medium skin, it helps to even out redness and soften the look of fine lines and blemishes. A thin layer gives you light coverage and SPF 15. Start at the centre of your face and work outwards, adding a touch more wherever you want it. For a softer edge along your jaw, use what’s left on your brush and check the shade in natural light before you add another layer.</p>",
+            "text_style": "body",
             "feature_one": "Adapts to your tone",
             "feature_two": "Blurs blemishes"
           }
@@ -389,27 +492,41 @@
       "block_order": [
         "title",
         "body"
-      ]
+      ],
+      "settings": {
+        "image": "shopify://shop_images/sm-reference-blend.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "section_color_scheme": "background-1",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_colors_background": "#2e2a39",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#ffffff",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
+      }
     },
     "finish": {
       "type": "icons-with-content",
-      "settings": {
-        "layout": "text_first",
-        "mobile_layout": "image_first",
-        "icon_position": "next-to-text",
-        "icon_color": "accent-2",
-        "icon_size": "s",
-        "padding_top": 80,
-        "padding_bottom": 80,
-        "color_scheme": "background-1",
-        "feature_style": "science"
-      },
       "blocks": {
         "heading": {
           "type": "heading",
           "settings": {
             "heading": "Why it gives you a perfect finish every time.",
-            "highlight": "perfect finish"
+            "highlight": "perfect finish",
+            "heading_size": "h1"
           }
         },
         "image": {
@@ -463,25 +580,38 @@
         "feature1",
         "feature2",
         "link"
-      ]
+      ],
+      "settings": {
+        "color_scheme": "background-1",
+        "icon_size": "s",
+        "icon_position": "next-to-text",
+        "icon_color": "accent-2",
+        "icon_heading_size": "h3",
+        "icon_text_alignment": "left",
+        "icons_desktop_layout": "1-column",
+        "icons_mobile_layout": "1-column",
+        "desktop_content_alignment": "left",
+        "layout": "text_first",
+        "mobile_layout": "image_first",
+        "hide_content_on_mobile": false,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "feature_style": "science"
+      }
     },
     "method": {
       "type": "alternating-timeline",
-      "settings": {
-        "heading": "What Should I Expect From Consistent Use of the Color Changing Foundation?",
-        "heading_size": 36,
-        "mobile_title": 24,
-        "spacing": 40,
-        "spacing_mobile": 26,
-        "card": "#fdf0f3",
-        "note": "Individual results may vary."
-      },
       "blocks": {
         "item0": {
           "type": "item",
           "settings": {
-            "title": "A smooth finish from the first blend",
             "label": "First Blend",
+            "title": "A smooth finish from the first blend",
             "text": "<p>The cream starts out white and develops colour as you blend, giving you a more even-looking complexion in seconds.</p>",
             "symbol": "step0",
             "points": "Colour changes as you blend\nOne shade for fair to medium skin\nSoftens the look of lines and blemishes\nUp to 16 hours of wear without an orange cast\nSPF 15 in the formula"
@@ -490,28 +620,31 @@
         "item1": {
           "type": "item",
           "settings": {
-            "title": "Skin that feels hydrated",
             "label": "1 month",
+            "title": "Skin that feels hydrated",
             "text": "<p>Glycerin helps hold moisture under your foundation, keeping your base comfortable throughout the day.</p>",
-            "symbol": "step1"
+            "symbol": "step1",
+            "points": ""
           }
         },
         "item2": {
           "type": "item",
           "settings": {
-            "title": "Fresher-looking bare skin",
             "label": "2 months",
+            "title": "Fresher-looking bare skin",
             "text": "<p>With continued use, skin can look more even and rested between applications.</p>",
-            "symbol": "step2"
+            "symbol": "step2",
+            "points": ""
           }
         },
         "item3": {
           "type": "item",
           "settings": {
-            "title": "A lighter hand with coverage",
             "label": "3+ months",
+            "title": "A lighter hand with coverage",
             "text": "<p>You may find yourself using a smaller amount and saving extra coverage for just a few areas.</p>",
-            "symbol": "step3"
+            "symbol": "step3",
+            "points": ""
           }
         }
       },
@@ -520,41 +653,54 @@
         "item1",
         "item2",
         "item3"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "What Should I Expect From Consistent Use of the Color Changing Foundation?",
+        "intro": "",
+        "panel": "#ffffff",
+        "card": "#fdf0f3",
+        "ink": "#151515",
+        "heading_size": 36,
+        "spacing": 40,
+        "radius": 10,
+        "accent": "#df8096",
+        "mobile_title": 24,
+        "spacing_mobile": 26,
+        "note": "Individual results may vary."
+      }
     },
     "figures": {
       "type": "figures",
-      "settings": {
-        "heading": "Loved by customers. Backed by results.",
-        "spacing": 48,
-        "spacing_mobile": 50,
-        "radius": 16,
-        "mobile_title": 30,
-        "heading_size": 36
-      },
       "blocks": {
         "item0": {
           "type": "item",
           "settings": {
-            "title": "Felt the shade matched right away",
             "label": "97%",
-            "text": "<p>Smooche’s eight-week customer panel</p>"
+            "title": "Felt the shade matched right away",
+            "text": "<p>Smooche’s eight-week customer panel</p>",
+            "cta": "Learn more",
+            "link": ""
           }
         },
         "item1": {
           "type": "item",
           "settings": {
-            "title": "Saw a more even complexion",
             "label": "98%",
-            "text": "<p>Smooche’s eight-week customer panel</p>"
+            "title": "Saw a more even complexion",
+            "text": "<p>Smooche’s eight-week customer panel</p>",
+            "cta": "Learn more",
+            "link": ""
           }
         },
         "item2": {
           "type": "item",
           "settings": {
-            "title": "Liked how light it felt",
             "label": "95%",
-            "text": "<p>Smooche’s eight-week customer panel</p>"
+            "title": "Liked how light it felt",
+            "text": "<p>Smooche’s eight-week customer panel</p>",
+            "cta": "Learn more",
+            "link": ""
           }
         }
       },
@@ -562,30 +708,34 @@
         "item0",
         "item1",
         "item2"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "Loved by customers. Backed by results.",
+        "intro": "",
+        "panel": "#ffffff",
+        "card": "#f7f7f7",
+        "ink": "#151515",
+        "heading_size": 36,
+        "spacing": 48,
+        "radius": 16,
+        "accent": "#df8096",
+        "mobile_title": 30,
+        "spacing_mobile": 50,
+        "note": ""
+      }
     },
     "compare": {
       "type": "comparison-table",
-      "settings": {
-        "title": "Why smooche?",
-        "text": "",
-        "us_label": "Smooche",
-        "others_label": "OTHERS",
-        "benefit_color_scheme": "background-2",
-        "color_scheme": "background-2",
-        "checkmark_color": "#d97893",
-        "corner_radius": 8,
-        "padding_top": 52,
-        "padding_bottom": 60,
-        "reference_icons": true
-      },
       "blocks": {
         "row0": {
           "type": "row",
           "settings": {
             "benefit": "Tone-adapting pigment",
             "us": true,
-            "others": false
+            "others": false,
+            "others_2": false,
+            "others_3": false
           }
         },
         "row1": {
@@ -593,7 +743,9 @@
           "settings": {
             "benefit": "SPF 15",
             "us": true,
-            "others": false
+            "others": false,
+            "others_2": false,
+            "others_3": false
           }
         },
         "row2": {
@@ -601,7 +753,9 @@
           "settings": {
             "benefit": "16+ hour wear",
             "us": true,
-            "others": false
+            "others": false,
+            "others_2": false,
+            "others_3": false
           }
         },
         "row3": {
@@ -609,7 +763,9 @@
           "settings": {
             "benefit": "Light texture",
             "us": true,
-            "others": false
+            "others": false,
+            "others_2": false,
+            "others_3": false
           }
         },
         "row4": {
@@ -617,7 +773,9 @@
           "settings": {
             "benefit": "Smooth over fine lines",
             "us": true,
-            "others": false
+            "others": false,
+            "others_2": false,
+            "others_3": false
           }
         }
       },
@@ -627,57 +785,99 @@
         "row2",
         "row3",
         "row4"
-      ]
+      ],
+      "settings": {
+        "title": "Why smooche?",
+        "heading_size": "h1",
+        "text": "",
+        "button_label": "",
+        "link": "",
+        "button_style_secondary": false,
+        "color_scheme": "background-2",
+        "layout": "table_second",
+        "corner_radius": 8,
+        "number_of_competitors": 1,
+        "benefit_color_scheme": "background-2",
+        "checkmark_color": "#d97893",
+        "icon_cells_color_scheme": "background-1",
+        "us_label": "Smooche",
+        "us_label_size": 18,
+        "logo_width": 90,
+        "mobile_logo_width": 60,
+        "others_label": "OTHERS",
+        "others_label_size": 18,
+        "others_logo_width": 90,
+        "others_mobile_logo_width": 60,
+        "others_2_label": "Competitor 2",
+        "others_2_label_size": 18,
+        "others_2_logo_width": 90,
+        "others_2_mobile_logo_width": 60,
+        "others_3_label": "Competitor 3",
+        "others_3_label_size": 18,
+        "others_3_logo_width": 90,
+        "others_3_mobile_logo_width": 60,
+        "padding_top": 52,
+        "padding_bottom": 60,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "reference_icons": true
+      }
     },
     "inside": {
       "type": "ingredient-cards",
-      "settings": {
-        "heading": "What’s inside and how it works for your skin",
-        "intro": "<p>Colour develops as the pigments are released. Here’s a closer look at the ingredients that give the foundation its feel, coverage and finish.</p>",
-        "heading_size": 36,
-        "mobile_title": 28,
-        "spacing": 56,
-        "spacing_mobile": 48
-      },
       "blocks": {
         "item0": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-ingredient0.jpg",
             "title": "SPF 15",
             "text": "<p>The sun protection factor shown on the original formula.</p>",
-            "image": "shopify://shop_images/sm-reference-ingredient0.jpg"
+            "cta": "Learn more",
+            "link": ""
           }
         },
         "item1": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-ingredient1.jpg",
             "title": "Glycerin",
             "text": "<p>Helps retain moisture.</p>",
-            "image": "shopify://shop_images/sm-reference-ingredient1.jpg"
+            "cta": "Learn more",
+            "link": ""
           }
         },
         "item2": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-ingredient2.jpg",
             "title": "Adaptive pigments",
             "text": "<p>Release colour as you blend.</p>",
-            "image": "shopify://shop_images/sm-reference-ingredient2.jpg"
+            "cta": "Learn more",
+            "link": ""
           }
         },
         "item3": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-ingredient3.jpg",
             "title": "Natural finish",
             "text": "<p>Sheer coverage lets skin texture show through.</p>",
-            "image": "shopify://shop_images/sm-reference-ingredient3.jpg"
+            "cta": "Learn more",
+            "link": ""
           }
         },
         "item4": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/sm-reference-ingredient4.jpg",
             "title": "Mica",
             "text": "<p>Catches light for a soft sheen.</p>",
-            "image": "shopify://shop_images/sm-reference-ingredient4.jpg"
+            "cta": "Learn more",
+            "link": ""
           }
         }
       },
@@ -687,25 +887,33 @@
         "item2",
         "item3",
         "item4"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "What’s inside and how it works for your skin",
+        "intro": "<p>Colour develops as the pigments are released. Here’s a closer look at the ingredients that give the foundation its feel, coverage and finish.</p>",
+        "panel": "#ffffff",
+        "card": "#f7f7f7",
+        "ink": "#151515",
+        "heading_size": 36,
+        "spacing": 56,
+        "radius": 10,
+        "accent": "#df8096",
+        "mobile_title": 28,
+        "spacing_mobile": 48,
+        "note": ""
+      }
     },
     "faq": {
       "type": "collapsible-content",
-      "settings": {
-        "title": "Frequently asked questions",
-        "collapse_icon": "plus",
-        "display_top_border": false,
-        "padding_top": 40,
-        "padding_bottom": 60,
-        "reference_icons": true
-      },
       "blocks": {
         "faq0": {
           "type": "collapsible_row",
           "settings": {
             "heading": "How do I apply it?",
             "icon": "none",
-            "row_content": "<p>Dot a little onto clean, moisturised skin and blend outwards. Give the colour a moment to develop.</p>"
+            "row_content": "<p>Dot a little onto clean, moisturised skin and blend outwards. Give the colour a moment to develop.</p>",
+            "page": ""
           }
         },
         "faq1": {
@@ -713,7 +921,8 @@
           "settings": {
             "heading": "How many hours does it last?",
             "icon": "none",
-            "row_content": "<p>Smooche describes up to 16 hours of wear. The finish depends on your skin and how you prep it.</p>"
+            "row_content": "<p>Smooche describes up to 16 hours of wear. The finish depends on your skin and how you prep it.</p>",
+            "page": ""
           }
         },
         "faq2": {
@@ -721,7 +930,8 @@
           "settings": {
             "heading": "Can I adjust the coverage?",
             "icon": "none",
-            "row_content": "<p>Start with a sheer layer. Tap a little more just over the areas where you want extra coverage.</p>"
+            "row_content": "<p>Start with a sheer layer. Tap a little more just over the areas where you want extra coverage.</p>",
+            "page": ""
           }
         },
         "faq3": {
@@ -729,7 +939,8 @@
           "settings": {
             "heading": "Is it suitable for sensitive skin?",
             "icon": "none",
-            "row_content": "<p>Check the ingredients on your bottle and patch test before applying a new formula to your face.</p>"
+            "row_content": "<p>Check the ingredients on your bottle and patch test before applying a new formula to your face.</p>",
+            "page": ""
           }
         },
         "faq4": {
@@ -737,7 +948,8 @@
           "settings": {
             "heading": "What does the 30-day guarantee cover?",
             "icon": "none",
-            "row_content": "<p>Smooche offers a 30-day shade-match guarantee. Contact your original retailer about returns.</p>"
+            "row_content": "<p>Smooche offers a 30-day shade-match guarantee. Contact your original retailer about returns.</p>",
+            "page": ""
           }
         },
         "faq5": {
@@ -745,7 +957,8 @@
           "settings": {
             "heading": "Where do you deliver?",
             "icon": "none",
-            "row_content": "<p>Delivery options depend on your postcode. Contact us for help with a UK delivery.</p>"
+            "row_content": "<p>Delivery options depend on your postcode. Contact us for help with a UK delivery.</p>",
+            "page": ""
           }
         },
         "faq6": {
@@ -753,7 +966,8 @@
           "settings": {
             "heading": "Can I send my order back?",
             "icon": "none",
-            "row_content": "<p>Contact us with your order number and the item you wish to return for instructions.</p>"
+            "row_content": "<p>Contact us with your order number and the item you wish to return for instructions.</p>",
+            "page": ""
           }
         },
         "faq7": {
@@ -761,7 +975,8 @@
           "settings": {
             "heading": "What if I need help with a return?",
             "icon": "none",
-            "row_content": "<p>Send your order details via <a href=\"/pages/contact\">our contact form</a> and we’ll guide you through the next steps.</p>"
+            "row_content": "<p>Send your order details via <a href=\"/pages/contact\">our contact form</a> and we’ll guide you through the next steps.</p>",
+            "page": ""
           }
         }
       },
@@ -774,32 +989,50 @@
         "faq5",
         "faq6",
         "faq7"
-      ]
+      ],
+      "settings": {
+        "caption": "",
+        "title": "Frequently asked questions",
+        "title_highlight_color": "#dd1d1d",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "row_heading_size": "medium",
+        "collapse_icon": "plus",
+        "display_top_border": false,
+        "padding_top": 40,
+        "padding_bottom": 60,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_contaner_colors_background": "#ffffff",
+        "custom_container_gradient_background": "",
+        "custom_contaner_colors_text": "#2e2a39",
+        "reference_icons": true
+      }
     },
     "difference": {
       "type": "icons-with-content",
-      "settings": {
-        "layout": "image_first",
-        "mobile_layout": "image_first",
-        "icon_position": "next-to-text",
-        "icon_color": "accent-2",
-        "icon_size": "s",
-        "padding_top": 0,
-        "padding_bottom": 60,
-        "color_scheme": "background-1",
-        "feature_style": "closing"
-      },
       "blocks": {
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "The smooche difference"
+            "heading": "The smooche difference",
+            "highlight": "",
+            "heading_size": "h1"
           }
         },
         "image": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/sm-reference-difference.png"
+            "image": "shopify://shop_images/sm-reference-difference.png",
+            "motion": "",
+            "mobile_motion": ""
           }
         },
         "feature0": {
@@ -833,7 +1066,8 @@
           "type": "button",
           "settings": {
             "button_label": "Claim offer",
-            "button_link": "#MainContent"
+            "button_link": "#MainContent",
+            "source_note": ""
           }
         }
       },
@@ -844,7 +1078,29 @@
         "feature1",
         "feature2",
         "link"
-      ]
+      ],
+      "settings": {
+        "color_scheme": "background-1",
+        "icon_size": "s",
+        "icon_position": "next-to-text",
+        "icon_color": "accent-2",
+        "icon_heading_size": "h3",
+        "icon_text_alignment": "left",
+        "icons_desktop_layout": "1-column",
+        "icons_mobile_layout": "1-column",
+        "desktop_content_alignment": "left",
+        "layout": "image_first",
+        "mobile_layout": "image_first",
+        "hide_content_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff",
+        "feature_style": "closing"
+      }
     }
   },
   "order": [
