@@ -239,7 +239,7 @@ details:not([open]) .editorial-symbol--plus svg+svg,details[open] .editorial-sym
 #MainContent .features-science .editorial-symbol--line svg{fill:none;stroke:currentColor}
 #MainContent .features-closing .icons-with-text__icon__icon .editorial-symbol svg{width:24px;height:24px}
 #MainContent :is(.features-science,.features-closing) .icons-with-text__icon__text{letter-spacing:0}
-#MainContent .features-science .icons-with-text__icon__text .rte{max-width:51ch;line-height:1.55}
+#MainContent .features-science .icons-with-text__icon__text .rte{max-width:58ch;line-height:1.55}
 #MainContent .features-science .icons-with-text__icon__title{letter-spacing:-.015em}
 #MainContent .features-science .icon-with-content__grid{grid-template-rows:1fr auto auto 1fr;align-items:end}
 #MainContent .features-science .ed-source{align-self:start;text-align:left;letter-spacing:0}
@@ -268,7 +268,7 @@ details:not([open]) .editorial-symbol--plus svg+svg,details[open] .editorial-sym
 }
 
 #MainContent .features-science .icon-with-content__heading mark{padding:3px 9px!important;border-radius:7px!important}
-#MainContent .features-science .icons-with-text__icon__text .rte{max-width:50ch}
+#MainContent .features-science .icons-with-text__icon__text .rte{max-width:58ch}
 #MainContent .features-science .icons-with-text__icon__text{letter-spacing:0}
 #MainContent .features-science .icon-with-content__content .button{font-size:14px}
 #MainContent .image-with-text:has(.editorial-pair) .image-with-text__heading{line-height:1.6}
@@ -281,4 +281,12 @@ details:not([open]) .editorial-symbol--plus svg+svg,details[open] .editorial-sym
  #MainContent .features-closing .icons-with-text__icon__text{font-size:15px}
  #MainContent .image-with-text:has(.editorial-pair) .image-with-text__text{font-size:15px;line-height:1.7;margin-top:24px}
  #MainContent .image-with-text:has(.editorial-pair) .editorial-pair{margin-top:24px}
+}
+
+@media(min-width:750px){
+ #MainContent .features-science .icons-with-text__icon-item{padding-block:18px}
+ #MainContent .features-science .icon-with-content__heading{max-width:12em}
+}
+@media(max-width:749px){
+ #MainContent .features-science .icons-with-text__icon-item{padding-block:22px}
 }

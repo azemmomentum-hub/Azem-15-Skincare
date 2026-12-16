@@ -392,7 +392,7 @@
         "body": {
           "type": "text",
           "settings": {
-            "text": "<p>A white cream turns into a soft, natural tint as you blend. Designed for fair to medium skin, it helps to even out redness and soften the look of fine lines and blemishes. A thin layer gives you light coverage and SPF 15. Start at the centre of your face and work outwards, adding a touch more wherever you want it. For a softer edge along your jaw, use what’s left on your brush and check the shade in natural light.</p>",
+            "text": "<p>A white cream turns into a soft, natural tint as you blend. Designed for fair to medium skin, it helps to even out redness and soften the look of fine lines and blemishes. A thin layer gives you light coverage and SPF 15. Start at the centre of your face and work outwards, adding a touch more wherever you want it. For a softer edge along your jaw, use what’s left on your brush and check the shade in natural light before you add another layer.</p>",
             "feature_one": "Adapts to your tone",
             "feature_two": "Blurs blemishes"
           }
@@ -436,7 +436,7 @@
           "type": "icon",
           "settings": {
             "icon": "eye",
-            "title": "Colour that develops as you blend",
+            "title": "Colour that adapts as you blend it in",
             "text": "<p>As you work the cream into your skin, tiny capsules release pigment. In seconds, a pale cream becomes a tint for fair to medium complexions.*</p>",
             "symbol": "line0"
           }
@@ -455,7 +455,7 @@
           "settings": {
             "icon": "star",
             "title": "A true-to-tone finish for up to 16 hours",
-            "text": "<p>Light coverage keeps the colour looking fresh from your morning routine through to the evening.</p>",
+            "text": "<p>The tint holds its colour through the day without turning orange by lunchtime or gathering around smile lines.</p>",
             "symbol": "line2"
           }
         },
@@ -827,7 +827,7 @@
           "settings": {
             "icon": "heart",
             "title": "Watch the colour develop",
-            "text": "<p>See the tint appear as you blend.</p>",
+            "text": "<p>Watch the tint develop on your skin as you blend.</p>",
             "symbol": "feature0"
           }
         },
