@@ -263,7 +263,7 @@
             "collapse_icon": "plus",
             "display_top_border": true,
             "open": false,
-            "content": "<p>For a Smooche order, contact the original retailer with your order number within 30 days to request a return.</p>",
+            "content": "<p>Find your flawless shade with zero risk. Our Color Changing Foundation comes with a complete satisfaction promise: if your shade isn't spot-on, we'll make it right with a full refund—no questions asked.<br/><br/>We know finding the perfect foundation match online can feel like a gamble. That's why we've eliminated the risk entirely. Try it on your skin, in your lighting, with your routine. If it's not your perfect match, simply let us know within 30 days and we'll process your full refund immediately.</p>",
             "page": "",
             "margin_top": 0,
             "margin_bottom": 0
@@ -278,7 +278,7 @@
             "collapse_icon": "plus",
             "display_top_border": true,
             "open": false,
-            "content": "<p>The formula features glycerin, mica and encapsulated pigments. Check the packaging for the full list before use.</p>",
+            "content": "<p><strong>Revitalizing ingredients</strong></p><ol><li><strong>Glycerin</strong>: Skin-loving glycerin for all-day hydration</li><li><strong>Mica</strong>: Natural mineral pigments for a soft, healthy glow</li><li><strong>Vitamin E</strong>: Nourishes and protects with skin-soothing Vitamin E</li></ol><p>Full list: Water, Titanium Dioxide, Alumina, Silica, Propylene Glycol, Ethylhexyl Palmitate, Isononyl Isononanoate, Glycerin, Peg-30 Dipolyhydroxystearate, Cetyl Peg/Ppg-10/1 Dimethicone, Triethylhexanoin, Mica, C12-15 Alkyl Benzoate, Disteardimonium Hectorite, Ci 77491, Ci 77492, Ci 77499, Tocopheryl Acetate, Phenoxyethanol, Ethylhexylglycerin, Parfum</p>",
             "page": "",
             "margin_top": 0,
             "margin_bottom": 0
@@ -297,38 +297,6 @@
             "page": "",
             "margin_top": 0,
             "margin_bottom": 0
-          }
-        },
-        "sticky": {
-          "type": "sticky_atc",
-          "settings": {
-            "function": "scroll_#ProductInfo-id",
-            "display_when": "after_scroll",
-            "button_label": "Shop now",
-            "enable_custom_btn_color": false,
-            "custom_btn_color": "#dd1d1d",
-            "color_scheme": "background-1",
-            "star_color": "#ffcc00",
-            "stars_label": "(xxxx Reviews)",
-            "picker_type": "combined",
-            "desktop_show_image": true,
-            "desktop_show_title": true,
-            "desktop_rating_stars": false,
-            "desktop_show_price": true,
-            "desktop_show_sale_badge": false,
-            "desktop_variant_picker": false,
-            "desktop_full_button_width": false,
-            "desktop_show_price_in_button": false,
-            "desktop_transparent_bg": false,
-            "mobile_show_image": true,
-            "mobile_show_title": true,
-            "mobile_rating_stars": false,
-            "mobile_show_price": true,
-            "mobile_show_sale_badge": false,
-            "mobile_variant_picker": false,
-            "mobile_full_button_width": false,
-            "mobile_show_price_in_button": false,
-            "mobile_transparent_bg": false
           }
         }
       },
@@ -353,8 +321,7 @@
         "question2",
         "question3",
         "question4",
-        "question5",
-        "sticky"
+        "question5"
       ],
       "settings": {
         "enable_sticky_info": true,
