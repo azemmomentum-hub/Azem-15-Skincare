@@ -24,7 +24,7 @@
   }
 {%- endstyle -%}
 
-<div class="newsletter center {% if section.settings.full_width == false %}newsletter--narrow page-width{% endif %}">
+<div class="newsletter {% if section.settings.split_signup %}signup-split{% else %}center{% endif %} {% if section.settings.full_width == false %}newsletter--narrow page-width{% endif %}">
   <div class="newsletter__wrapper color-scheme-{{ section.id }} color-{{ section.settings.color_scheme }} gradient content-container isolate{% if section.settings.full_width %} content-container--full-width{% endif %} section-{{ section.id }}-padding">
     {%- for block in section.blocks -%}
       {%- case block.type -%}
@@ -37,7 +37,7 @@
         {%- when 'paragraph' -%}
           <div class="newsletter__subheading rte" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
         {%- when 'email_form' -%}
-          <div {{ block.shopify_attributes }}>
+          <div class="signup-form" {{ block.shopify_attributes }}>
             {% form 'customer', class: 'newsletter-form' %}
               <input type="hidden" name="contact[tags]" value="newsletter">
               <div class="newsletter-form__field-wrapper">
@@ -114,15 +114,42 @@
   </div>
 </div>
 
+
+{% stylesheet %}
+.signup-split .newsletter__wrapper{display:grid;grid-template-columns:1fr 1fr;column-gap:60px;row-gap:10px;align-items:center;text-align:left;padding-inline:max(32px, (100% - 1440px)/2)}
+.signup-split .newsletter__wrapper>*{margin:0;max-width:none}
+.signup-split h2:first-child{font-size:30px;line-height:1.15;max-width:22ch}
+.signup-split .newsletter__subheading{font-size:15px}
+.signup-split .signup-form{grid-column:2;grid-row:1/3;width:100%}
+.signup-split .newsletter-form,.signup-split .newsletter-form__field-wrapper{max-width:none}
+.signup-split .newsletter-form__field-wrapper{display:flex;align-items:start;gap:8px;flex-wrap:wrap}
+.signup-split .field{flex:1;min-width:0;--color-background:255,255,255;--inputs-border-opacity:0}
+.signup-split .field__input{padding-right:12px;height:52px;border:1px solid #d8bdc5;border-radius:var(--inputs-radius)}
+.signup-split .newsletter__solid-btn{width:auto;min-width:auto;margin:0;padding:0 24px;height:52px;font-size:14px;letter-spacing:0;--buttons-radius:var(--inputs-radius);--buttons-radius-outset:var(--inputs-radius)}
+@media(max-width:749px){
+ .signup-split .newsletter__wrapper{display:block;padding-inline:16px}
+ .signup-split h2:first-child{font-size:26px;max-width:21ch}
+ .signup-split .newsletter__subheading{margin:10px 0 18px;font-size:14px}
+ .signup-split .newsletter__solid-btn{padding:0 18px}
+}
+{% endstylesheet %}
 {% schema %}
 {
   "name": "t:sections.newsletter.name",
   "tag": "section",
   "class": "section",
   "disabled_on": {
-    "groups": ["header"]
+    "groups": [
+      "header"
+    ]
   },
   "settings": [
+    {
+      "type": "checkbox",
+      "id": "split_signup",
+      "label": "Side-by-side signup",
+      "default": false
+    },
     {
       "type": "select",
       "id": "button_type",
@@ -251,7 +278,7 @@
       "id": "custom_colors_solid_button_text",
       "default": "#ffffff",
       "label": "Solid button label"
-    },
+    }
   ],
   "blocks": [
     {

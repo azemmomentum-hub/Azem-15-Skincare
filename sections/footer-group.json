@@ -17,14 +17,14 @@
         "heading_cKFDMG": {
           "type": "heading",
           "settings": {
-            "heading": "Subscribe to our emails",
+            "heading": "A little more Love Skin in your inbox.",
             "heading_size": "h1"
           }
         },
         "paragraph_J76MWW": {
           "type": "paragraph",
           "settings": {
-            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+            "text": "<p>New arrivals, beauty tips and little treats for your inbox.</p>"
           }
         },
         "email_form_wQaENB": {
@@ -42,15 +42,16 @@
         "button_type": "solid",
         "button_label": "Sign up",
         "button_style_secondary": false,
-        "color_scheme": "background-1",
+        "color_scheme": "custom",
         "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52,
-        "custom_colors_background": "#FFFFFF",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_colors_background": "#f9e5eb",
         "custom_gradient_background": "",
-        "custom_colors_text": "#2E2A39",
-        "custom_colors_solid_button_background": "#dd1d1d",
-        "custom_colors_solid_button_text": "#ffffff"
+        "custom_colors_text": "#151515",
+        "custom_colors_solid_button_background": "#151515",
+        "custom_colors_solid_button_text": "#ffffff",
+        "split_signup": true
       }
     },
     "footer": {

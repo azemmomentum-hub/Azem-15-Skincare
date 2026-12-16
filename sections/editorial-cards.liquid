@@ -1,0 +1,263 @@
+{%- assign mode = section.settings.layout -%}
+<div class="beauty beauty--{{ mode }}" style="--panel:{{ section.settings.panel }};--tile:{{ section.settings.card }};--ink:{{ section.settings.ink }};--heading:{{ section.settings.heading_size }}px;--space:{{ section.settings.spacing }}px;--round:{{ section.settings.radius }}px">
+  <div class="page-width">
+    {% if section.settings.eyebrow != blank %}<div class="beauty-kicker">{{ section.settings.eyebrow | escape }}</div>{% endif %}
+    <h2>{{ section.settings.heading | escape }}</h2>
+    {% if section.settings.intro != blank %}<div class="beauty-intro rte">{{ section.settings.intro }}</div>{% endif %}
+    <div class="beauty-track" tabindex="0" role="region" aria-label="{{ section.settings.heading | escape }}">
+      {% for block in section.blocks %}
+        <article {{ block.shopify_attributes }}>
+          {% if mode == 'steps' %}<h3>{{ block.settings.label | escape }}</h3>{% endif %}
+          <div class="beauty-card">
+            {%- if block.settings.video != blank -%}
+              {{ block.settings.video | video_tag: controls: true, preload: 'none', image_size: '640x', playsinline: true }}
+            {%- elsif block.settings.image != blank -%}
+              {{ block.settings.image | image_url: width: 960 | image_tag: loading: 'lazy', sizes: '(max-width: 749px) 80vw, 360px', widths: '240,360,540,720,960' }}
+            {%- endif -%}
+            <div class="beauty-copy">
+              {% if mode != 'steps' and block.settings.label != blank %}<strong>{{ block.settings.label | escape }}</strong>{% endif %}
+              <h3>{{ block.settings.title | escape }}</h3>
+              {{ block.settings.text }}
+              {% if block.settings.link != blank %}<a href="{{ block.settings.link }}">{{ block.settings.cta | escape }}</a>{% endif %}
+            </div>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+    {% if mode != 'steps' and section.blocks.size > 1 %}
+      <div class="beauty-nav">
+        <button type="button" aria-label="Previous slide" data-step="-1">{% render 'icon-caret' %}</button>
+        <button type="button" aria-label="Next slide" data-step="1">{% render 'icon-caret' %}</button>
+      </div>
+    {% endif %}
+  </div>
+</div>
+{% javascript %}
+  document.addEventListener('click', e => {
+    const button = e.target.closest('.beauty-nav button');
+    if (!button) return;
+    const track = button.parentElement.previousElementSibling;
+    const distance = track.children[1].offsetLeft - track.children[0].offsetLeft;
+    track.scrollBy({left: distance * Number(button.dataset.step), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+  });
+{% endjavascript %}
+{% stylesheet %}
+.beauty{background:var(--panel);color:var(--ink);padding-block:var(--space);text-align:center;line-height:1.42;letter-spacing:0}
+.beauty :is(h2,h3){color:inherit;margin:0;line-height:1.16;letter-spacing:-.015em}
+.beauty h2{font-size:var(--heading);max-width:850px;margin:auto}
+.beauty-kicker{background:white;display:inline-block;padding:6px 15px;border-radius:6px;margin-bottom:18px;font-size:14px}
+.beauty-intro{max-width:570px;margin:12px auto 0}
+.beauty-track{display:flex;gap:16px;max-width:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:36px}
+.beauty-track::-webkit-scrollbar{display:none}
+.beauty article{flex:0 0 calc((100% - 48px)/4);min-width:0;scroll-snap-align:start}
+.beauty-card{background:var(--tile);height:100%;overflow:hidden;border-radius:var(--round);text-align:left}
+.beauty-card :is(img,video){display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.beauty-copy{padding:18px;font-size:15px}
+.beauty h3{font-size:19px}
+.beauty-copy p{margin:8px 0 0}
+.beauty-copy a{display:block;color:inherit;text-transform:uppercase;text-decoration:underline;margin-top:25px;font-size:13px}
+.beauty-copy strong{display:block;color:var(--rose,#dc8198);margin-bottom:10px;font-size:17px}
+.beauty-nav{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.beauty-nav button{cursor:pointer;border-radius:50%;width:38px;height:38px;border:1px solid #ddd;background:transparent;color:inherit}
+.beauty-nav svg{width:12px;transform:rotate(90deg)}
+.beauty-nav button+button svg{transform:rotate(-90deg)}
+.beauty--stories{text-align:left}
+.beauty--stories h2{max-width:590px;margin:0}
+.beauty--stories article{flex-basis:min(585px,65%)}
+.beauty--stories .beauty-card{display:grid;grid-template-columns:32% 1fr;min-height:336px}
+.beauty--stories .beauty-copy{padding:26px;font-size:16px;line-height:1.55}
+.beauty--stories :is(img,video){height:100%}
+.beauty--stories .beauty-nav{justify-content:flex-start}
+.beauty--numbers article{flex-basis:calc((100% - 32px)/3)}
+.beauty--numbers .beauty-copy{text-align:center;padding:34px 16px}
+.beauty--numbers strong{font:var(--font-heading-weight) 76px/1 var(--font-heading-family)}
+.beauty--numbers p{color:#666;font-size:14px}
+.beauty--steps h2{max-width:500px}
+.beauty--steps .beauty-track{display:block;max-width:990px;margin-inline:auto;position:relative;overflow:visible}
+.beauty--steps article{display:grid;grid-template-columns:1fr 1fr;gap:84px;position:relative;padding:0 0 28px}
+.beauty--steps article:last-child{padding-bottom:0}
+.beauty--steps article:before{content:'';position:absolute;left:50%;height:100%;border-left:1px solid #e6c5cc}
+.beauty--steps article:after{content:'';position:absolute;left:50%;transform:translateX(-50%);width:26px;height:26px;background:white;border:1px solid #e6c5cc;border-radius:50%}
+.beauty--steps article>h3{font-size:28px;text-align:right}
+.beauty--steps article:nth-child(even)>h3{order:2;text-align:left}
+.beauty--steps .beauty-card{display:grid;grid-template-columns:40% 1fr;min-height:215px}
+.beauty--steps img{height:100%}
+@media(min-width:750px){
+ .beauty--numbers:has(article:last-child:nth-child(-n+3)) .beauty-nav,.beauty--tiles:has(article:last-child:nth-child(-n+4)) .beauty-nav{display:none}
+}
+@media(max-width:989px){
+ .beauty--steps .beauty-card{display:block}
+ .beauty--steps img{height:190px}
+}
+@media(max-width:749px){
+ .beauty{padding-block:calc(var(--space)*.75)}
+ .beauty h2{font-size:calc(var(--heading)*.78)}
+ .beauty-track{gap:12px;margin-top:24px}
+ .beauty article,.beauty--stories article,.beauty--numbers article{flex-basis:76%}
+ .beauty--stories article{flex-basis:90%}
+ .beauty--stories .beauty-card{display:block}
+ .beauty--stories :is(img,video){height:auto}
+ .beauty--stories .beauty-copy{padding:20px}
+ .beauty--stories .beauty-nav{justify-content:flex-end}
+ .beauty--numbers strong{font-size:60px}
+ .beauty--steps article{display:block;padding-left:34px}
+ .beauty--steps article:before,.beauty--steps article:after{left:10px;top:0}
+ .beauty--steps article:after{width:20px;height:20px}
+ .beauty--steps article>h3{text-align:left;margin-bottom:12px;font-size:20px}
+}
+{% endstylesheet %}
+{% schema %}
+{
+  "name": "Editorial cards",
+  "settings": [
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Layout",
+      "default": "stories",
+      "options": [
+        {
+          "value": "stories",
+          "label": "Photo or video stories"
+        },
+        {
+          "value": "steps",
+          "label": "Alternating timeline"
+        },
+        {
+          "value": "numbers",
+          "label": "Figures"
+        },
+        {
+          "value": "tiles",
+          "label": "Ingredient cards"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Title",
+      "default": "In detail"
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Intro"
+    },
+    {
+      "type": "color",
+      "id": "panel",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "card",
+      "label": "Card",
+      "default": "#f7f7f7"
+    },
+    {
+      "type": "color",
+      "id": "ink",
+      "label": "Text",
+      "default": "#151515"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 24,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 34
+    },
+    {
+      "type": "range",
+      "id": "spacing",
+      "label": "Vertical spacing",
+      "min": 0,
+      "max": 96,
+      "step": 4,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "radius",
+      "label": "Corner radius",
+      "min": 0,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "default": 10
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Card",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label or figure"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Body"
+        },
+        {
+          "type": "text",
+          "id": "cta",
+          "label": "Link text",
+          "default": "Learn more"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Editorial cards",
+      "blocks": [
+        {
+          "type": "item"
+        },
+        {
+          "type": "item"
+        },
+        {
+          "type": "item"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

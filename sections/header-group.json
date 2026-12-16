@@ -35,9 +35,27 @@
         "padding_top": 20,
         "padding_bottom": 20
       }
+    },
+    "notice": {
+      "type": "announcement-bar",
+      "settings": {},
+      "blocks": {
+        "season": {
+          "type": "announcement",
+          "settings": {
+            "text": "🎄 Holiday edit",
+            "detail": "Skincare & makeup · Discover our winter picks",
+            "color_scheme": "background-1"
+          }
+        }
+      },
+      "block_order": [
+        "season"
+      ]
     }
   },
   "order": [
+    "notice",
     "header"
   ]
 }

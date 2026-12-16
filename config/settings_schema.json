@@ -2287,5 +2287,74 @@
         "default": "+ Add"
       }
     ]
+  },
+  {
+    "name": "Product styling",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "editorial_products",
+        "label": "Editorial product layout",
+        "default": true
+      },
+      {
+        "type": "color",
+        "id": "product_rose",
+        "label": "Highlight",
+        "default": "#dc8198"
+      },
+      {
+        "type": "color",
+        "id": "product_soft",
+        "label": "Soft background",
+        "default": "#f7f7f7"
+      },
+      {
+        "type": "color_background",
+        "id": "product_wash",
+        "label": "Banner gradient",
+        "default": "linear-gradient(90deg, #ffffff 0%, #fff8fa 38%, #fce7ee 70%, #f8d5e0 100%)"
+      },
+      {
+        "type": "range",
+        "id": "product_heading",
+        "label": "Desktop product title",
+        "min": 22,
+        "max": 52,
+        "step": 1,
+        "unit": "px",
+        "default": 35
+      },
+      {
+        "type": "range",
+        "id": "product_mobile_heading",
+        "label": "Mobile product title",
+        "min": 18,
+        "max": 40,
+        "step": 1,
+        "unit": "px",
+        "default": 28
+      },
+      {
+        "type": "range",
+        "id": "product_gap",
+        "label": "Desktop column spacing",
+        "min": 12,
+        "max": 72,
+        "step": 2,
+        "unit": "px",
+        "default": 32
+      },
+      {
+        "type": "range",
+        "id": "product_gutter",
+        "label": "Mobile side spacing",
+        "min": 8,
+        "max": 32,
+        "step": 2,
+        "unit": "px",
+        "default": 16
+      }
+    ]
   }
 ]
