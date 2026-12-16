@@ -160,10 +160,6 @@
 details:not([open]) .editorial-symbol--plus svg+svg,details[open] .editorial-symbol--plus svg:first-child{display:none}
 #MainContent .editorial-pair{display:flex;align-items:center;gap:20px;font-size:15px;font-weight:600;margin-top:22px}
 .editorial-pair>span{display:flex;align-items:center;gap:9px}
-#MainContent .beauty-nav button svg{transform:none;width:16px;height:16px}
-#MainContent .beauty--steps article:has(.editorial-symbol):after{display:none}
-.beauty--steps .editorial-symbol{position:absolute;left:50%;top:0;transform:translateX(-50%);background:#fff;color:var(--rose);border-radius:50%;border:1px solid #f4c9d4;width:34px;height:34px}
-@media(max-width:749px){.beauty--steps .editorial-symbol{left:10px;width:25px;height:25px}.beauty--steps .editorial-symbol svg{width:16px;height:16px}}
 
 #MainContent .editorial-social>span{flex-shrink:0}
 #MainContent .editorial-social strong{letter-spacing:-.024em}
@@ -175,5 +171,66 @@ details:not([open]) .editorial-symbol--plus svg+svg,details[open] .editorial-sym
 #MainContent .accordion__summary .editorial-symbol--plus{position:absolute;right:0;top:calc(50% - 10px)}
 #MainContent .icons-with-text__icon__icon:has(.editorial-symbol--line){--icon-size:42px}
 #MainContent .icons-with-text__icon__icon .editorial-symbol--line svg{width:24px;height:24px}
-#MainContent .beauty-copy .editorial-score{margin-bottom:10px}
 #MainContent .product__info-container:has(.editorial-social) .pdp-note--plain{font-size:12px;color:#69404d}
+#MainContent .features-science .icon-with-content__grid{grid-template-rows:1fr auto auto 1fr}
+#MainContent .features-science .icons-with-content__image{grid-row:1/5;width:100%}
+.ed-loop{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--media-radius)}
+#MainContent .features-science .icon-with-content__heading{font-size:36px;line-height:1.2;max-width:22ch}
+#MainContent .features-science .icons-with-text__icon-item{display:flex;align-items:flex-start;gap:16px}
+#MainContent .features-science .icons-with-text__icon__text{font-size:16px;line-height:1.52}
+#MainContent .features-science .icons-with-text__icon__title{margin:0 0 6px;font-size:20px}
+#MainContent .features-science .icon-with-content__icons{border-bottom:1px solid #ddd}
+#MainContent .features-science .button{margin-top:24px;min-height:54px}
+.ed-source{grid-row:4;align-self:start;font-size:12px;line-height:1.5;margin-top:14px;color:#737373}
+#MainContent .features-closing .icon-with-content__grid{gap:0;background:var(--soft);overflow:hidden;border-radius:var(--media-radius);grid-template-rows:1fr auto 1fr}
+#MainContent .features-closing .icons-with-content__image{width:100%;height:100%}
+#MainContent .features-closing .icons-with-content__image img{height:100%;object-fit:cover;aspect-ratio:1;border-radius:0}
+#MainContent .features-closing .icon-with-content__heading{font-size:36px;margin:30px 60px;line-height:1.25}
+#MainContent .features-closing .icon-with-content__icons{margin-inline:60px}
+#MainContent .features-closing .icons-with-text__icon-item{display:flex;gap:16px;align-items:center;padding:16px 0}
+#MainContent .features-closing .icons-with-text__icon-item:first-child{border:0}
+#MainContent .features-closing .icons-with-text__icon__title{font-size:15px;line-height:1.5;margin:0 0 2px}
+#MainContent .features-closing .icons-with-text__icon__text{font-size:14px;line-height:1.4;color:#666}
+#MainContent .features-closing .icons-with-text__icon__icon{background:white;border-radius:12px;width:48px;height:48px;display:grid;place-items:center;box-shadow:0 2px 10px #0001;flex-shrink:0}
+#MainContent .features-closing .button{margin:30px 60px}
+#MainContent .content-and-comparison-table .comparison-table{box-shadow:none}
+#MainContent .comparison-table tbody td{padding:16px;font-size:14px;height:66px}
+#MainContent .comparison-table th{height:60px;font-size:14px}
+#MainContent .comparison-table thead{border-bottom:2px solid #151515}
+#MainContent .comparison-table .editorial-symbol--brand svg{width:104px;height:14px}
+#MainContent .comparison-table-container{margin-top:40px}
+#MainContent :is(.content-and-comparison-table h2,.collapsible-content__heading,.image-with-text__heading){font-size:36px;line-height:1.25}
+#MainContent .image-with-text:has(.editorial-pair) .image-with-text__grid{gap:50px}
+#MainContent .image-with-text:has(.editorial-pair) .grid__item{width:calc(50% - 25px);max-width:calc(50% - 25px)}
+#MainContent .image-with-text:has(.editorial-pair) .image-with-text__content{padding:0;font-size:15px;line-height:1.6}
+#MainContent .image-with-text .editorial-pair svg{width:32px;height:32px}
+#MainContent .sticky-atc .sticky-atc__scroll-btn{font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding-inline:22px;min-height:42px}
+#MainContent .sticky-atc-container{justify-content:flex-start;gap:12px}
+#MainContent .sticky-atc__button{margin-left:auto}
+#MainContent .sticky-atc .badge{display:none}
+@media(max-width:749px){
+ #MainContent :is(.features-science,.features-closing) .icon-with-content__heading{font-size:30px}
+ #MainContent .features-science{padding-block:48px}
+ #MainContent .features-science .icons-with-text__icon-item{padding-block:18px;gap:12px}
+ #MainContent .features-science .icons-with-text__icon__title{font-size:18px}
+ #MainContent .features-science .ed-source{order:4}
+ #MainContent .features-closing{padding-bottom:60px}
+ #MainContent .features-closing .icons-with-content__image{margin-bottom:0}
+ #MainContent .features-closing .icons-with-content__image img{height:280px}
+ #MainContent .features-closing .icon-with-content__heading{margin:30px 24px 20px}
+ #MainContent .features-closing .icon-with-content__icons{margin-inline:24px}
+ #MainContent .features-closing .icons-with-text__icon__icon{height:42px;width:42px}
+ #MainContent .features-closing .button{margin:30px 24px;width:calc(100% - 48px)}
+ #MainContent .comparison-table tbody td{height:54px;padding:12px 8px;font-size:12px}
+ #MainContent .comparison-table th{height:49px;font-size:12px}
+ #MainContent .comparison-table .editorial-symbol--brand svg{width:min(100%,94px)}
+ #MainContent :is(.content-and-comparison-table h2,.collapsible-content__heading){font-size:30px}
+ #MainContent .image-with-text:has(.editorial-pair) .grid__item{width:100%;max-width:100%}
+ #MainContent .image-with-text:has(.editorial-pair) .image-with-text__grid{gap:28px}
+ #MainContent .image-with-text:has(.editorial-pair){padding-block:20px}
+ #MainContent .image-with-text:has(.editorial-pair) .image-with-text__heading{font-size:24px}
+ #MainContent .image-with-text .editorial-pair{font-size:13px;line-height:1.25}
+ #MainContent .image-with-text .editorial-pair svg{width:26px;height:26px}
+ #MainContent .sticky-atc-container{flex-wrap:wrap}
+ #MainContent .sticky-atc__button{margin-left:0}
+}

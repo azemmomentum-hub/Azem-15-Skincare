@@ -25,7 +25,7 @@
 {%- endstyle -%}
 
 <div class="color-scheme-{{ section.id }} gradient color-{{ section.settings.color_scheme }} content-for-grouping">
-  <div class="icons-with-content page-width section-{{ section.id }}-padding">
+  <div class="icons-with-content features-{{ section.settings.feature_style }} page-width section-{{ section.id }}-padding">
     <div class="icon-with-content__grid section-group__container__child-grid{% if section.settings.layout == 'text_first' %} icon-with-content__grid--desktop-reverse{% endif %}{% if section.settings.mobile_layout == 'text_first' %} icon-with-content__mobile-grid--reverse{% endif %}">
       <div
         class="icon-with-content__icons icon-with-content__icons--desktop-{{ section.settings.icons_desktop_layout }} icon-with-content__icons--mobile-{{ section.settings.icons_mobile_layout }}"
@@ -132,9 +132,16 @@
                 >
                   {{ block.settings.button_label | escape }}
                 </a>
+                {% if block.settings.source_note != blank %}<small class="ed-source">{{ block.settings.source_note | escape }}</small>{% endif %}
               {%- endif -%}
             {% when 'image' %}
-              <div class="icons-with-content__image">
+              <div class="icons-with-content__image" {{ block.shopify_attributes }}>
+                {% if block.settings.motion != blank %}
+                  <video class="ed-loop" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" poster="{{ block.settings.image | image_url: width: 1200 }}">
+                    {% if block.settings.mobile_motion != blank %}<source src="{{ block.settings.mobile_motion | escape }}" media="(max-width:767px)" type="video/mp4">{% endif %}
+                    <source src="{{ block.settings.motion | escape }}" type="video/mp4">
+                  </video>
+                {% else %}
                 {%- capture sizes -%}
                   (min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 2 }}px,
                   (min-width: 750px) calc((100vw - 130px) / 2), calc((100vw - 50px) / 2)
@@ -144,6 +151,7 @@
                   | image_url: width: 1500
                   | image_tag: loading: 'lazy', sizes: sizes, widths: '165, 360, 535, 750, 1070, 1500'
                 }}
+                {% endif %}
               </div>
             {% when 'atc_button' %}
               <button
@@ -164,6 +172,20 @@
   </div>
 </div>
 
+{% javascript %}
+if ('IntersectionObserver' in window) {
+  const loops = new IntersectionObserver(events => {
+    events.forEach(({target, isIntersecting}) => {
+      if (!isIntersecting || matchMedia('(prefers-reduced-motion: reduce)').matches) target.pause();
+      else target.play().catch(()=>{});
+    });
+  }, {threshold:0.12});
+  const scan = root => root.querySelectorAll('video.ed-loop').forEach(el=>loops.observe(el));
+  scan(document);
+  document.addEventListener('shopify:section:load', e=>scan(e.target));
+  document.addEventListener('shopify:section:unload', e=>e.target.querySelectorAll('video.ed-loop').forEach(el=>loops.unobserve(el)));
+}
+{% endjavascript %}
 {% schema %}
 {
   "name": "Icons with content",
@@ -488,6 +510,26 @@
       "id": "custom_colors_solid_button_text",
       "default": "#ffffff",
       "label": "Solid button label"
+    },
+    {
+      "type": "select",
+      "id": "feature_style",
+      "label": "Editorial layout",
+      "default": "default",
+      "options": [
+        {
+          "value": "default",
+          "label": "Theme default"
+        },
+        {
+          "value": "science",
+          "label": "How it works"
+        },
+        {
+          "value": "closing",
+          "label": "Closing panel"
+        }
+      ]
     }
   ],
   "blocks": [
@@ -866,6 +908,11 @@
           "type": "url",
           "id": "button_link",
           "label": "t:sections.image-with-text.blocks.button.settings.button_link.label"
+        },
+        {
+          "type": "text",
+          "id": "source_note",
+          "label": "Footnote"
         }
       ]
     },
@@ -878,6 +925,16 @@
           "type": "image_picker",
           "id": "image",
           "label": "Image"
+        },
+        {
+          "type": "url",
+          "id": "motion",
+          "label": "Looping MP4"
+        },
+        {
+          "type": "url",
+          "id": "mobile_motion",
+          "label": "Mobile MP4"
         }
       ]
     }
