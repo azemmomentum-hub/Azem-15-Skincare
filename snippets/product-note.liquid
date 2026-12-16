@@ -1,0 +1,9 @@
+<div class="pdp-note pdp-note--{{ style }}" style="--note-space:{{ block.settings.spacing }}px;--note-size:{{ block.settings.size }}px" {{ block.shopify_attributes }}>
+                {% if block.settings.image %}{{ block.settings.image | image_url: width: 120 | image_tag: loading: 'lazy', widths: '60,120' }}{% endif %}
+                {% if block.settings.extra %}{{ block.settings.extra | image_url: width: 70 | image_tag: loading: 'lazy' }}{% endif %}
+                {% if block.settings.third %}{{ block.settings.third | image_url: width: 70 | image_tag: loading: 'lazy' }}{% endif %}
+                {% if block.settings.heading != blank %}<strong>{{ block.settings.heading | escape }}</strong>{% endif %}
+                {% if block.settings.detail != blank %}<span>{{ block.settings.detail }}</span>{% endif %}
+
+              </div>
+

@@ -1,0 +1,205 @@
+{% render 'product-tracks' %}
+{%- assign cfg = section.settings -%}
+<editorial-track class="edit-track edit-steps" data-layout="steps" style="--panel:{{ cfg.panel }};--tile:{{ cfg.card }};--ink:{{ cfg.ink }};--accent:{{ cfg.accent }};--title:{{ cfg.heading_size }}px;--small-title:{{ cfg.mobile_title }}px;--pad:{{ cfg.spacing }}px;--pad-mobile:{{ cfg.spacing_mobile }}px;--round:{{ cfg.radius }}px">
+  <div class="page-width">
+    {%- if cfg.eyebrow != blank -%}
+      <div class="ed-caption">{{ cfg.eyebrow | escape }}</div>
+    {%- endif -%}
+    <h2>{{ cfg.heading | escape }}</h2>
+    {% if cfg.intro != blank %}<div class="ed-intro">{{ cfg.intro }}</div>{% endif %}
+    <div class="ed-viewport">
+      <div class="ed-list" id="Track-{{ section.id }}"  role="region" aria-label="{{ cfg.heading | escape }}">
+        <div class="ed-line" aria-hidden="true"><i></i></div>
+        {% for block in section.blocks %}
+          {% assign card = block.settings %}
+          <article {{ block.shopify_attributes }}>
+              <span class="ed-dot" aria-hidden="true"></span><div class="ed-date">{{ card.label | escape }}</div>
+            <div class="ed-content">
+                  {% if card.symbol != 'none' %}<span class="ed-symbol" aria-hidden="true">{% render 'editorial-icon', symbol: card.symbol %}</span>{% endif %}
+              <h3>{{ card.title | escape }}</h3>
+              <div class="ed-description">{{ card.text }}</div>
+              {% if card.points != blank %}
+                <ul>{% assign lines = card.points | newline_to_br | split: '<br />' %}{% for point in lines %}{% if point != blank %}<li>{{ point | strip | escape }}</li>{% endif %}{% endfor %}</ul>
+              {% endif %}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+    {% if cfg.note != blank %}<small>{{ cfg.note | escape }}</small>{% endif %}
+  </div>
+</editorial-track>
+{% schema %}
+{
+  "name": "Alternating timeline",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Title",
+      "default": "In detail"
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Intro"
+    },
+    {
+      "type": "color",
+      "id": "panel",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "card",
+      "label": "Card",
+      "default": "#f7f7f7"
+    },
+    {
+      "type": "color",
+      "id": "ink",
+      "label": "Text",
+      "default": "#151515"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 24,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 34
+    },
+    {
+      "type": "range",
+      "id": "spacing",
+      "label": "Vertical spacing",
+      "min": 0,
+      "max": 96,
+      "step": 4,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "radius",
+      "label": "Corner radius",
+      "min": 0,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "default": 10
+    },
+    {
+      "type": "color",
+      "id": "accent",
+      "label": "Highlight colour",
+      "default": "#df8096"
+    },
+    {
+      "type": "range",
+      "id": "mobile_title",
+      "label": "Mobile title",
+      "min": 18,
+      "max": 46,
+      "step": 1,
+      "unit": "px",
+      "default": 28
+    },
+    {
+      "type": "range",
+      "id": "spacing_mobile",
+      "label": "Mobile spacing",
+      "min": 0,
+      "max": 96,
+      "step": 2,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Footnote"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Milestone",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label or figure"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Body"
+        },
+        {
+          "type": "select",
+          "id": "symbol",
+          "label": "Timeline icon",
+          "default": "none",
+          "options": [
+            {
+              "value": "none",
+              "label": "None"
+            },
+            {
+              "value": "step0",
+              "label": "First use"
+            },
+            {
+              "value": "step1",
+              "label": "Month one"
+            },
+            {
+              "value": "step2",
+              "label": "Month two"
+            },
+            {
+              "value": "step3",
+              "label": "Month three"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "points",
+          "label": "Checklist (one line per point)"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Alternating timeline",
+      "blocks": [
+        {
+          "type": "item"
+        },
+        {
+          "type": "item"
+        },
+        {
+          "type": "item"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -2298,6 +2298,18 @@
         "default": true
       },
       {
+        "type": "font_picker",
+        "id": "product_body_font",
+        "label": "Product body font",
+        "default": "jost_n4"
+      },
+      {
+        "type": "font_picker",
+        "id": "product_title_font",
+        "label": "Product heading font",
+        "default": "jost_n6"
+      },
+      {
         "type": "color",
         "id": "product_rose",
         "label": "Highlight",

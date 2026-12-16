@@ -5,8 +5,18 @@
 >
   {% if settings.editorial_products %}
     {{ 'product-editorial.css' | asset_url | stylesheet_tag }}
+    {% assign medium_font = settings.product_body_font | font_modify: 'weight', '500' %}
     {% style %}
+      {{ settings.product_body_font | font_face: font_display: 'swap' }}
+      {{ settings.product_title_font | font_face: font_display: 'swap' }}
+      {% if medium_font %}{{ medium_font | font_face: font_display: 'swap' }}{% endif %}
       #MainContent {
+        --font-body-family: {{ settings.product_body_font.family | json }}, {{ settings.product_body_font.fallback_families }};
+        --font-heading-family: {{ settings.product_title_font.family | json }}, {{ settings.product_title_font.fallback_families }};
+        --font-body-weight: {{ settings.product_body_font.weight }};
+        --font-heading-weight: {{ settings.product_title_font.weight }};
+        font-family: var(--font-body-family);
+        font-weight: var(--font-body-weight);
         --rose: {{ settings.product_rose }};
         --soft: {{ settings.product_soft }};
         --wash: {{ settings.product_wash }};
@@ -122,44 +132,56 @@
           {%- case block.type -%}
             {%- when '@app' -%}
               {% render block %}
-            {% when 'editorial_note' %}
-{% if block.settings.layout == 'campaign' %}
-  <div class="campaign-wrap" style="margin-block:{{ block.settings.spacing }}px;--ink-sale:{{ block.settings.tint }};--sale-bg:{{ block.settings.background }};--sale-radius:{{ block.settings.radius }}px" {{ block.shopify_attributes }}>
-    <div class="campaign-panel" role="note">
-      <span>{% if block.settings.image %}{{ block.settings.image | image_url: width: 48 | image_tag }}{% else %}{% render 'editorial-icon', symbol: 'clock' %}{% endif %}
-        <strong>{{ block.settings.heading | escape }} <em>{{ block.settings.emphasis | escape }}</em></strong></span>
-      {% if block.settings.detail != blank %}<span><b aria-hidden="true">·</b>{{ block.settings.detail }}</span>{% endif %}
-    </div>
-  </div>
-{% elsif block.settings.layout == 'social' %}
-  <div class="editorial-social" style="--note-size:{{ block.settings.size }}px;margin-block:{{ block.settings.spacing }}px" {{ block.shopify_attributes }}>
-    <span>
-      {% for key in (1..3) %}
-        {% case key %}
-          {% when 1 %}{% assign face = block.settings.image %}
-          {% when 2 %}{% assign face = block.settings.extra %}
-          {% when 3 %}{% assign face = block.settings.third %}
-        {% endcase %}
-        {% if face %}{{ face | image_url: width: 75 | image_tag: alt: '', loading: 'lazy' }}{% endif %}
-      {% endfor %}
-    </span>
-    <div><strong>{{ block.settings.heading | escape }}</strong>{% if block.settings.verified %}{% render 'editorial-icon', symbol: 'verified' %}{% endif %}<span>{{ block.settings.detail }}</span></div>
-  </div>
-{% elsif block.settings.layout == 'score' %}
-  <div class="editorial-score" style="font-size:{{ block.settings.size }}px;margin-block:{{ block.settings.spacing }}px" {{ block.shopify_attributes }}>
-    <span aria-hidden="true">{% for n in (1..5) %}{% render 'editorial-icon', symbol: 'star' %}{% endfor %}</span>{{ block.settings.detail }}
-  </div>
-{% else %}
-              <div class="pdp-note pdp-note--{{ block.settings.layout }}" style="--note-space:{{ block.settings.spacing }}px;--note-size:{{ block.settings.size }}px" {{ block.shopify_attributes }}>
-                {% if block.settings.image %}{{ block.settings.image | image_url: width: 120 | image_tag: loading: 'lazy', widths: '60,120' }}{% endif %}
-                {% if block.settings.extra %}{{ block.settings.extra | image_url: width: 70 | image_tag: loading: 'lazy' }}{% endif %}
-                {% if block.settings.third %}{{ block.settings.third | image_url: width: 70 | image_tag: loading: 'lazy' }}{% endif %}
-                {% if block.settings.heading != blank %}<strong>{{ block.settings.heading | escape }}</strong>{% endif %}
-                {% if block.settings.detail != blank %}<span>{{ block.settings.detail }}</span>{% endif %}
-                {% if block.settings.meter > 0 %}<meter value="{{ block.settings.meter }}" min="0" max="100" aria-label="{{ block.settings.heading | escape }}"></meter>{% endif %}
-              </div>
+            {% when 'product_ribbon' %}
+              {% render 'product-note', block: block, style: 'ribbon' %}
+            {% when 'product_plain' %}
+              {% render 'product-note', block: block, style: 'plain' %}
+            {% when 'product_offer' %}
+              {% render 'product-note', block: block, style: 'offer' %}
+            {% when 'product_card' %}
+              {% render 'product-note', block: block, style: 'card' %}
+            {% when 'product_split' %}
+              {% render 'product-note', block: block, style: 'split' %}
+            {% when 'product_line' %}
+              <div class="pdp-note pdp-note--line" style="--note-space:{{ block.settings.spacing }}px;--note-size:{{ block.settings.size }}px" {{ block.shopify_attributes }}>
+                              {% if block.settings.image %}{{ block.settings.image | image_url: width: 120 | image_tag: loading: 'lazy', widths: '60,120' }}{% endif %}
+                              {% if block.settings.extra %}{{ block.settings.extra | image_url: width: 70 | image_tag: loading: 'lazy' }}{% endif %}
+                              {% if block.settings.third %}{{ block.settings.third | image_url: width: 70 | image_tag: loading: 'lazy' }}{% endif %}
+                              {% if block.settings.heading != blank %}<strong>{{ block.settings.heading | escape }}</strong>{% endif %}
+                              {% if block.settings.detail != blank %}<span>{{ block.settings.detail }}</span>{% endif %}
+                              {% if block.settings.meter > 0 %}<meter value="{{ block.settings.meter }}" min="0" max="100" aria-label="{{ block.settings.heading | escape }}"></meter>{% endif %}
+                            </div>
+            {% when 'product_highlight' %}
+              {% render 'product-note', block: block, style: 'highlight' %}
+            {% when 'product_social' %}
+              <div class="editorial-social" style="--note-size:{{ block.settings.size }}px;margin-block:{{ block.settings.spacing }}px" {{ block.shopify_attributes }}>
+                  <span>
+                    {% for key in (1..3) %}
+                      {% case key %}
+                        {% when 1 %}{% assign face = block.settings.image %}
+                        {% when 2 %}{% assign face = block.settings.extra %}
+                        {% when 3 %}{% assign face = block.settings.third %}
+                      {% endcase %}
+                      {% if face %}{{ face | image_url: width: 75 | image_tag: alt: '', loading: 'lazy' }}{% endif %}
+                    {% endfor %}
+                  </span>
+                  <div><strong>{{ block.settings.heading | escape }}</strong>{% if block.settings.verified %}{% render 'editorial-icon', symbol: 'verified' %}{% endif %}<span>{{ block.settings.detail }}</span></div>
+                </div>
+            {% when 'product_campaign' %}
+              <div class="campaign-wrap" style="margin-block:{{ block.settings.spacing }}px;--ink-sale:{{ block.settings.tint }};--sale-bg:{{ block.settings.background }};--sale-radius:{{ block.settings.radius }}px" {{ block.shopify_attributes }}>
+                  <div class="campaign-panel" role="note">
+                    <span>{% if block.settings.image %}{{ block.settings.image | image_url: width: 48 | image_tag }}{% else %}{% render 'editorial-icon', symbol: 'clock' %}{% endif %}
+                      <strong>{{ block.settings.heading | escape }} <em>{{ block.settings.emphasis | escape }}</em></strong></span>
+                    {% if block.settings.detail != blank %}<span><b aria-hidden="true">·</b>{{ block.settings.detail }}</span>{% endif %}
+                  </div>
+                </div>
+            {% when 'product_score' %}
+              <div class="editorial-score" style="font-size:{{ block.settings.size }}px;margin-block:{{ block.settings.spacing }}px" {{ block.shopify_attributes }}>
+                  <span aria-hidden="true">{% for n in (1..5) %}{% render 'editorial-icon', symbol: 'star' %}{% endfor %}</span>{{ block.settings.detail }}
+                </div>
+            {% when 'product_payment' %}
+              {% render 'product-note', block: block, style: 'payment' %}
 
-{% endif %}
             {%- when 'text' -%}
               <p
                 class="product__text{% if block.settings.text_style == 'uppercase' %} caption-with-letter-spacing{% elsif block.settings.text_style == 'subtitle' %} subtitle{% endif %}"
@@ -1244,61 +1266,264 @@
   "class": "section",
   "blocks": [
     {
-      "type": "editorial_note",
-      "name": "Editorial note",
+      "type": "product_ribbon",
+      "name": "Ribbon",
       "settings": [
         {
-          "type": "select",
-          "id": "layout",
-          "label": "Style",
-          "default": "ribbon",
-          "options": [
-            {
-              "value": "ribbon",
-              "label": "Ribbon"
-            },
-            {
-              "value": "plain",
-              "label": "Inline"
-            },
-            {
-              "value": "offer",
-              "label": "Offer"
-            },
-            {
-              "value": "card",
-              "label": "Inset card"
-            },
-            {
-              "value": "split",
-              "label": "Two columns"
-            },
-            {
-              "value": "line",
-              "label": "Progress"
-            },
-            {
-              "value": "highlight",
-              "label": "Accent label"
-            },
-            {
-              "value": "social",
-              "label": "Profile and badge"
-            },
-            {
-              "value": "campaign",
-              "label": "Campaign banner"
-            },
-            {
-              "value": "score",
-              "label": "Star rating"
-            },
-            {
-              "value": "payment",
-              "label": "Payment illustration"
-            }
-          ]
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
         },
+        {
+          "type": "image_picker",
+          "id": "extra",
+          "label": "Second image"
+        },
+        {
+          "type": "image_picker",
+          "id": "third",
+          "label": "Third image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Text size",
+          "min": 10,
+          "max": 22,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
+        }
+      ]
+    },
+    {
+      "type": "product_plain",
+      "name": "Inline",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "extra",
+          "label": "Second image"
+        },
+        {
+          "type": "image_picker",
+          "id": "third",
+          "label": "Third image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Text size",
+          "min": 10,
+          "max": 22,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
+        }
+      ]
+    },
+    {
+      "type": "product_offer",
+      "name": "Offer",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "extra",
+          "label": "Second image"
+        },
+        {
+          "type": "image_picker",
+          "id": "third",
+          "label": "Third image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Text size",
+          "min": 10,
+          "max": 22,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
+        }
+      ]
+    },
+    {
+      "type": "product_card",
+      "name": "Inset card",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "extra",
+          "label": "Second image"
+        },
+        {
+          "type": "image_picker",
+          "id": "third",
+          "label": "Third image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Text size",
+          "min": 10,
+          "max": 22,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
+        }
+      ]
+    },
+    {
+      "type": "product_split",
+      "name": "Two columns",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "extra",
+          "label": "Second image"
+        },
+        {
+          "type": "image_picker",
+          "id": "third",
+          "label": "Third image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Text size",
+          "min": 10,
+          "max": 22,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
+        }
+      ]
+    },
+    {
+      "type": "product_line",
+      "name": "Progress",
+      "settings": [
         {
           "type": "image_picker",
           "id": "image",
@@ -1353,12 +1578,145 @@
           "step": 1,
           "default": 0,
           "unit": "%"
+        }
+      ]
+    },
+    {
+      "type": "product_highlight",
+      "name": "Accent label",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "extra",
+          "label": "Second image"
+        },
+        {
+          "type": "image_picker",
+          "id": "third",
+          "label": "Third image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Text size",
+          "min": 10,
+          "max": 22,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
+        }
+      ]
+    },
+    {
+      "type": "product_social",
+      "name": "Profile and badge",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "extra",
+          "label": "Second image"
+        },
+        {
+          "type": "image_picker",
+          "id": "third",
+          "label": "Third image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Text size",
+          "min": 10,
+          "max": 22,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
         },
         {
           "type": "checkbox",
           "id": "verified",
           "label": "Show blue badge",
           "default": false
+        }
+      ]
+    },
+    {
+      "type": "product_campaign",
+      "name": "Campaign banner",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
         },
         {
           "type": "text",
@@ -1386,6 +1744,88 @@
           "step": 1,
           "default": 10,
           "unit": "px"
+        }
+      ]
+    },
+    {
+      "type": "product_score",
+      "name": "Star rating",
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Text size",
+          "min": 10,
+          "max": 22,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
+        }
+      ]
+    },
+    {
+      "type": "product_payment",
+      "name": "Payment illustration",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "extra",
+          "label": "Second image"
+        },
+        {
+          "type": "image_picker",
+          "id": "third",
+          "label": "Third image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "detail",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Text size",
+          "min": 10,
+          "max": 22,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "spacing",
+          "label": "Vertical spacing",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 12
         }
       ]
     },
