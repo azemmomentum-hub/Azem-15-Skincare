@@ -11,15 +11,57 @@
   "name": "Footer",
   "type": "footer",
   "sections": {
+    "newsletter_VFx74D": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_cKFDMG": {
+          "type": "heading",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_J76MWW": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+          }
+        },
+        "email_form_wQaENB": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_cKFDMG",
+        "paragraph_J76MWW",
+        "email_form_wQaENB"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "button_type": "solid",
+        "button_label": "Sign up",
+        "button_style_secondary": false,
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52,
+        "custom_colors_background": "#FFFFFF",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2E2A39",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff"
+      }
+    },
     "footer": {
       "type": "footer",
       "blocks": {
         "brand": {
           "type": "brand_information",
           "settings": {
+            "show_social": true,
             "width_desktop": 6,
-            "width_mobile": "2",
-            "show_social": true
+            "width_mobile": "2"
           }
         },
         "shop": {
@@ -63,6 +105,7 @@
         "enable_country_selector": false,
         "enable_language_selector": true,
         "payment_enable": true,
+        "enabled_payment_types": "",
         "show_policy": false,
         "branding_text": "",
         "margin_top": 0,
@@ -72,6 +115,7 @@
     }
   },
   "order": [
+    "newsletter_VFx74D",
     "footer"
   ]
 }

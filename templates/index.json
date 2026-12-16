@@ -11,11 +11,6 @@
   "sections": {
     "hero": {
       "type": "love-home",
-      "settings": {
-        "heading": "Dewy skin. Soft colour.",
-        "intro": "<p>Find your everyday favourites, from a cooling jelly moisturiser to a warm tan lip pencil.</p>",
-        "shop_label": "Shop best sellers"
-      },
       "blocks": {
         "skincare": {
           "type": "category",
@@ -37,7 +32,13 @@
       "block_order": [
         "skincare",
         "makeup"
-      ]
+      ],
+      "settings": {
+        "heading": "Dewy skin. Soft colour.",
+        "intro": "<p>Find your everyday favourites, from a cooling jelly moisturiser to a warm tan lip pencil.</p>",
+        "shop_label": "Shop best sellers",
+        "shop_link": ""
+      }
     },
     "catalog": {
       "type": "love-catalog",
@@ -45,45 +46,6 @@
         "heading": "Best sellers",
         "collection": "best-sellers",
         "limit": 5
-      }
-    },
-    "updates": {
-      "type": "newsletter",
-      "blocks": {
-        "heading": {
-          "type": "heading",
-          "settings": {
-            "heading": "Love Skin emails",
-            "heading_size": "h1"
-          }
-        },
-        "copy": {
-          "type": "paragraph",
-          "settings": {
-            "text": "<p>Get new arrivals, makeup tips and restock alerts in your inbox.</p>"
-          }
-        },
-        "email": {
-          "type": "email_form",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "heading",
-        "copy",
-        "email"
-      ],
-      "settings": {
-        "button_type": "solid",
-        "button_label": "Sign up",
-        "full_width": true,
-        "color_scheme": "custom",
-        "custom_colors_background": "#ffffff",
-        "custom_colors_text": "#000000",
-        "custom_colors_solid_button_background": "#000000",
-        "custom_colors_solid_button_text": "#ffffff",
-        "padding_top": 56,
-        "padding_bottom": 56
       }
     },
     "skin": {
@@ -99,7 +61,8 @@
         "body": {
           "type": "text",
           "settings": {
-            "text": "<p>We smooth a thin layer of Jelly Cream over our serum, then give it a moment to settle. In the morning, SPF goes on next, before makeup.</p>"
+            "text": "<p>We smooth a thin layer of Jelly Cream over our serum, then give it a moment to settle. In the morning, SPF goes on next, before makeup.</p>",
+            "text_style": "body"
           }
         },
         "shop": {
@@ -118,17 +81,26 @@
       "settings": {
         "image": "shopify://shop_images/medicube-jelly-open.webp",
         "height": "adapt",
-        "desktop_content_position": "middle",
+        "desktop_image_width": "medium",
         "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "custom",
+        "section_color_scheme": "custom",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
         "padding_top": 16,
         "padding_bottom": 32,
-        "section_color_scheme": "custom",
-        "color_scheme": "custom",
         "custom_colors_background": "#ffffff",
-        "custom_section_colors_background": "#ffffff",
+        "custom_gradient_background": "",
         "custom_colors_text": "#000000",
         "custom_colors_solid_button_background": "#000000",
-        "custom_colors_solid_button_text": "#ffffff"
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
       }
     },
     "colour": {
@@ -144,7 +116,8 @@
         "body": {
           "type": "text",
           "settings": {
-            "text": "<p>For a soft outline, trace the lip line in short strokes and blend the colour inwards. Add clear gloss to the centre or fill in the whole lip for a matte finish.</p>"
+            "text": "<p>For a soft outline, trace the lip line in short strokes and blend the colour inwards. Add clear gloss to the centre or fill in the whole lip for a matte finish.</p>",
+            "text_style": "body"
           }
         },
         "shop": {
@@ -163,17 +136,26 @@
       "settings": {
         "image": "shopify://shop_images/medicube-liner-1.webp",
         "height": "adapt",
-        "desktop_content_position": "middle",
+        "desktop_image_width": "medium",
         "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "custom",
+        "section_color_scheme": "custom",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
         "padding_top": 16,
         "padding_bottom": 32,
-        "section_color_scheme": "custom",
-        "color_scheme": "custom",
         "custom_colors_background": "#ffffff",
-        "custom_section_colors_background": "#ffffff",
+        "custom_gradient_background": "",
         "custom_colors_text": "#000000",
         "custom_colors_solid_button_background": "#000000",
-        "custom_colors_solid_button_text": "#ffffff"
+        "custom_colors_solid_button_text": "#ffffff",
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
       }
     }
   },
@@ -181,7 +163,6 @@
     "hero",
     "catalog",
     "skin",
-    "colour",
-    "updates"
+    "colour"
   ]
 }
