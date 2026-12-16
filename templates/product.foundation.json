@@ -293,7 +293,7 @@
             "collapse_icon": "plus",
             "display_top_border": true,
             "open": false,
-            "content": "<p>For a delivery update or a return, <a href=\"/pages/contact\">get in touch</a> with your order number.</p>",
+            "content": "<p><strong>We offer Worldwide Shipping!</strong></p><p>Due to the influx of orders from our ongoing&nbsp;<strong>sale</strong>, dispatch may be slightly delayed. Rest assured, all orders will ship within <strong>24–48 hours</strong>. Depending on your location, delivery may take approximately <strong>5–7 business days</strong>.<br/><br/>Although we offer shipping to all countries, a few islands are excluded from our delivery area. If your country is available during checkout, we ship to your country. We also provide standard international tracked shipping at no additional cost on all orders.<br/><br/>Additionally, we offer a premium international insured shipping option at a modest charge of&nbsp;<strong>$2.99 USD</strong>, which we highly recommend for prioritized service and faster delivery.<br/><br/><strong>Returns</strong><br/>All returns must be postmarked within thirty (30) days of delivery. All returned items must be new, unused, and in their original packaging. See our&nbsp;</p>",
             "page": "",
             "margin_top": 0,
             "margin_bottom": 0
