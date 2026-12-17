@@ -64,16 +64,6 @@
             "margin_bottom": 6
           }
         },
-        "pay": {
-          "type": "product_payment",
-          "settings": {
-            "image": "shopify://shop_images/sm-reference-afterpay.png",
-            "heading": "",
-            "detail": "or 4 interest-free payments of <strong>£9.98</strong> with",
-            "size": 14,
-            "spacing": 10
-          }
-        },
         "benefits": {
           "type": "foundation_benefits",
           "settings": {
@@ -86,7 +76,7 @@
         "description": {
           "type": "description",
           "settings": {
-            "description_override": "<p>A blendable foundation that develops its tint as you apply it. Start with a little on moisturised skin, blend it out and build coverage where you want it.</p>",
+            "description_override": "",
             "margin_top": 12,
             "margin_bottom": 18
           }
@@ -143,17 +133,17 @@
             "option_1_sold_out": false,
             "option_1_label": "1 bottle",
             "option_1_benefit": "SAVE £20",
-            "option_1_caption": "Single",
+            "option_1_caption": "Temporary deal",
             "option_1_percentage_off_text": "0",
             "option_1_fixed_amount_off": "0",
             "option_1_compare_price": "compare_price",
             "option_2_quantity": 2,
             "option_2_sold_out": false,
             "option_2_label": "2 bottles",
-            "option_2_benefit": "SAVE £69.90",
-            "option_2_caption": "Duo",
+            "option_2_benefit": "SAVE £65",
+            "option_2_caption": "Temporary deal",
             "option_2_percentage_off_text": "0",
-            "option_2_fixed_amount_off": "29.90",
+            "option_2_fixed_amount_off": "64.9",
             "option_2_compare_price": "compare_price",
             "option_3_quantity": 0,
             "option_3_sold_out": false,
@@ -423,7 +413,6 @@
         "finish",
         "title",
         "price",
-        "pay",
         "benefits",
         "description",
         "promo",
