@@ -23,13 +23,12 @@
         },
         "edit": {
           "type": "product_social",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/love-complexion-2.png",
             "extra": "shopify://shop_images/love-complexion-5.png",
             "third": "shopify://shop_images/love-complexion-7.png",
             "heading": "Lisa",
-            "detail": "and 1M+ Others Love Smooche",
+            "detail": "and 1M+ Others Love <strong>Love</strong> Skin",
             "size": 14,
             "spacing": 14,
             "verified": true
@@ -443,7 +442,7 @@
         "question5"
       ],
       "custom_css": [
-        ".pdp-note--ribbon {font-weight:500}"
+        ".pdp-note--ribbon {font-weight: 500;}"
       ],
       "settings": {
         "enable_sticky_info": true,
