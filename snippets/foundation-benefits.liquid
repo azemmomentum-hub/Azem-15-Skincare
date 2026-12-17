@@ -1,13 +1,12 @@
 <ul class="foundation-benefits" role="list" {{ block.shopify_attributes }}>
-  {% assign symbols = 'sparkle,cover,feature1,check' | split: ',' %}
   {% for index in (1..4) %}
     {% assign key = 'label_' | append: index %}
     {% assign label = block.settings[key] %}
     {% if label != blank %}
-      {% assign icon_index = forloop.index0 %}
+      {% assign icon = 'foundation-benefit-' | append: index | append: '.svg' %}
       <li>
-        <span aria-hidden="true">{% render 'editorial-icon', symbol: symbols[icon_index] %}</span>
-        {{ label | escape }}
+        <img src="{{ icon | asset_url }}" alt="" width="18" height="18">
+        <span>{{ label | escape }}</span>
       </li>
     {% endif %}
   {% endfor %}

@@ -1,0 +1,39 @@
+{% render 'foundation-carousel' %}
+<foundation-carousel class="result-gallery" data-results>
+  <div class="fc-track" role="region" aria-label="{{ block.settings.heading | escape }}" tabindex="0">
+    {% for index in (1..12) %}
+      {% assign key = 'comparison_' | append: index %}
+      {% assign photo = block.settings[key] %}
+      {% assign caption_key = 'caption_' | append: index %}
+      {% assign caption = block.settings[caption_key] %}
+      {% if photo == blank and block.settings.demo_gallery == false %}
+        {% unless index == 1 and block.settings.use_foundation_comparison %}{% continue %}{% endunless %}
+      {% endif %}
+      <figure>
+        <div class="result-photo">
+          {% if photo %}
+            {{ photo | image_url: width: 840 | image_tag: loading: 'lazy', widths: '360,540,840', sizes: '(max-width: 767px) 78vw, 294px' }}
+          {% elsif block.settings.demo_gallery %}
+            {% if index == 3 %}
+              <img src="{{ 'foundation-result-3-0.jpg' | asset_url }}" alt="Before application" width="1200" height="1600" loading="lazy">
+              <img src="{{ 'foundation-result-3-1.jpg' | asset_url }}" alt="After application" width="1200" height="1600" loading="lazy">
+            {% else %}
+              {% assign filename = 'foundation-result-' | append: index | append: '-0.webp' %}
+              <img src="{{ filename | asset_url }}" alt="Before and after comparison {{ index }}" width="1024" height="1024" loading="lazy">
+            {% endif %}
+          {% else %}
+            <img src="{{ 'foundation-comparison.webp' | asset_url }}" alt="Before and after blending" width="1100" height="1100" loading="lazy">
+          {% endif %}
+          <div class="result-labels"><span>Before</span><span>After</span></div>
+        </div>
+        <figcaption>{{ caption | escape }}</figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+  <div class="fc-controls">
+    <button type="button" data-prev aria-label="Previous result" disabled>←</button>
+    <input type="range" min="0" max="1000" value="0" aria-label="Result">
+    <button type="button" data-next aria-label="Next result">→</button>
+  </div>
+  {% if block.settings.demo_gallery %}<small class="fc-source">Smooche · Before &amp; after gallery</small>{% endif %}
+</foundation-carousel>

@@ -208,7 +208,20 @@
             "margin_top": 15,
             "margin_bottom": 0,
             "show_comparison_media": true,
-            "use_foundation_comparison": true
+            "use_foundation_comparison": false,
+            "demo_gallery": true,
+            "caption_1": "Susan R.",
+            "caption_2": "Nancy B.",
+            "caption_3": "",
+            "caption_4": "Diane T.",
+            "caption_5": "Patricia S.",
+            "caption_6": "Sandra L.",
+            "caption_7": "Carol J.",
+            "caption_8": "Kathleen D.",
+            "caption_9": "Donna P.",
+            "caption_10": "Pamela R.",
+            "caption_11": "Sharon W.",
+            "caption_12": "Janet S."
           }
         },
         "question0": {
@@ -304,10 +317,10 @@
         "benefits": {
           "type": "foundation_benefits",
           "settings": {
-            "label_1": "Adapts as you blend",
-            "label_2": "Softens the look of uneven tone",
-            "label_3": "Buildable coverage",
-            "label_4": "Natural-looking finish"
+            "label_1": "Adapts to your skin tone",
+            "label_2": "Hides imperfections",
+            "label_3": "Natural look for 16+ hours",
+            "label_4": "With SPF 15"
           }
         }
       },
@@ -371,8 +384,72 @@
     "looks": {
       "type": "foundation-photo-reviews",
       "settings": {
-        "heading": "Customer photos"
-      }
+        "heading": ""
+      },
+      "blocks": {
+        "portrait1": {
+          "type": "review",
+          "settings": {
+            "name": "Margaret, 61",
+            "quote": "Margaret had switched to tinted moisturiser because her usual foundation gathered around her smile lines and changed colour by lunchtime. Her daughter gave her a bottle for her birthday. What stood out to Margaret was how familiar her skin still looked in the mirror, with a more even finish.",
+            "demo_photo": 1,
+            "rating": 5
+          }
+        },
+        "portrait2": {
+          "type": "review",
+          "settings": {
+            "name": "Jennifer, 58",
+            "quote": "Jennifer had tried everything from pharmacy foundations to custom blends. The problem was always visible around her pores and on dry patches. She says the change she noticed with this formula was a fresher finish, and that her husband picked up on the difference too.",
+            "demo_photo": 2,
+            "rating": 5
+          }
+        },
+        "portrait3": {
+          "type": "review",
+          "settings": {
+            "name": "Deborah, 53",
+            "quote": "After more than a decade working as a makeup artist, Deborah tried this formula on her own skin. She was particularly interested in how it sat over uneven texture. She liked the way it blended across those areas and has since recommended it to clients over fifty.",
+            "demo_photo": 3,
+            "rating": 5
+          }
+        },
+        "portrait4": {
+          "type": "review",
+          "settings": {
+            "name": "Mia, 56",
+            "quote": "Mia hesitated after spending months trying and returning foundations. Some changed colour during wear and others collected in fine lines. The shade guarantee persuaded her to try one more. After three months of wearing it, she says she has settled on this formula.",
+            "demo_photo": 4,
+            "rating": 5
+          }
+        },
+        "portrait5": {
+          "type": "review",
+          "settings": {
+            "name": "Patricia, 58",
+            "quote": "Patricia is a retired chemist who was curious about the colour change. She watched the cream develop on her skin for about a minute and noticed a pink undertone that she usually struggles to match. When she checked again eight hours later, she says the shade still looked right.",
+            "demo_photo": 5,
+            "rating": 5
+          }
+        },
+        "portrait6": {
+          "type": "review",
+          "settings": {
+            "name": "Susan, 62",
+            "quote": "Susan first heard about the foundation from her daughter, who works in beauty. She wondered how a product that suited someone in her twenties would look on her own skin at sixty-two. Susan says she was pleased with the finish and how the colour held up through the day.",
+            "demo_photo": 6,
+            "rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "portrait1",
+        "portrait2",
+        "portrait3",
+        "portrait4",
+        "portrait5",
+        "portrait6"
+      ]
     },
     "blend": {
       "type": "image-with-text",
@@ -1049,8 +1126,8 @@
   },
   "order": [
     "main",
-    "fit",
     "looks",
+    "fit",
     "blend",
     "finish",
     "method",
