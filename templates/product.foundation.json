@@ -16,13 +16,14 @@
           "type": "product_ribbon",
           "settings": {
             "heading": "",
-            "detail": "<strong>🇰🇷 Based on Korean beauty innovation</strong>",
+            "detail": "🇰🇷 Based on Korean beauty innovation",
             "size": 14,
             "spacing": 0
           }
         },
         "edit": {
           "type": "product_social",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/love-complexion-2.png",
             "extra": "shopify://shop_images/love-complexion-5.png",
@@ -32,17 +33,16 @@
             "size": 14,
             "spacing": 14,
             "verified": true
-          },
-          "disabled": true
+          }
         },
         "finish": {
           "type": "product_score",
+          "disabled": true,
           "settings": {
             "detail": "4.8/5 (351,837 reviews)",
             "size": 16,
             "spacing": 6
-          },
-          "disabled": true
+          }
         },
         "title": {
           "type": "title",
@@ -75,12 +75,21 @@
             "spacing": 10
           }
         },
+        "benefits": {
+          "type": "foundation_benefits",
+          "settings": {
+            "label_1": "Adapts to your skin tone",
+            "label_2": "Hides imperfections",
+            "label_3": "Natural look for 16+ hours",
+            "label_4": "With SPF 15"
+          }
+        },
         "description": {
           "type": "description",
           "settings": {
+            "description_override": "<p>A blendable foundation that develops its tint as you apply it. Start with a little on moisturised skin, blend it out and build coverage where you want it.</p>",
             "margin_top": 12,
-            "margin_bottom": 18,
-            "description_override": "<p>A blendable foundation that develops its tint as you apply it. Start with a little on moisturised skin, blend it out and build coverage where you want it.</p>"
+            "margin_bottom": 18
           }
         },
         "promo": {
@@ -97,24 +106,24 @@
         },
         "deal": {
           "type": "product_line",
+          "disabled": true,
           "settings": {
             "heading": "Holiday sale · Selling fast",
             "detail": "Limited quantities for the festive season.",
             "size": 16,
             "spacing": 14,
             "meter": 93
-          },
-          "disabled": true
+          }
         },
         "saving": {
           "type": "product_split",
+          "disabled": true,
           "settings": {
             "heading": "93% sold",
             "detail": "Holiday sale",
             "size": 14,
             "spacing": 8
-          },
-          "disabled": true
+          }
         },
         "bundles": {
           "type": "quantity_selector",
@@ -182,7 +191,11 @@
         },
         "info": {
           "type": "foundation_shipping",
-          "settings": {}
+          "settings": {
+            "general": "Delivery options shown at checkout",
+            "local": "UK delivery available",
+            "sold_out": "Currently out of stock"
+          }
         },
         "promise": {
           "type": "product_card",
@@ -236,7 +249,22 @@
             "content": "<p>The cream goes on pale and develops colour as you blend. Start with a thin layer to see how the shade settles in natural light.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0
+            "margin_bottom": 0,
+            "show_comparison_media": false,
+            "use_foundation_comparison": false,
+            "demo_gallery": false,
+            "caption_1": "",
+            "caption_2": "",
+            "caption_3": "",
+            "caption_4": "",
+            "caption_5": "",
+            "caption_6": "",
+            "caption_7": "",
+            "caption_8": "",
+            "caption_9": "",
+            "caption_10": "",
+            "caption_11": "",
+            "caption_12": ""
           }
         },
         "question1": {
@@ -251,7 +279,22 @@
             "content": "<p>The shade is intended for fair to medium complexions. Test a small amount along the jawline and allow it to settle before adding a second layer.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0
+            "margin_bottom": 0,
+            "show_comparison_media": false,
+            "use_foundation_comparison": false,
+            "demo_gallery": false,
+            "caption_1": "",
+            "caption_2": "",
+            "caption_3": "",
+            "caption_4": "",
+            "caption_5": "",
+            "caption_6": "",
+            "caption_7": "",
+            "caption_8": "",
+            "caption_9": "",
+            "caption_10": "",
+            "caption_11": "",
+            "caption_12": ""
           }
         },
         "question2": {
@@ -266,7 +309,22 @@
             "content": "<p>Apply to moisturised skin. Dot a small amount over the centre of your face, blend outwards, then add a thin layer where you want more coverage.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0
+            "margin_bottom": 0,
+            "show_comparison_media": false,
+            "use_foundation_comparison": false,
+            "demo_gallery": false,
+            "caption_1": "",
+            "caption_2": "",
+            "caption_3": "",
+            "caption_4": "",
+            "caption_5": "",
+            "caption_6": "",
+            "caption_7": "",
+            "caption_8": "",
+            "caption_9": "",
+            "caption_10": "",
+            "caption_11": "",
+            "caption_12": ""
           }
         },
         "question3": {
@@ -281,7 +339,22 @@
             "content": "<p>Find your flawless shade with zero risk. Our Color Changing Foundation comes with a complete satisfaction promise: if your shade isn't spot-on, we'll make it right with a full refund—no questions asked.<br/><br/>We know finding the perfect foundation match online can feel like a gamble. That's why we've eliminated the risk entirely. Try it on your skin, in your lighting, with your routine. If it's not your perfect match, simply let us know within 30 days and we'll process your full refund immediately.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0
+            "margin_bottom": 0,
+            "show_comparison_media": false,
+            "use_foundation_comparison": false,
+            "demo_gallery": false,
+            "caption_1": "",
+            "caption_2": "",
+            "caption_3": "",
+            "caption_4": "",
+            "caption_5": "",
+            "caption_6": "",
+            "caption_7": "",
+            "caption_8": "",
+            "caption_9": "",
+            "caption_10": "",
+            "caption_11": "",
+            "caption_12": ""
           }
         },
         "question4": {
@@ -296,7 +369,22 @@
             "content": "<p><strong>Revitalizing ingredients</strong></p><ol><li><strong>Glycerin</strong>: Skin-loving glycerin for all-day hydration</li><li><strong>Mica</strong>: Natural mineral pigments for a soft, healthy glow</li><li><strong>Vitamin E</strong>: Nourishes and protects with skin-soothing Vitamin E</li></ol><p>Full list: Water, Titanium Dioxide, Alumina, Silica, Propylene Glycol, Ethylhexyl Palmitate, Isononyl Isononanoate, Glycerin, Peg-30 Dipolyhydroxystearate, Cetyl Peg/Ppg-10/1 Dimethicone, Triethylhexanoin, Mica, C12-15 Alkyl Benzoate, Disteardimonium Hectorite, Ci 77491, Ci 77492, Ci 77499, Tocopheryl Acetate, Phenoxyethanol, Ethylhexylglycerin, Parfum</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0
+            "margin_bottom": 0,
+            "show_comparison_media": false,
+            "use_foundation_comparison": false,
+            "demo_gallery": false,
+            "caption_1": "",
+            "caption_2": "",
+            "caption_3": "",
+            "caption_4": "",
+            "caption_5": "",
+            "caption_6": "",
+            "caption_7": "",
+            "caption_8": "",
+            "caption_9": "",
+            "caption_10": "",
+            "caption_11": "",
+            "caption_12": ""
           }
         },
         "question5": {
@@ -311,16 +399,22 @@
             "content": "<p>Available delivery options, costs and estimates are shown at checkout.</p><p>For eligibility and return instructions, see our <a href=\"/policies/refund-policy\">returns policy</a>.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0
-          }
-        },
-        "benefits": {
-          "type": "foundation_benefits",
-          "settings": {
-            "label_1": "Adapts to your skin tone",
-            "label_2": "Hides imperfections",
-            "label_3": "Natural look for 16+ hours",
-            "label_4": "With SPF 15"
+            "margin_bottom": 0,
+            "show_comparison_media": false,
+            "use_foundation_comparison": false,
+            "demo_gallery": false,
+            "caption_1": "",
+            "caption_2": "",
+            "caption_3": "",
+            "caption_4": "",
+            "caption_5": "",
+            "caption_6": "",
+            "caption_7": "",
+            "caption_8": "",
+            "caption_9": "",
+            "caption_10": "",
+            "caption_11": "",
+            "caption_12": ""
           }
         }
       },
@@ -347,6 +441,9 @@
         "question3",
         "question4",
         "question5"
+      ],
+      "custom_css": [
+        ".pdp-note--ribbon {font-weight:500}"
       ],
       "settings": {
         "enable_sticky_info": true,
@@ -383,62 +480,59 @@
     },
     "looks": {
       "type": "foundation-photo-reviews",
-      "settings": {
-        "heading": ""
-      },
       "blocks": {
         "portrait1": {
           "type": "review",
           "settings": {
-            "name": "Margaret, 61",
-            "quote": "Margaret had switched to tinted moisturiser because her usual foundation gathered around her smile lines and changed colour by lunchtime. Her daughter gave her a bottle for her birthday. What stood out to Margaret was how familiar her skin still looked in the mirror, with a more even finish.",
             "demo_photo": 1,
-            "rating": 5
+            "name": "Margaret, 61",
+            "rating": 5,
+            "quote": "Margaret had switched to tinted moisturiser because her usual foundation gathered around her smile lines and changed colour by lunchtime. Her daughter gave her a bottle for her birthday. What stood out to Margaret was how familiar her skin still looked in the mirror, with a more even finish."
           }
         },
         "portrait2": {
           "type": "review",
           "settings": {
-            "name": "Jennifer, 58",
-            "quote": "Jennifer had tried everything from pharmacy foundations to custom blends. The problem was always visible around her pores and on dry patches. She says the change she noticed with this formula was a fresher finish, and that her husband picked up on the difference too.",
             "demo_photo": 2,
-            "rating": 5
+            "name": "Jennifer, 58",
+            "rating": 5,
+            "quote": "Jennifer had tried everything from pharmacy foundations to custom blends. The problem was always visible around her pores and on dry patches. She says the change she noticed with this formula was a fresher finish, and that her husband picked up on the difference too."
           }
         },
         "portrait3": {
           "type": "review",
           "settings": {
-            "name": "Deborah, 53",
-            "quote": "After more than a decade working as a makeup artist, Deborah tried this formula on her own skin. She was particularly interested in how it sat over uneven texture. She liked the way it blended across those areas and has since recommended it to clients over fifty.",
             "demo_photo": 3,
-            "rating": 5
+            "name": "Deborah, 53",
+            "rating": 5,
+            "quote": "After more than a decade working as a makeup artist, Deborah tried this formula on her own skin. She was particularly interested in how it sat over uneven texture. She liked the way it blended across those areas and has since recommended it to clients over fifty."
           }
         },
         "portrait4": {
           "type": "review",
           "settings": {
-            "name": "Mia, 56",
-            "quote": "Mia hesitated after spending months trying and returning foundations. Some changed colour during wear and others collected in fine lines. The shade guarantee persuaded her to try one more. After three months of wearing it, she says she has settled on this formula.",
             "demo_photo": 4,
-            "rating": 5
+            "name": "Mia, 56",
+            "rating": 5,
+            "quote": "Mia hesitated after spending months trying and returning foundations. Some changed colour during wear and others collected in fine lines. The shade guarantee persuaded her to try one more. After three months of wearing it, she says she has settled on this formula."
           }
         },
         "portrait5": {
           "type": "review",
           "settings": {
-            "name": "Patricia, 58",
-            "quote": "Patricia is a retired chemist who was curious about the colour change. She watched the cream develop on her skin for about a minute and noticed a pink undertone that she usually struggles to match. When she checked again eight hours later, she says the shade still looked right.",
             "demo_photo": 5,
-            "rating": 5
+            "name": "Patricia, 58",
+            "rating": 5,
+            "quote": "Patricia is a retired chemist who was curious about the colour change. She watched the cream develop on her skin for about a minute and noticed a pink undertone that she usually struggles to match. When she checked again eight hours later, she says the shade still looked right."
           }
         },
         "portrait6": {
           "type": "review",
           "settings": {
-            "name": "Susan, 62",
-            "quote": "Susan first heard about the foundation from her daughter, who works in beauty. She wondered how a product that suited someone in her twenties would look on her own skin at sixty-two. Susan says she was pleased with the finish and how the colour held up through the day.",
             "demo_photo": 6,
-            "rating": 5
+            "name": "Susan, 62",
+            "rating": 5,
+            "quote": "Susan first heard about the foundation from her daughter, who works in beauty. She wondered how a product that suited someone in her twenties would look on her own skin at sixty-two. Susan says she was pleased with the finish and how the colour held up through the day."
           }
         }
       },
@@ -449,7 +543,69 @@
         "portrait4",
         "portrait5",
         "portrait6"
-      ]
+      ],
+      "settings": {
+        "heading": ""
+      }
+    },
+    "fit": {
+      "type": "multicolumn",
+      "blocks": {
+        "tone": {
+          "type": "column",
+          "settings": {
+            "title": "Fair to medium skin tones",
+            "text": "<p>Test a little along your jawline to check the match.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "layers": {
+          "type": "column",
+          "settings": {
+            "title": "Buildable coverage",
+            "text": "<p>Blend one light layer and add more only where you need it.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "finish": {
+          "type": "column",
+          "settings": {
+            "title": "A natural finish",
+            "text": "<p>Apply over moisturised skin and blend outwards for an even result.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "tone",
+        "layers",
+        "finish"
+      ],
+      "settings": {
+        "title": "Is this foundation right for you?",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "Button label",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "slider_preview": true,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_colors_background": "#ffffff",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "#dd1d1d",
+        "custom_colors_solid_button_text": "#ffffff"
+      }
     },
     "blend": {
       "type": "image-with-text",
@@ -477,7 +633,7 @@
         "body"
       ],
       "settings": {
-        "image": "",
+        "foundation_application_image": true,
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -498,8 +654,7 @@
         "custom_colors_solid_button_text": "#ffffff",
         "custom_colors_outline_button": "#dd1d1d",
         "custom_section_colors_background": "#ffffff",
-        "custom_section_gradient_background": "",
-        "foundation_application_image": true
+        "custom_section_gradient_background": ""
       }
     },
     "finish": {
@@ -693,6 +848,7 @@
         "item1",
         "item2"
       ],
+      "disabled": true,
       "settings": {
         "eyebrow": "",
         "heading": "Loved by customers. Backed by results.",
@@ -707,8 +863,7 @@
         "mobile_title": 30,
         "spacing_mobile": 50,
         "note": ""
-      },
-      "disabled": true
+      }
     },
     "compare": {
       "type": "comparison-table",
@@ -1086,42 +1241,6 @@
         "custom_colors_solid_button_text": "#ffffff",
         "feature_style": "closing"
       }
-    },
-    "fit": {
-      "type": "multicolumn",
-      "settings": {
-        "title": "Is this foundation right for you?",
-        "columns_desktop": 3,
-        "columns_mobile": "1"
-      },
-      "blocks": {
-        "tone": {
-          "type": "column",
-          "settings": {
-            "title": "Fair to medium skin tones",
-            "text": "<p>Test a little along your jawline to check the match.</p>"
-          }
-        },
-        "layers": {
-          "type": "column",
-          "settings": {
-            "title": "Buildable coverage",
-            "text": "<p>Blend one light layer and add more only where you need it.</p>"
-          }
-        },
-        "finish": {
-          "type": "column",
-          "settings": {
-            "title": "A natural finish",
-            "text": "<p>Apply over moisturised skin and blend outwards for an even result.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "tone",
-        "layers",
-        "finish"
-      ]
     }
   },
   "order": [
