@@ -1,0 +1,62 @@
+{%- assign selected = product.selected_or_first_available_variant -%}
+{%- assign uk_ids = product.variants | where: 'available' -%}
+{%- capture eligible_ids -%}
+  {%- for variant in uk_ids -%}
+    {%- if variant.metafields.custom.uk_fulfilment.value == true and variant.inventory_quantity > 0 -%}
+      {{- variant.id -}},
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- capture available_ids -%}
+  {%- for variant in uk_ids -%}{{ variant.id }},{%- endfor -%}
+{%- endcapture -%}
+{%- assign delivery_text = block.settings.general -%}
+{%- if selected.available == false -%}
+  {%- assign delivery_text = block.settings.sold_out -%}
+{%- elsif localization.country.iso_code == 'GB' and selected.metafields.custom.uk_fulfilment.value == true and selected.inventory_quantity > 0 -%}
+  {%- assign delivery_text = block.settings.local -%}
+{%- endif -%}
+
+<foundation-shipping
+  class="foundation-shipping"
+  data-country="{{ localization.country.iso_code | escape }}"
+  data-form="{{ form_id }}"
+  data-available="{{ available_ids | strip }}"
+  data-eligible="{{ eligible_ids | strip }}"
+  data-general="{{ block.settings.general | escape }}"
+  data-local="{{ block.settings.local | escape }}"
+  data-sold-out="{{ block.settings.sold_out | escape }}"
+  {{ block.shopify_attributes }}
+>
+  <p role="status">{{ delivery_text | escape }}</p>
+</foundation-shipping>
+
+{% javascript %}
+  if (!customElements.get('foundation-shipping')) {
+    customElements.define('foundation-shipping', class extends HTMLElement {
+      connectedCallback() {
+        this.listeners = new AbortController();
+        const status = this.querySelector('[role="status"]');
+        const available = this.dataset.available.split(',');
+        const eligible = this.dataset.eligible.split(',');
+        const form = document.getElementById(this.dataset.form);
+
+        form?.addEventListener('change', event => {
+          if (event.target.name !== 'id') return;
+          const id = event.target.value;
+          if (!available.includes(id)) {
+            status.textContent = this.dataset.soldOut;
+          } else if (this.dataset.country === 'GB' && eligible.includes(id)) {
+            status.textContent = this.dataset.local;
+          } else {
+            status.textContent = this.dataset.general;
+          }
+        }, { signal: this.listeners.signal });
+      }
+
+      disconnectedCallback() {
+        this.listeners?.abort();
+      }
+    });
+  }
+{% endjavascript %}

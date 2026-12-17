@@ -32,7 +32,8 @@
             "size": 14,
             "spacing": 14,
             "verified": true
-          }
+          },
+          "disabled": true
         },
         "finish": {
           "type": "product_score",
@@ -40,7 +41,8 @@
             "detail": "4.8/5 (351,837 reviews)",
             "size": 16,
             "spacing": 6
-          }
+          },
+          "disabled": true
         },
         "title": {
           "type": "title",
@@ -77,7 +79,8 @@
           "type": "description",
           "settings": {
             "margin_top": 12,
-            "margin_bottom": 18
+            "margin_bottom": 18,
+            "description_override": "<p>A blendable foundation that develops its tint as you apply it. Start with a little on moisturised skin, blend it out and build coverage where you want it.</p>"
           }
         },
         "promo": {
@@ -100,7 +103,8 @@
             "size": 16,
             "spacing": 14,
             "meter": 93
-          }
+          },
+          "disabled": true
         },
         "saving": {
           "type": "product_split",
@@ -109,7 +113,8 @@
             "detail": "Holiday sale",
             "size": 14,
             "spacing": 8
-          }
+          },
+          "disabled": true
         },
         "bundles": {
           "type": "quantity_selector",
@@ -176,13 +181,8 @@
           }
         },
         "info": {
-          "type": "product_split",
-          "settings": {
-            "heading": "United Kingdom",
-            "detail": "Delivery & returns below",
-            "size": 14,
-            "spacing": 12
-          }
+          "type": "foundation_shipping",
+          "settings": {}
         },
         "promise": {
           "type": "product_card",
@@ -206,7 +206,9 @@
             "content": "",
             "page": "",
             "margin_top": 15,
-            "margin_bottom": 0
+            "margin_bottom": 0,
+            "show_comparison_media": true,
+            "use_foundation_comparison": true
           }
         },
         "question0": {
@@ -218,7 +220,7 @@
             "collapse_icon": "plus",
             "display_top_border": false,
             "open": false,
-            "content": "<p>The cream starts out pale. As you blend, colour appears and spreads across the skin, so you can see exactly where you’ve applied it.</p>",
+            "content": "<p>The cream goes on pale and develops colour as you blend. Start with a thin layer to see how the shade settles in natural light.</p>",
             "page": "",
             "margin_top": 0,
             "margin_bottom": 0
@@ -227,13 +229,13 @@
         "question1": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Does it work on my skin?",
+            "heading": "Will the shade suit me?",
             "heading_size": "medium",
             "icon": "none",
             "collapse_icon": "plus",
             "display_top_border": true,
             "open": false,
-            "content": "<p>Blend a small amount along your jawline and check it in daylight. A colour-changing base still has a shade range. Look for a soft transition between your face and neck.</p>",
+            "content": "<p>The shade is intended for fair to medium complexions. Test a small amount along the jawline and allow it to settle before adding a second layer.</p>",
             "page": "",
             "margin_top": 0,
             "margin_bottom": 0
@@ -242,13 +244,13 @@
         "question2": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "How do I apply it?",
+            "heading": "How do I use it?",
             "heading_size": "medium",
             "icon": "none",
             "collapse_icon": "plus",
             "display_top_border": true,
             "open": false,
-            "content": "<p>Start with a small amount on the back of your hand. Dot it over your cheeks and blend outwards with your fingers, a brush or a damp sponge.</p>",
+            "content": "<p>Apply to moisturised skin. Dot a small amount over the centre of your face, blend outwards, then add a thin layer where you want more coverage.</p>",
             "page": "",
             "margin_top": 0,
             "margin_bottom": 0
@@ -293,10 +295,19 @@
             "collapse_icon": "plus",
             "display_top_border": true,
             "open": false,
-            "content": "<p><strong>We offer Worldwide Shipping!</strong></p><p>Due to the influx of orders from our ongoing&nbsp;<strong>sale</strong>, dispatch may be slightly delayed. Rest assured, all orders will ship within <strong>24–48 hours</strong>. Depending on your location, delivery may take approximately <strong>5–7 business days</strong>.<br/><br/>Although we offer shipping to all countries, a few islands are excluded from our delivery area. If your country is available during checkout, we ship to your country. We also provide standard international tracked shipping at no additional cost on all orders.<br/><br/>Additionally, we offer a premium international insured shipping option at a modest charge of&nbsp;<strong>$2.99 USD</strong>, which we highly recommend for prioritized service and faster delivery.<br/><br/><strong>Returns</strong><br/>All returns must be postmarked within thirty (30) days of delivery. All returned items must be new, unused, and in their original packaging. See our&nbsp;</p>",
+            "content": "<p>Available delivery options, costs and estimates are shown at checkout.</p><p>For eligibility and return instructions, see our <a href=\"/policies/refund-policy\">returns policy</a>.</p>",
             "page": "",
             "margin_top": 0,
             "margin_bottom": 0
+          }
+        },
+        "benefits": {
+          "type": "foundation_benefits",
+          "settings": {
+            "label_1": "Adapts as you blend",
+            "label_2": "Softens the look of uneven tone",
+            "label_3": "Buildable coverage",
+            "label_4": "Natural-looking finish"
           }
         }
       },
@@ -307,6 +318,7 @@
         "title",
         "price",
         "pay",
+        "benefits",
         "description",
         "promo",
         "deal",
@@ -357,98 +369,9 @@
       }
     },
     "looks": {
-      "type": "photo-video-stories",
-      "blocks": {
-        "item0": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/sm-reference-look0.jpg",
-            "label": "Amber T.",
-            "title": "The Colour Stayed True For Eight Hours",
-            "text": "<p>Amber tried it on the back of her hand and watched the colour shift. Eight hours later, the shade on her face still looked the same, without an orange cast.</p>",
-            "cta": "Shop now",
-            "link": "",
-            "clip": "https://smooche.com/cdn/shop/videos/c/vp/43e0f6484a4b45a08fed8078280871e7/43e0f6484a4b45a08fed8078280871e7.HD-1080p-2.5Mbps-97900995.mp4?v=0",
-            "buyer": true
-          }
-        },
-        "item1": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/sm-reference-look1.jpg",
-            "label": "Olivia M.",
-            "title": "A Makeup Artist’s Go-To Foundation",
-            "text": "<p>After years of applying foundation to clients, Olivia wanted something that would glide over texture. At 53, she now wears this one herself.</p>",
-            "cta": "Shop now",
-            "link": "",
-            "clip": "https://smooche.com/cdn/shop/videos/c/vp/88d49199f410441eb42151e8aa0d62ca/88d49199f410441eb42151e8aa0d62ca.HD-1080p-2.5Mbps-97901333.mp4?v=0",
-            "buyer": true
-          }
-        },
-        "item2": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/sm-reference-look2.jpg",
-            "label": "Claire R.",
-            "title": "A Softer Look Around The Eyes",
-            "text": "<p>Claire noticed a difference along the fine lines around her eyes. The finish looked softer there, even up close.</p>",
-            "cta": "Shop now",
-            "link": "",
-            "clip": "https://smooche.com/cdn/shop/videos/c/vp/41b77ec426134227829d7762a7af3f49/41b77ec426134227829d7762a7af3f49.HD-1080p-2.5Mbps-97901334.mp4?v=0",
-            "buyer": true
-          }
-        },
-        "item3": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/sm-reference-look3.jpg",
-            "label": "Olivia L.",
-            "title": "A Finish Like A Fresh Facial",
-            "text": "<p>Olivia applied the cream to one side of her face. In seconds she could see a glow where she usually noticed redness, and the layer felt light.</p>",
-            "cta": "Shop now",
-            "link": "",
-            "clip": "https://smooche.com/cdn/shop/videos/c/vp/e2d5882c4bbd40f3b195f3cf22e60b5d/e2d5882c4bbd40f3b195f3cf22e60b5d.HD-1080p-7.2Mbps-98701496.mp4?v=0",
-            "buyer": true
-          }
-        },
-        "item4": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/sm-reference-look4.jpg",
-            "label": "Marianne B.",
-            "title": "A Base That Sits Well Over Serum",
-            "text": "<p>At 59, Marianne pays particular attention to where foundation settles. She presses in a peptide serum first, then blends her foundation over it.</p>",
-            "cta": "Shop now",
-            "link": "",
-            "clip": "https://smooche.com/cdn/shop/videos/c/vp/c8ec111d0a9a4247bdcab056b7ce2f7b/c8ec111d0a9a4247bdcab056b7ce2f7b.HD-1080p-7.2Mbps-98701667.mp4?v=0",
-            "buyer": true
-          }
-        }
-      },
-      "block_order": [
-        "item0",
-        "item1",
-        "item2",
-        "item3",
-        "item4"
-      ],
+      "type": "foundation-photo-reviews",
       "settings": {
-        "eyebrow": "300,000+ REVIEWS",
-        "heading": "Trusted by 1,000,000+ women who finally found something that works",
-        "intro": "",
-        "panel": "#f9f9f9",
-        "card": "#ffffff",
-        "ink": "#151515",
-        "heading_size": 36,
-        "spacing": 32,
-        "radius": 10,
-        "review_stars": true,
-        "accent": "#df8096",
-        "mobile_title": 32,
-        "spacing_mobile": 32,
-        "note": "",
-        "verification": "Verified buyer",
-        "show_product": true
+        "heading": "Customer photos"
       }
     },
     "blend": {
@@ -465,10 +388,10 @@
         "body": {
           "type": "text",
           "settings": {
-            "text": "<p>A white cream turns into a soft, natural tint as you blend. Designed for fair to medium skin, it helps to even out redness and soften the look of fine lines and blemishes. A thin layer gives you light coverage and SPF 15. Start at the centre of your face and work outwards, adding a touch more wherever you want it. For a softer edge along your jaw, use what’s left on your brush and check the shade in natural light before you add another layer.</p>",
+            "text": "<p>Blend the cream over moisturised skin and watch the shade develop as you work. Start with sheer coverage, then apply a little more where you want a more even finish.</p>",
             "text_style": "body",
-            "feature_one": "Adapts to your tone",
-            "feature_two": "Blurs blemishes"
+            "feature_one": "Builds in thin layers",
+            "feature_two": "Blends into a skin-like finish"
           }
         }
       },
@@ -477,7 +400,7 @@
         "body"
       ],
       "settings": {
-        "image": "shopify://shop_images/sm-reference-blend.png",
+        "image": "",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -498,7 +421,8 @@
         "custom_colors_solid_button_text": "#ffffff",
         "custom_colors_outline_button": "#dd1d1d",
         "custom_section_colors_background": "#ffffff",
-        "custom_section_gradient_background": ""
+        "custom_section_gradient_background": "",
+        "foundation_application_image": true
       }
     },
     "finish": {
@@ -507,8 +431,8 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Why it gives you a perfect finish every time.",
-            "highlight": "perfect finish",
+            "heading": "How does it work?",
+            "highlight": "",
             "heading_size": "h1"
           }
         },
@@ -524,8 +448,8 @@
           "type": "icon",
           "settings": {
             "icon": "eye",
-            "title": "Colour that adapts as you blend it in",
-            "text": "<p>As you work the cream into your skin, tiny capsules release pigment. In seconds, a pale cream becomes a tint for fair to medium complexions.*</p>",
+            "title": "Blend to reveal the tint",
+            "text": "<p>The pale cream develops its tint as it spreads. Check the finish in natural light.</p>",
             "symbol": "line0"
           }
         },
@@ -533,8 +457,8 @@
           "type": "icon",
           "settings": {
             "icon": "heart",
-            "title": "Softer lines, more even-looking skin",
-            "text": "<p>Mineral pigments help to diffuse the look of fine lines, redness and dark spots, so your skin still looks like your own.</p>",
+            "title": "Build coverage in thin layers",
+            "text": "<p>Blend a light layer first and add a second only where you want to soften the look of uneven tone.</p>",
             "symbol": "line1"
           }
         },
@@ -542,8 +466,8 @@
           "type": "icon",
           "settings": {
             "icon": "star",
-            "title": "A true-to-tone finish for up to 16 hours",
-            "text": "<p>The tint holds its colour through the day without turning orange by lunchtime or gathering around smile lines.</p>",
+            "title": "Finish to suit your routine",
+            "text": "<p>For a more matte finish, lightly powder areas where you tend to get shine.</p>",
             "symbol": "line2"
           }
         },
@@ -614,8 +538,8 @@
           "type": "item",
           "settings": {
             "label": "2 months",
-            "title": "Fresher-looking bare skin",
-            "text": "<p>With continued use, skin can look more even and rested between applications.</p>",
+            "title": "Adjust your coverage",
+            "text": "<p>Apply a little more around the nose or cheeks where you want a more even look.</p>",
             "symbol": "step2",
             "points": ""
           }
@@ -639,7 +563,7 @@
       ],
       "settings": {
         "eyebrow": "",
-        "heading": "What Should I Expect From Consistent Use of the Color Changing Foundation?",
+        "heading": "From the first blend to your everyday routine",
         "intro": "",
         "panel": "#ffffff",
         "card": "#fdf0f3",
@@ -706,7 +630,8 @@
         "mobile_title": 30,
         "spacing_mobile": 50,
         "note": ""
-      }
+      },
+      "disabled": true
     },
     "compare": {
       "type": "comparison-table",
@@ -770,7 +695,7 @@
         "row4"
       ],
       "settings": {
-        "title": "Why smooche?",
+        "title": "Why Love Skin?",
         "heading_size": "h1",
         "text": "",
         "button_label": "",
@@ -783,7 +708,7 @@
         "benefit_color_scheme": "background-2",
         "checkmark_color": "#d97893",
         "icon_cells_color_scheme": "background-1",
-        "us_label": "Smooche",
+        "us_label": "Love Skin",
         "us_label_size": 18,
         "logo_width": 90,
         "mobile_logo_width": 60,
@@ -1005,7 +930,7 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "The smooche difference",
+            "heading": "The Love Skin difference",
             "highlight": "",
             "heading_size": "h1"
           }
@@ -1084,10 +1009,47 @@
         "custom_colors_solid_button_text": "#ffffff",
         "feature_style": "closing"
       }
+    },
+    "fit": {
+      "type": "multicolumn",
+      "settings": {
+        "title": "Is this foundation right for you?",
+        "columns_desktop": 3,
+        "columns_mobile": "1"
+      },
+      "blocks": {
+        "tone": {
+          "type": "column",
+          "settings": {
+            "title": "Fair to medium skin tones",
+            "text": "<p>Test a little along your jawline to check the match.</p>"
+          }
+        },
+        "layers": {
+          "type": "column",
+          "settings": {
+            "title": "Buildable coverage",
+            "text": "<p>Blend one light layer and add more only where you need it.</p>"
+          }
+        },
+        "finish": {
+          "type": "column",
+          "settings": {
+            "title": "A natural finish",
+            "text": "<p>Apply over moisturised skin and blend outwards for an even result.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tone",
+        "layers",
+        "finish"
+      ]
     }
   },
   "order": [
     "main",
+    "fit",
     "looks",
     "blend",
     "finish",

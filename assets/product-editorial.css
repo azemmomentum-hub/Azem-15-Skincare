@@ -314,3 +314,24 @@ details:not([open]) .editorial-symbol--plus svg+svg,details[open] .editorial-sym
   #MainContent .features-science .icons-with-text__icon__title{font-size:20px}
   #MainContent .features-closing .icon-with-content__heading{font-size:30px}
 }
+
+#MainContent .product__accordion .accordion__content {
+  padding-inline: 0;
+}
+
+.foundation-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+  padding: 12px 0;
+  margin: 0;
+  list-style: none;
+}
+.foundation-benefits li { display: flex; align-items: center; gap: 8px; line-height: 1.25; }
+.foundation-benefits svg { flex: none; display: block; width: 24px; height: 24px; }
+.foundation-shipping { display: block; padding-block: 8px; text-align: center; }
+.foundation-shipping p { margin: 0; font-size: 15px; }
+.foundation-comparisons { display: grid; grid-auto-flow: column; grid-auto-columns: min(100%, 500px); gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; }
+.foundation-comparisons img { display: block; width: 100%; height: auto; border-radius: 8px; scroll-snap-align: start; }
+#MainContent .image-with-text--foundation .editorial-pair { font-size: 17px; line-height: 1.25; flex-wrap: wrap; }
+#MainContent .image-with-text--foundation .editorial-pair svg { width: 36px; height: 36px; }

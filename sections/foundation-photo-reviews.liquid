@@ -1,0 +1,52 @@
+{% if section.blocks.size > 0 or request.design_mode %}
+  <section class="page-width foundation-photo-reviews" aria-labelledby="PhotoReviews-{{ section.id }}">
+    <h2 id="PhotoReviews-{{ section.id }}">{{ section.settings.heading | escape }}</h2>
+    {% if section.blocks.size == 0 %}
+      <p>Add a customer review and its authorised photo in the theme editor.</p>
+    {% else %}
+      <ul role="list" tabindex="0" aria-labelledby="PhotoReviews-{{ section.id }}">
+        {% for block in section.blocks %}
+          <li {{ block.shopify_attributes }}>
+            {% if block.settings.photo %}
+              {{ block.settings.photo | image_url: width: 660 | image_tag: loading: 'lazy', widths: '320,480,660', sizes: '(max-width: 749px) 75vw, 300px' }}
+            {% endif %}
+            <div class="foundation-review-caption">
+              {% if block.settings.name != blank %}<strong>{{ block.settings.name | escape }}</strong>{% endif %}
+              {% if block.settings.quote != blank %}<blockquote>{{ block.settings.quote | escape | newline_to_br }}</blockquote>{% endif %}
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </section>
+{% endif %}
+
+{% stylesheet %}
+.foundation-photo-reviews { padding-block: 32px; }
+.foundation-photo-reviews ul { display: grid; grid-auto-flow: column; grid-auto-columns: min(76%, 300px); gap: 16px; padding: 0 0 12px; margin: 0; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; }
+.foundation-photo-reviews li { scroll-snap-align: start; background: #fbf5f6; border-radius: 10px; overflow: hidden; }
+.foundation-photo-reviews img { display: block; width: 100%; height: auto; }
+.foundation-review-caption { padding: 16px; }
+.foundation-review-caption blockquote { margin: 8px 0 0; padding: 0; border: 0; }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Customer photo reviews",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Customer photos" }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Photo review",
+      "settings": [
+        { "type": "image_picker", "id": "photo", "label": "Photo" },
+        { "type": "text", "id": "name", "label": "Customer name" },
+        { "type": "textarea", "id": "quote", "label": "Review" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Customer photo reviews" }]
+}
+{% endschema %}
