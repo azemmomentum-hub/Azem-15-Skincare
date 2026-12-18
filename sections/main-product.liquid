@@ -337,12 +337,12 @@
               {% render 'foundation-benefits', block: block %}
             {%- when 'collapsible_tab', 'before_after' -%}
               <div
-                class="product__accordion accordion accordion--{{ block.settings.heading_size }}{% if block.settings.display_top_border %} accordion--top-border{% endif %} quick-add-hidden"
+                class="product__accordion accordion accordion--{{ block.settings.heading_size }}{% if block.settings.display_top_border %} accordion--top-border{% endif %}{% if block.type == 'collapsible_tab' %} product__accordion--collapsible{% endif %} quick-add-hidden"
                 style="--margin-top: {{ block.settings.margin_top | divided_by: 10.0 }}rem;--margin-bottom: {{ block.settings.margin_bottom | divided_by: 10.0 }}rem;"
                 {{ block.shopify_attributes }}
               >
                 <details class='accordion__details'{% if block.settings.open %} open{% endif %}>
-                  <summary class="accordion__summary">
+                  <summary class="accordion__summary"{% if block.type == 'collapsible_tab' %} aria-controls="ProductAccordion-{{ block.id }}-{{ section.id }}"{% endif %}>
                     <div class="summary__title">
                       {% if block.settings.custom_icon != blank %}
                         <img
@@ -377,6 +377,20 @@
                     {% endif %}
                     {{ block.settings.content | replace: '[description]', product.description }}
                     {{ block.settings.page.content }}
+                    {% if block.type == 'collapsible_tab' %}
+                      {{ block.settings.content_liquid }}
+                      {% if block.settings.content_image != blank %}
+                        {{
+                          block.settings.content_image
+                          | image_url: width: 1200
+                          | image_tag:
+                            class: 'accordion__image',
+                            widths: '320, 480, 640, 800, 1000, 1200',
+                            sizes: '(min-width: 990px) 550px, (min-width: 750px) 50vw, calc(100vw - 32px)',
+                            loading: 'lazy'
+                        }}
+                      {% endif %}
+                    {% endif %}
                   </div>
                 </div>
               </div>
@@ -3823,6 +3837,18 @@
           "type": "page",
           "id": "page",
           "label": "t:sections.main-product.blocks.collapsible_tab.settings.page.label"
+        },
+        {
+          "type": "liquid",
+          "id": "content_liquid",
+          "label": "Custom HTML or Liquid",
+          "info": "Appears below the row text and linked page."
+        },
+        {
+          "type": "image_picker",
+          "id": "content_image",
+          "label": "Content image",
+          "info": "Appears below the accordion content."
         },
         {
           "type": "header",

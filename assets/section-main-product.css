@@ -628,6 +628,43 @@ a.product__text {
   padding: 0 1rem;
 }
 
+.product__accordion--collapsible .accordion__details:not([open]) + .accordion__content-wrapper {
+  visibility: hidden;
+}
+
+.product__accordion .accordion__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.5rem 0 0;
+  border: 0;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.product__accordion .accordion-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.accordion-benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  line-height: 1.4;
+}
+
+.accordion-benefits img {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  box-shadow: none;
+}
+
 .product .price dl {
   margin-top: 0.5rem;
   margin-bottom: 0.5rem;

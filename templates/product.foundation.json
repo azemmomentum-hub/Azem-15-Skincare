@@ -244,26 +244,28 @@
             "icon": "none",
             "collapse_icon": "plus",
             "display_top_border": false,
-            "open": false,
-            "content": "<p>The cream goes on pale and develops colour as you blend. Start with a thin layer to see how the shade settles in natural light.</p>",
+            "open": true,
+            "content": "<p>The pale cream releases micro-encapsulated pigments as you blend, developing a tint for fair to medium complexions. It evens the look of redness and softens the appearance of imperfections for a finish that looks like skin.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0
+            "margin_bottom": 0,
+            "content_liquid": "<ul class=\"accordion-benefits\" role=\"list\">\n  <li><img src=\"{{ 'foundation-benefit-1.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>Adapts to your skin tone</span></li>\n  <li><img src=\"{{ 'foundation-benefit-2.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>Softens the look of imperfections</span></li>\n  <li><img src=\"{{ 'foundation-benefit-3.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>Natural finish for up to 16 hours</span></li>\n  <li><img src=\"{{ 'foundation-benefit-4.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>With SPF 15</span></li>\n</ul>"
           }
         },
         "question1": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Will the shade suit me?",
+            "heading": "Does it work on my skin?",
             "heading_size": "medium",
             "icon": "none",
             "collapse_icon": "plus",
             "display_top_border": true,
             "open": false,
-            "content": "<p>The shade is intended for fair to medium complexions. Test a small amount along the jawline and allow it to settle before adding a second layer.</p>",
+            "content": "<p>Our Colour Changing Foundation is designed for fair to medium complexions. Check the range below, then blend a small amount along your jawline to see how it settles in daylight.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0
+            "margin_bottom": 0,
+            "content_liquid": "<img class=\"accordion__image\" src=\"{{ 'foundation-accordion-shades.png' | asset_url }}\" alt=\"Foundation swatches for fair to medium skin tones\" width=\"800\" height=\"217\" loading=\"lazy\">"
           }
         },
         "question2": {
@@ -275,7 +277,7 @@
             "collapse_icon": "plus",
             "display_top_border": true,
             "open": false,
-            "content": "<p>Apply to moisturised skin. Dot a small amount over the centre of your face, blend outwards, then add a thin layer where you want more coverage.</p>",
+            "content": "<p><strong>Step 1: Prep your skin</strong><br/>Start with moisturiser or primer so the foundation blends evenly.</p><p><strong>Step 2: Blend your base</strong><br/>Dispense one pump onto the back of your hand. Dot it onto your forehead, cheeks, nose and chin, then blend outwards in small circles with a brush.</p><p><strong>Step 3: Add coverage where you need it</strong><br/>Blend a thin second layer over any redness, blemishes or uneven areas.</p><p><strong>Step 4: Set the finish</strong><br/>Add concealer under your eyes if you like, then lightly dust translucent powder over your T-zone to reduce shine.</p>",
             "page": "",
             "margin_top": 0,
             "margin_bottom": 0
@@ -284,13 +286,13 @@
         "question3": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "How does the guarantee work?",
+            "heading": "How does the money-back guarantee work?",
             "heading_size": "medium",
             "icon": "none",
             "collapse_icon": "plus",
             "display_top_border": true,
             "open": false,
-            "content": "<p>Find your flawless shade with zero risk. Our Color Changing Foundation comes with a complete satisfaction promise: if your shade isn't spot-on, we'll make it right with a full refund—no questions asked.<br/><br/>We know finding the perfect foundation match online can feel like a gamble. That's why we've eliminated the risk entirely. Try it on your skin, in your lighting, with your routine. If it's not your perfect match, simply let us know within 30 days and we'll process your full refund immediately.</p>",
+            "content": "<p>Find your flawless shade with zero risk. Our Color Changing Foundation comes with a complete satisfaction promise: if your shade isn't spot-on, we'll make it right with a full refund—no questions asked.</p><p>We know finding the perfect foundation match online can feel like a gamble. That's why we've eliminated the risk entirely. Try it on your skin, in your lighting, with your routine. If it's not your perfect match, simply let us know within 30 days and we'll process your full refund immediately.</p>",
             "page": "",
             "margin_top": 0,
             "margin_bottom": 0
