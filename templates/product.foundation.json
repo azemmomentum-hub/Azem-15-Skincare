@@ -70,7 +70,9 @@
             "label_1": "Adapts to your skin tone",
             "label_2": "Hides imperfections",
             "label_3": "Natural look for 16+ hours",
-            "label_4": "With SPF 15"
+            "label_4": "With SPF 15",
+            "label_size": 12,
+            "mobile_label_size": 11
           }
         },
         "description": {
@@ -178,14 +180,6 @@
             "margin_bottom": 12
           }
         },
-        "info": {
-          "type": "foundation_shipping",
-          "settings": {
-            "general": "Delivery options shown at checkout",
-            "local": "UK delivery available",
-            "sold_out": "Currently out of stock"
-          }
-        },
         "promise": {
           "type": "product_card",
           "settings": {
@@ -197,7 +191,7 @@
           }
         },
         "collapsible_tab_EAp6c7": {
-          "type": "collapsible_tab",
+          "type": "before_after",
           "settings": {
             "heading": "Before & Afters",
             "heading_size": "medium",
@@ -209,7 +203,6 @@
             "page": "",
             "margin_top": 15,
             "margin_bottom": 0,
-            "show_comparison_media": true,
             "use_foundation_comparison": false,
             "demo_gallery": true,
             "caption_1": "Susan R.",
@@ -238,22 +231,7 @@
             "content": "<p>The cream goes on pale and develops colour as you blend. Start with a thin layer to see how the shade settles in natural light.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0,
-            "show_comparison_media": false,
-            "use_foundation_comparison": false,
-            "demo_gallery": false,
-            "caption_1": "",
-            "caption_2": "",
-            "caption_3": "",
-            "caption_4": "",
-            "caption_5": "",
-            "caption_6": "",
-            "caption_7": "",
-            "caption_8": "",
-            "caption_9": "",
-            "caption_10": "",
-            "caption_11": "",
-            "caption_12": ""
+            "margin_bottom": 0
           }
         },
         "question1": {
@@ -268,22 +246,7 @@
             "content": "<p>The shade is intended for fair to medium complexions. Test a small amount along the jawline and allow it to settle before adding a second layer.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0,
-            "show_comparison_media": false,
-            "use_foundation_comparison": false,
-            "demo_gallery": false,
-            "caption_1": "",
-            "caption_2": "",
-            "caption_3": "",
-            "caption_4": "",
-            "caption_5": "",
-            "caption_6": "",
-            "caption_7": "",
-            "caption_8": "",
-            "caption_9": "",
-            "caption_10": "",
-            "caption_11": "",
-            "caption_12": ""
+            "margin_bottom": 0
           }
         },
         "question2": {
@@ -298,22 +261,7 @@
             "content": "<p>Apply to moisturised skin. Dot a small amount over the centre of your face, blend outwards, then add a thin layer where you want more coverage.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0,
-            "show_comparison_media": false,
-            "use_foundation_comparison": false,
-            "demo_gallery": false,
-            "caption_1": "",
-            "caption_2": "",
-            "caption_3": "",
-            "caption_4": "",
-            "caption_5": "",
-            "caption_6": "",
-            "caption_7": "",
-            "caption_8": "",
-            "caption_9": "",
-            "caption_10": "",
-            "caption_11": "",
-            "caption_12": ""
+            "margin_bottom": 0
           }
         },
         "question3": {
@@ -328,22 +276,7 @@
             "content": "<p>Find your flawless shade with zero risk. Our Color Changing Foundation comes with a complete satisfaction promise: if your shade isn't spot-on, we'll make it right with a full refund—no questions asked.<br/><br/>We know finding the perfect foundation match online can feel like a gamble. That's why we've eliminated the risk entirely. Try it on your skin, in your lighting, with your routine. If it's not your perfect match, simply let us know within 30 days and we'll process your full refund immediately.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0,
-            "show_comparison_media": false,
-            "use_foundation_comparison": false,
-            "demo_gallery": false,
-            "caption_1": "",
-            "caption_2": "",
-            "caption_3": "",
-            "caption_4": "",
-            "caption_5": "",
-            "caption_6": "",
-            "caption_7": "",
-            "caption_8": "",
-            "caption_9": "",
-            "caption_10": "",
-            "caption_11": "",
-            "caption_12": ""
+            "margin_bottom": 0
           }
         },
         "question4": {
@@ -358,22 +291,7 @@
             "content": "<p><strong>Revitalizing ingredients</strong></p><ol><li><strong>Glycerin</strong>: Skin-loving glycerin for all-day hydration</li><li><strong>Mica</strong>: Natural mineral pigments for a soft, healthy glow</li><li><strong>Vitamin E</strong>: Nourishes and protects with skin-soothing Vitamin E</li></ol><p>Full list: Water, Titanium Dioxide, Alumina, Silica, Propylene Glycol, Ethylhexyl Palmitate, Isononyl Isononanoate, Glycerin, Peg-30 Dipolyhydroxystearate, Cetyl Peg/Ppg-10/1 Dimethicone, Triethylhexanoin, Mica, C12-15 Alkyl Benzoate, Disteardimonium Hectorite, Ci 77491, Ci 77492, Ci 77499, Tocopheryl Acetate, Phenoxyethanol, Ethylhexylglycerin, Parfum</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0,
-            "show_comparison_media": false,
-            "use_foundation_comparison": false,
-            "demo_gallery": false,
-            "caption_1": "",
-            "caption_2": "",
-            "caption_3": "",
-            "caption_4": "",
-            "caption_5": "",
-            "caption_6": "",
-            "caption_7": "",
-            "caption_8": "",
-            "caption_9": "",
-            "caption_10": "",
-            "caption_11": "",
-            "caption_12": ""
+            "margin_bottom": 0
           }
         },
         "question5": {
@@ -388,22 +306,7 @@
             "content": "<p>Available delivery options, costs and estimates are shown at checkout.</p><p>For eligibility and return instructions, see our <a href=\"/policies/refund-policy\">returns policy</a>.</p>",
             "page": "",
             "margin_top": 0,
-            "margin_bottom": 0,
-            "show_comparison_media": false,
-            "use_foundation_comparison": false,
-            "demo_gallery": false,
-            "caption_1": "",
-            "caption_2": "",
-            "caption_3": "",
-            "caption_4": "",
-            "caption_5": "",
-            "caption_6": "",
-            "caption_7": "",
-            "caption_8": "",
-            "caption_9": "",
-            "caption_10": "",
-            "caption_11": "",
-            "caption_12": ""
+            "margin_bottom": 0
           }
         }
       },
@@ -420,7 +323,6 @@
         "saving",
         "bundles",
         "buy",
-        "info",
         "promise",
         "collapsible_tab_EAp6c7",
         "question0",
@@ -472,55 +374,55 @@
         "portrait1": {
           "type": "review",
           "settings": {
-            "demo_photo": 1,
             "name": "Margaret, 61",
             "rating": 5,
-            "quote": "Margaret had switched to tinted moisturiser because her usual foundation gathered around her smile lines and changed colour by lunchtime. Her daughter gave her a bottle for her birthday. What stood out to Margaret was how familiar her skin still looked in the mirror, with a more even finish."
+            "quote": "Margaret had switched to tinted moisturiser because her usual foundation gathered around her smile lines and changed colour by lunchtime. Her daughter gave her a bottle for her birthday. What stood out to Margaret was how familiar her skin still looked in the mirror, with a more even finish.",
+            "credit": "Smooche · Review summary"
           }
         },
         "portrait2": {
           "type": "review",
           "settings": {
-            "demo_photo": 2,
             "name": "Jennifer, 58",
             "rating": 5,
-            "quote": "Jennifer had tried everything from pharmacy foundations to custom blends. The problem was always visible around her pores and on dry patches. She says the change she noticed with this formula was a fresher finish, and that her husband picked up on the difference too."
+            "quote": "Jennifer had tried everything from pharmacy foundations to custom blends. The problem was always visible around her pores and on dry patches. She says the change she noticed with this formula was a fresher finish, and that her husband picked up on the difference too.",
+            "credit": "Smooche · Review summary"
           }
         },
         "portrait3": {
           "type": "review",
           "settings": {
-            "demo_photo": 3,
             "name": "Deborah, 53",
             "rating": 5,
-            "quote": "After more than a decade working as a makeup artist, Deborah tried this formula on her own skin. She was particularly interested in how it sat over uneven texture. She liked the way it blended across those areas and has since recommended it to clients over fifty."
+            "quote": "After more than a decade working as a makeup artist, Deborah tried this formula on her own skin. She was particularly interested in how it sat over uneven texture. She liked the way it blended across those areas and has since recommended it to clients over fifty.",
+            "credit": "Smooche · Review summary"
           }
         },
         "portrait4": {
           "type": "review",
           "settings": {
-            "demo_photo": 4,
             "name": "Mia, 56",
             "rating": 5,
-            "quote": "Mia hesitated after spending months trying and returning foundations. Some changed colour during wear and others collected in fine lines. The shade guarantee persuaded her to try one more. After three months of wearing it, she says she has settled on this formula."
+            "quote": "Mia hesitated after spending months trying and returning foundations. Some changed colour during wear and others collected in fine lines. The shade guarantee persuaded her to try one more. After three months of wearing it, she says she has settled on this formula.",
+            "credit": "Smooche · Review summary"
           }
         },
         "portrait5": {
           "type": "review",
           "settings": {
-            "demo_photo": 5,
             "name": "Patricia, 58",
             "rating": 5,
-            "quote": "Patricia is a retired chemist who was curious about the colour change. She watched the cream develop on her skin for about a minute and noticed a pink undertone that she usually struggles to match. When she checked again eight hours later, she says the shade still looked right."
+            "quote": "Patricia is a retired chemist who was curious about the colour change. She watched the cream develop on her skin for about a minute and noticed a pink undertone that she usually struggles to match. When she checked again eight hours later, she says the shade still looked right.",
+            "credit": "Smooche · Review summary"
           }
         },
         "portrait6": {
           "type": "review",
           "settings": {
-            "demo_photo": 6,
             "name": "Susan, 62",
             "rating": 5,
-            "quote": "Susan first heard about the foundation from her daughter, who works in beauty. She wondered how a product that suited someone in her twenties would look on her own skin at sixty-two. Susan says she was pleased with the finish and how the colour held up through the day."
+            "quote": "Susan first heard about the foundation from her daughter, who works in beauty. She wondered how a product that suited someone in her twenties would look on her own skin at sixty-two. Susan says she was pleased with the finish and how the colour held up through the day.",
+            "credit": "Smooche · Review summary"
           }
         }
       },
@@ -553,7 +455,9 @@
             "text": "<p>Meet the foundation that takes the guesswork out of beauty. Our color-changing formula adjusts seamlessly to fair to medium skin tones, giving you a radiant, natural finish that looks like your skin, only better. It blurs imperfections, softens fine lines, and neutralizes redness in seconds, all while protecting with SPF 15. One shade, endless confidence. Just apply, blend, and watch the transformation.</p>",
             "text_style": "body",
             "feature_one": "Adapts to your skin tone",
-            "feature_two": "Hides imperfections"
+            "feature_two": "Hides imperfections",
+            "label_size": 15,
+            "mobile_label_size": 13
           }
         }
       },
@@ -604,7 +508,9 @@
             "text": "<p>Our Skin-Tone Adapting Foundation uses intelligent mineral pigments that adjust as you blend.</p><p>At first touch, the pigments look soft and neutral. As you smooth the formula across your skin, these micro-pigments disperse and warm up, revealing the natural blend of tones your complexion needs.</p><p>The result? A finish that looks like your skin—just more even, smoother, and perfectly balanced. No guesswork. No harsh lines. Just effortless, self-adjusting coverage that melts into your unique tone.</p>",
             "text_style": "body",
             "feature_one": "Natural look for 16+ hours",
-            "feature_two": "With SPF 15"
+            "feature_two": "With SPF 15",
+            "label_size": 15,
+            "mobile_label_size": 13
           }
         }
       },

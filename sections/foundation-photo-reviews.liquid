@@ -8,8 +8,9 @@
           <article {{ block.shopify_attributes }}>
             {% if block.settings.photo %}
               {{ block.settings.photo | image_url: width: 800 | image_tag: loading: 'lazy', widths: '320,480,800', sizes: '(max-width: 767px) 75vw, 320px' }}
-            {% elsif block.settings.demo_photo > 0 %}
-              {% assign file = 'foundation-story-' | append: block.settings.demo_photo | append: '.jpg' %}
+            {% elsif template.suffix == 'foundation' and block.id contains 'portrait' %}
+              {% assign portrait_number = block.id | split: 'portrait' | last %}
+              {% assign file = 'foundation-story-' | append: portrait_number | append: '.jpg' %}
               <img src="{{ file | asset_url }}" width="800" height="800" loading="lazy" alt="{{ block.settings.name | escape }}">
             {% endif %}
             <div class="review-copy">
@@ -21,7 +22,7 @@
                   {% endfor %}
                 </span>
               </div>
-              {% if block.settings.demo_photo > 0 %}<small>Smooche · Review summary</small>{% endif %}
+              {% if block.settings.credit != blank %}<small>{{ block.settings.credit | escape }}</small>{% endif %}
               <p id="Review-{{ block.id }}">{{ block.settings.quote | escape | newline_to_br }}</p>
               <button type="button" aria-expanded="false" aria-controls="Review-{{ block.id }}" hidden>Read More</button>
             </div>
@@ -40,21 +41,53 @@
 {
   "name": "Customer photo reviews",
   "settings": [
-    { "type": "text", "id": "heading", "label": "Heading" }
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    }
   ],
   "blocks": [
     {
       "type": "review",
       "name": "Photo review",
       "settings": [
-        { "type": "image_picker", "id": "photo", "label": "Photo" },
-        { "type": "range", "id": "demo_photo", "label": "Smooche sample (0 disables)", "min": 0, "max": 6, "step": 1, "default": 0 },
-        { "type": "text", "id": "name", "label": "Customer name" },
-        { "type": "range", "id": "rating", "label": "Stars", "min": 1, "max": 5, "step": 1, "default": 5 },
-        { "type": "textarea", "id": "quote", "label": "Review" }
+        {
+          "type": "image_picker",
+          "id": "photo",
+          "label": "Photo"
+        },
+        {
+          "type": "text",
+          "id": "credit",
+          "label": "Source or attribution"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Customer name"
+        },
+        {
+          "type": "range",
+          "id": "rating",
+          "label": "Stars",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "default": 5
+        },
+        {
+          "type": "textarea",
+          "id": "quote",
+          "label": "Review"
+        }
       ]
     }
   ],
-  "presets": [{ "name": "Customer photo reviews" }]
+  "presets": [
+    {
+      "name": "Customer photo reviews"
+    }
+  ]
 }
 {% endschema %}

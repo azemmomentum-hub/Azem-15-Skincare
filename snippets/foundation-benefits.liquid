@@ -1,11 +1,16 @@
-<ul class="foundation-benefits" role="list" {{ block.shopify_attributes }}>
+<ul class="foundation-benefits" role="list" style="--benefit-size: {{ block.settings.label_size }}px; --benefit-small: {{ block.settings.mobile_label_size }}px" {{ block.shopify_attributes }}>
   {% for index in (1..4) %}
     {% assign key = 'label_' | append: index %}
     {% assign label = block.settings[key] %}
     {% if label != blank %}
       {% assign icon = 'foundation-benefit-' | append: index | append: '.svg' %}
+      {% assign icon_key = 'icon_' | append: index %}
       <li>
+        {% if block.settings[icon_key] %}
+          {{ block.settings[icon_key] | image_url: width: 54 | image_tag: alt: '', loading: 'lazy' }}
+        {% else %}
         <img src="{{ icon | asset_url }}" alt="" width="18" height="18">
+        {% endif %}
         <span>{{ label | escape }}</span>
       </li>
     {% endif %}

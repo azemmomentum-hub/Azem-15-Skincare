@@ -336,12 +336,37 @@ details:not([open]) .editorial-symbol--plus svg+svg,details[open] .editorial-sym
   min-width: 0;
 }
 .foundation-benefits img { width: 18px; height: 18px; flex: none; }
-.foundation-benefits span { font-size: 12px; font-weight: 600; color: #2d2d2d; line-height: 1.2; letter-spacing: normal; }
-@media (max-width: 360px) { .foundation-benefits span { font-size: 11px; } }
+.foundation-benefits span { font-size: var(--benefit-size, 12px); font-weight: 600; color: #2d2d2d; line-height: 1.2; letter-spacing: normal; }
+@media (max-width: 360px) { .foundation-benefits span { font-size: var(--benefit-small, 11px); } }
 #MainContent .product__accordion:has(.result-gallery) summary { padding: 0; min-height: 47px; border-bottom: 1px solid #e2e2e2; }
 #MainContent .product__accordion:has(.result-gallery) .accordion__title { font-size: 16px; font-weight: 600; }
 #MainContent .product__accordion:has(.result-gallery) .accordion__content { min-width: 0; }
-.foundation-shipping { display: block; padding-block: 8px; text-align: center; }
-.foundation-shipping p { margin: 0; font-size: 15px; }
 #MainContent .image-with-text--foundation .editorial-pair { font-size: 17px; line-height: 1.25; flex-wrap: wrap; }
 #MainContent .image-with-text--foundation .editorial-pair svg { width: 36px; height: 36px; }
+
+.foundation-benefits img { object-fit: contain; }
+#MainContent .image-with-text .editorial-pair { font-size: var(--pair-label, 15px); }
+#MainContent .image-with-text .editorial-pair img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+#MainContent .image-with-text--foundation .editorial-pair img { width: 36px; height: 36px; }
+@media (max-width: 749px) {
+  #MainContent .image-with-text .editorial-pair { font-size: var(--pair-mobile, 13px); }
+  #MainContent .image-with-text:not(.image-with-text--foundation) .editorial-pair img { width: 26px; height: 26px; }
+  #MainContent .image-with-text:has(.editorial-pair) .image-with-text__content {
+    border-radius: 0;
+    overflow: visible;
+  }
+  #MainContent .features-closing .icon-with-content__icons {
+    align-self: stretch;
+    justify-self: stretch;
+    width: auto;
+    text-align: left;
+  }
+}

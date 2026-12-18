@@ -125,9 +125,26 @@
                 <div class="image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
                   {{ block.settings.text }}
                   {% if block.settings.feature_one != blank or block.settings.feature_two != blank %}
-                    <div class="editorial-pair">
-                      {% if block.settings.feature_one != blank %}<span><span class="editorial-symbol editorial-symbol--small" aria-hidden="true">{% render 'editorial-icon', symbol: 'sparkle' %}</span>{{ block.settings.feature_one | escape }}</span>{% endif %}
-                      {% if block.settings.feature_two != blank %}<span><span class="editorial-symbol editorial-symbol--small" aria-hidden="true">{% render 'editorial-icon', symbol: 'cover' %}</span>{{ block.settings.feature_two | escape }}</span>{% endif %}
+                    <div class="editorial-pair" style="--pair-label: {{ block.settings.label_size }}px; --pair-mobile: {{ block.settings.mobile_label_size }}px">
+                      {% assign positions = 'one,two' | split: ',' %}
+                      {% for position in positions %}
+                        {% assign label_key = 'feature_' | append: position %}
+                        {% assign icon_key = 'icon_' | append: position %}
+                        {% if block.settings[label_key] != blank %}
+                          <span>
+                            <span class="editorial-symbol editorial-symbol--small" aria-hidden="true">
+                              {% if block.settings[icon_key] %}
+                                {{ block.settings[icon_key] | image_url: width: 108 | image_tag: loading: 'lazy', alt: '' }}
+                              {% elsif forloop.first %}
+                                {% render 'editorial-icon', symbol: 'sparkle' %}
+                              {% else %}
+                                {% render 'editorial-icon', symbol: 'cover' %}
+                              {% endif %}
+                            </span>
+                            {{ block.settings[label_key] | escape }}
+                          </span>
+                        {% endif %}
+                      {% endfor %}
                     </div>
                   {% endif %}
                 </div>
@@ -643,6 +660,36 @@
           "type": "text",
           "id": "feature_two",
           "label": "Second icon label"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_one",
+          "label": "First label icon"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_two",
+          "label": "Second label icon"
+        },
+        {
+          "type": "range",
+          "id": "label_size",
+          "label": "Label size",
+          "min": 10,
+          "max": 26,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "mobile_label_size",
+          "label": "Mobile label size",
+          "min": 10,
+          "max": 26,
+          "step": 1,
+          "unit": "px",
+          "default": 13
         }
       ]
     },

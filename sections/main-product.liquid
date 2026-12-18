@@ -333,9 +333,7 @@
               {% render 'product-social-proof-badge', block: block %}
             {%- when 'foundation_benefits' -%}
               {% render 'foundation-benefits', block: block %}
-            {%- when 'foundation_shipping' -%}
-              {% render 'foundation-shipping', block: block, product: product, form_id: product_form_id %}
-            {%- when 'collapsible_tab' -%}
+            {%- when 'collapsible_tab', 'before_after' -%}
               <div
                 class="product__accordion accordion accordion--{{ block.settings.heading_size }}{% if block.settings.display_top_border %} accordion--top-border{% endif %} quick-add-hidden"
                 style="--margin-top: {{ block.settings.margin_top | divided_by: 10.0 }}rem;--margin-bottom: {{ block.settings.margin_bottom | divided_by: 10.0 }}rem;"
@@ -372,7 +370,7 @@
                 </details>
                 <div class="accordion__content-wrapper">
                   <div class="accordion__content rte" id="ProductAccordion-{{ block.id }}-{{ section.id }}">
-                    {% if block.settings.show_comparison_media %}
+                    {% if block.type == 'before_after' %}
                       {% render 'foundation-comparisons', block: block %}
                     {% endif %}
                     {{ block.settings.content | replace: '[description]', product.description }}
@@ -3885,12 +3883,292 @@
           "unit": "px",
           "label": "Bottom margin",
           "default": 0
+        }
+      ]
+    },
+    {
+      "type": "before_after",
+      "name": "Before & After",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "default": "Before & Afters",
+          "info": "t:sections.main-product.blocks.collapsible_tab.settings.heading.info",
+          "label": "t:sections.main-product.blocks.collapsible_tab.settings.heading.label"
+        },
+        {
+          "type": "select",
+          "id": "heading_size",
+          "label": "Heading size",
+          "options": [
+            {
+              "value": "small",
+              "label": "Small"
+            },
+            {
+              "value": "medium",
+              "label": "Medium"
+            },
+            {
+              "value": "large",
+              "label": "Large"
+            }
+          ],
+          "default": "medium"
+        },
+        {
+          "type": "select",
+          "id": "icon",
+          "options": [
+            {
+              "value": "none",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__1.label"
+            },
+            {
+              "value": "apple",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__2.label"
+            },
+            {
+              "value": "banana",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__3.label"
+            },
+            {
+              "value": "bottle",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__4.label"
+            },
+            {
+              "value": "box",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__5.label"
+            },
+            {
+              "value": "carrot",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__6.label"
+            },
+            {
+              "value": "chat_bubble",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__7.label"
+            },
+            {
+              "value": "check_mark",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__8.label"
+            },
+            {
+              "value": "clipboard",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__9.label"
+            },
+            {
+              "value": "dairy",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__10.label"
+            },
+            {
+              "value": "dairy_free",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__11.label"
+            },
+            {
+              "value": "dryer",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__12.label"
+            },
+            {
+              "value": "eye",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__13.label"
+            },
+            {
+              "value": "fire",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__14.label"
+            },
+            {
+              "value": "gluten_free",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__15.label"
+            },
+            {
+              "value": "heart",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__16.label"
+            },
+            {
+              "value": "iron",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__17.label"
+            },
+            {
+              "value": "leaf",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__18.label"
+            },
+            {
+              "value": "leather",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__19.label"
+            },
+            {
+              "value": "lightning_bolt",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__20.label"
+            },
+            {
+              "value": "lipstick",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__21.label"
+            },
+            {
+              "value": "lock",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__22.label"
+            },
+            {
+              "value": "map_pin",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__23.label"
+            },
+            {
+              "value": "nut_free",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__24.label"
+            },
+            {
+              "value": "pants",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__25.label"
+            },
+            {
+              "value": "paw_print",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__26.label"
+            },
+            {
+              "value": "pepper",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__27.label"
+            },
+            {
+              "value": "perfume",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__28.label"
+            },
+            {
+              "value": "plane",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__29.label"
+            },
+            {
+              "value": "plant",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__30.label"
+            },
+            {
+              "value": "price_tag",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__31.label"
+            },
+            {
+              "value": "question_mark",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__32.label"
+            },
+            {
+              "value": "recycle",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__33.label"
+            },
+            {
+              "value": "return",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__34.label"
+            },
+            {
+              "value": "ruler",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__35.label"
+            },
+            {
+              "value": "serving_dish",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__36.label"
+            },
+            {
+              "value": "shirt",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__37.label"
+            },
+            {
+              "value": "shoe",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__38.label"
+            },
+            {
+              "value": "silhouette",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__39.label"
+            },
+            {
+              "value": "snowflake",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__40.label"
+            },
+            {
+              "value": "star",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__41.label"
+            },
+            {
+              "value": "stopwatch",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__42.label"
+            },
+            {
+              "value": "truck",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__43.label"
+            },
+            {
+              "value": "washing",
+              "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.options__44.label"
+            }
+          ],
+          "default": "none",
+          "label": "t:sections.main-product.blocks.collapsible_tab.settings.icon.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "custom_icon",
+          "label": "Custom icon"
+        },
+        {
+          "type": "select",
+          "id": "collapse_icon",
+          "label": "Collapse icon",
+          "options": [
+            {
+              "value": "carret",
+              "label": "Carret"
+            },
+            {
+              "value": "plus",
+              "label": "Plus"
+            }
+          ],
+          "default": "plus"
         },
         {
           "type": "checkbox",
-          "id": "show_comparison_media",
-          "label": "Show comparison gallery",
-          "default": false
+          "id": "display_top_border",
+          "label": "Display top border",
+          "default": true,
+          "info": "This option is automatically optimized for stacked rows."
+        },
+        {
+          "type": "checkbox",
+          "id": "open",
+          "label": "Open row by default",
+          "default": true
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "t:sections.main-product.blocks.collapsible_tab.settings.content.label",
+          "info": "Use [description] to automatically display the product description."
+        },
+        {
+          "type": "page",
+          "id": "page",
+          "label": "t:sections.main-product.blocks.collapsible_tab.settings.page.label"
+        },
+        {
+          "type": "header",
+          "content": "Block margin"
+        },
+        {
+          "type": "range",
+          "id": "margin_top",
+          "min": 0,
+          "max": 30,
+          "step": 3,
+          "unit": "px",
+          "label": "Top margin",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "margin_bottom",
+          "min": 0,
+          "max": 30,
+          "step": 3,
+          "unit": "px",
+          "label": "Bottom margin",
+          "default": 0
         },
         {
           "type": "checkbox",
@@ -3899,9 +4177,20 @@
           "default": false
         },
         {
+          "type": "checkbox",
+          "id": "demo_gallery",
+          "label": "Show Smooche sample gallery",
+          "default": false
+        },
+        {
           "type": "image_picker",
           "id": "comparison_1",
           "label": "Comparison image 1"
+        },
+        {
+          "type": "text",
+          "id": "caption_1",
+          "label": "Caption 1"
         },
         {
           "type": "image_picker",
@@ -3909,9 +4198,19 @@
           "label": "Comparison image 2"
         },
         {
+          "type": "text",
+          "id": "caption_2",
+          "label": "Caption 2"
+        },
+        {
           "type": "image_picker",
           "id": "comparison_3",
           "label": "Comparison image 3"
+        },
+        {
+          "type": "text",
+          "id": "caption_3",
+          "label": "Caption 3"
         },
         {
           "type": "image_picker",
@@ -3919,34 +4218,90 @@
           "label": "Comparison image 4"
         },
         {
+          "type": "text",
+          "id": "caption_4",
+          "label": "Caption 4"
+        },
+        {
           "type": "image_picker",
           "id": "comparison_5",
           "label": "Comparison image 5"
+        },
+        {
+          "type": "text",
+          "id": "caption_5",
+          "label": "Caption 5"
         },
         {
           "type": "image_picker",
           "id": "comparison_6",
           "label": "Comparison image 6"
         },
-        {"type": "checkbox", "id": "demo_gallery", "label": "Show Smooche sample gallery", "default": false},
-        {"type": "text", "id": "caption_1", "label": "Caption 1"},
-        {"type": "text", "id": "caption_2", "label": "Caption 2"},
-        {"type": "text", "id": "caption_3", "label": "Caption 3"},
-        {"type": "text", "id": "caption_4", "label": "Caption 4"},
-        {"type": "text", "id": "caption_5", "label": "Caption 5"},
-        {"type": "text", "id": "caption_6", "label": "Caption 6"},
-        {"type": "image_picker", "id": "comparison_7", "label": "Comparison image 7"},
-        {"type": "text", "id": "caption_7", "label": "Caption 7"},
-        {"type": "image_picker", "id": "comparison_8", "label": "Comparison image 8"},
-        {"type": "text", "id": "caption_8", "label": "Caption 8"},
-        {"type": "image_picker", "id": "comparison_9", "label": "Comparison image 9"},
-        {"type": "text", "id": "caption_9", "label": "Caption 9"},
-        {"type": "image_picker", "id": "comparison_10", "label": "Comparison image 10"},
-        {"type": "text", "id": "caption_10", "label": "Caption 10"},
-        {"type": "image_picker", "id": "comparison_11", "label": "Comparison image 11"},
-        {"type": "text", "id": "caption_11", "label": "Caption 11"},
-        {"type": "image_picker", "id": "comparison_12", "label": "Comparison image 12"},
-        {"type": "text", "id": "caption_12", "label": "Caption 12"}
+        {
+          "type": "text",
+          "id": "caption_6",
+          "label": "Caption 6"
+        },
+        {
+          "type": "image_picker",
+          "id": "comparison_7",
+          "label": "Comparison image 7"
+        },
+        {
+          "type": "text",
+          "id": "caption_7",
+          "label": "Caption 7"
+        },
+        {
+          "type": "image_picker",
+          "id": "comparison_8",
+          "label": "Comparison image 8"
+        },
+        {
+          "type": "text",
+          "id": "caption_8",
+          "label": "Caption 8"
+        },
+        {
+          "type": "image_picker",
+          "id": "comparison_9",
+          "label": "Comparison image 9"
+        },
+        {
+          "type": "text",
+          "id": "caption_9",
+          "label": "Caption 9"
+        },
+        {
+          "type": "image_picker",
+          "id": "comparison_10",
+          "label": "Comparison image 10"
+        },
+        {
+          "type": "text",
+          "id": "caption_10",
+          "label": "Caption 10"
+        },
+        {
+          "type": "image_picker",
+          "id": "comparison_11",
+          "label": "Comparison image 11"
+        },
+        {
+          "type": "text",
+          "id": "caption_11",
+          "label": "Caption 11"
+        },
+        {
+          "type": "image_picker",
+          "id": "comparison_12",
+          "label": "Comparison image 12"
+        },
+        {
+          "type": "text",
+          "id": "caption_12",
+          "label": "Caption 12"
+        }
       ]
     },
     {
@@ -5874,9 +6229,39 @@
       "name": "Product benefits",
       "settings": [
         {
+          "type": "range",
+          "id": "label_size",
+          "label": "Label size",
+          "min": 10,
+          "max": 26,
+          "step": 1,
+          "unit": "px",
+          "default": 12
+        },
+        {
+          "type": "range",
+          "id": "mobile_label_size",
+          "label": "Small screen label size (up to 360px)",
+          "min": 10,
+          "max": 26,
+          "step": 1,
+          "unit": "px",
+          "default": 11
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_1",
+          "label": "Icon 1"
+        },
+        {
           "type": "text",
           "id": "label_1",
           "label": "Benefit 1"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_2",
+          "label": "Icon 2"
         },
         {
           "type": "text",
@@ -5884,42 +6269,24 @@
           "label": "Benefit 2"
         },
         {
+          "type": "image_picker",
+          "id": "icon_3",
+          "label": "Icon 3"
+        },
+        {
           "type": "text",
           "id": "label_3",
           "label": "Benefit 3"
         },
         {
+          "type": "image_picker",
+          "id": "icon_4",
+          "label": "Icon 4"
+        },
+        {
           "type": "text",
           "id": "label_4",
           "label": "Benefit 4"
-        }
-      ]
-    },
-    {
-      "type": "foundation_shipping",
-      "name": "UK delivery status",
-      "settings": [
-        {
-          "type": "text",
-          "id": "general",
-          "label": "Default message",
-          "default": "Delivery options shown at checkout"
-        },
-        {
-          "type": "text",
-          "id": "local",
-          "label": "Eligible UK message",
-          "default": "UK delivery available"
-        },
-        {
-          "type": "text",
-          "id": "sold_out",
-          "label": "Out of stock message",
-          "default": "Currently out of stock"
-        },
-        {
-          "type": "paragraph",
-          "content": "Set custom.uk_fulfilment on eligible variants as a true/false metafield. Enable it only while the variant can ship from UK stock."
         }
       ]
     }
