@@ -79,12 +79,12 @@
               checked
             {% endif %}
           >
-          <label class="accent-color-{{ settings.variant_pills_accent_color }}{% if settings.variant_pills_bold_text %} variant-pills--bold{% endif %}" for="{{ block.id }}-{{ forloop.index0 }}">
+          <label class="accent-color-{{ settings.variant_pills_accent_color }}" for="{{ block.id }}-{{ forloop.index0 }}">
             {{ option -}}
           </label>
         {% endfor %}
       {% else %}
-        <div class="select no-background color-{{ settings.pickers_color_scheme }} accent-color-{{ settings.pickers_overlay_color }} accent-2-color-{{ settings.pickers_text_color }}">
+        <div class="select no-background">
           <select 
             class='select__select'
             value="{{ default_value }}"

@@ -77,6 +77,7 @@
           {%- assign media_position = 1 -%}
           {%
             render 'product-thumbnail',
+            is_duplicate: is_duplicate,
             media: featured_media,
             media_count: media_count,
             position: media_position,
@@ -109,6 +110,7 @@
             -%}
             {%
               render 'product-thumbnail',
+              is_duplicate: is_duplicate,
               media: media,
               media_count: media_count,
               position: media_position,

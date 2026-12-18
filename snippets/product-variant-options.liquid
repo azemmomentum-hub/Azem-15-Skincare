@@ -68,22 +68,6 @@
 
   {% case type %}
     {%- when 'swatches' -%}
-      {% liquid
-        assign hex_value = ''
-        
-        for color in predefined_colors
-          assign color_line = color | remove: '<p>' | remove: '</p>'
-          assign color_parts = color_line | split: '='
-          assign option_name = color_parts[0] | strip
-          assign option_hex = color_parts[1] | strip
-      
-          if value == option_name
-            assign hex_value = option_hex
-            assign current_option_name = option_name
-            assign option_value_index = option_value_index | plus: 1
-          endif
-        endfor
-      %}
       <div class="color-swatch {{ option_class }}">
         <input
           type="radio"

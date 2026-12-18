@@ -46,11 +46,6 @@
         <h2 class="title inline-richtext {{ section.settings.heading_size }}">
           {{ section.settings.title }}
         </h2>
-        {%- if section.settings.button_label != blank and show_mobile_slider -%}
-          <a href="{{ section.settings.button_link }}" class="link underlined-link large-up-hide">
-            {{- section.settings.button_label | escape -}}
-          </a>
-        {%- endif -%}
       </div>
     </div>
   {%- endunless -%}
@@ -59,6 +54,23 @@
       <div
         class="image-slider-container"
         id="image-slider-container-{{ section.id }}"
+        data-theme-slick='{
+          "slidesToShow": {{ section.settings.slides_desktop }},
+          "infinite": {{ section.settings.infinite }},
+          "autoplay": {{ section.settings.autoplay }},
+          "autoplaySpeed": {{ section.settings.autoplay_speed | times: 1000 }},
+          "arrows": {{ section.settings.show_arrows }},
+          "dots": {{ section.settings.show_dots }},
+          "centerMode": {{ section.settings.center_mode }},
+          "vertical": {% if section.settings.direction == "vertical" %}true{% else %}false{% endif %},
+          "fade": {% if section.settings.enable_fade and section.settings.slides_desktop == 1 %}true{% else %}false{% endif %},
+          "cssEase": "{% if section.settings.enable_fade and section.settings.slides_desktop == 1 %}linear{% else %}ease{% endif %}",
+          "responsive": [{"breakpoint": 750, "settings": {
+            "slidesToShow": {{ section.settings.slides_mobile }},
+            "fade": {% if section.settings.enable_fade and section.settings.slides_mobile == 1 %}true{% else %}false{% endif %},
+            "cssEase": "{% if section.settings.enable_fade and section.settings.slides_mobile == 1 %}linear{% else %}ease{% endif %}"
+          }}]
+        }'
       >
         {%- for block in section.blocks -%}
           <div
@@ -128,7 +140,7 @@
                     <video
                       width="100%"
                       height="auto"
-                      preload="metadata"
+                      preload="{% if forloop.first or block.settings.muted_autoplay or thumbnail == blank %}metadata{% else %}none{% endif %}"
                       poster="{{ thumbnail | image_url }}"
                       {% if block.settings.loop %}
                         loop
@@ -175,55 +187,6 @@
     </div>
   </div>
 </div>
-
-<script>
-  function initSlider() {
-    $("#image-slider-container-{{ section.id }}").slick({
-      slidesToShow: {{ section.settings.slides_desktop }},
-      slidesToScroll: 1,
-      infinite: {{ section.settings.infinite }},
-      autoplay: {{ section.settings.autoplay }},
-      autoplaySpeed: {{ section.settings.autoplay_speed | times: 1000 }},
-      arrows: {{ section.settings.show_arrows }},
-      {% if section.settings.show_arrows %}
-        prevArrow: '.slider-arrow-prev',
-        nextArrow: '.slider-arrow-next',
-      {% endif %}
-      dots: {{ section.settings.show_dots }},
-      centerMode: {{ section.settings.center_mode }},
-      {% if section.settings.enable_fade and section.settings.slides_desktop == 1 %}
-        fade: true,
-        cssEase: 'linear',
-      {% else %}
-        fade: false,
-        cssEase: 'ease',
-      {% endif %}
-      {% if section.settings.direction == 'vertical' %}
-        vertical: true,
-      {% endif %}
-      responsive: [
-        {
-          breakpoint: 750,
-          settings: {
-            slidesToShow: {{ section.settings.slides_mobile }},
-            {% if section.settings.enable_fade and section.settings.slides_mobile == 1 %}
-              fade: true,
-              cssEase: 'linear',
-            {% else %}
-              fade: false,
-              cssEase: 'ease',
-            {% endif %}
-          }
-        }
-      ]
-    })
-  }
-  document.addEventListener('DOMContentLoaded', initSlider)
-  if (Shopify.designMode) {
-    document.addEventListener('shopify:section:load', initSlider);
-    document.addEventListener('shopify:section:reorder', initSlider);
-  }
-</script>
 
 {% schema %}
 {
@@ -305,10 +268,6 @@
     {
       "type": "header",
       "content": "Slider"
-    },
-    {
-      "type": "paragraph",
-      "content": "IMPORTANT: Due to liquid limitations, ONLY in Theme editor you need to slcik \"Save\" to apply new settings to the slider."
     },
     {
         "type": "select",

@@ -34,10 +34,6 @@
   position: relative;
 }
 
-.bundle-deals__media-item:not(:first-child) {
-  position: relative;
-}
-
 .bundle-deals__media-item:not(:first-child)::before {
   content: "+";
   font-weight: 700;

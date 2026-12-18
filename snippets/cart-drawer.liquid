@@ -510,6 +510,7 @@
   </div>
 </cart-drawer>
 
+{% if settings.enable_cart_upsell_1 %}
 <script>
   function primaryUpsellVariantChange() {
     var primaryUpsellContainer = document.querySelector('.cart-primary-upsell')
@@ -544,6 +545,7 @@
     }
   }
 </script>
+{% endif %}
 
 <script>
   function secondaryUpsellVariantChange() {

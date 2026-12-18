@@ -5,10 +5,12 @@
     {{ section.settings.intro }}
     <a class="love-button" href="{{ section.settings.shop_link | default: '#shop' }}">{{ section.settings.shop_label | escape }}</a>
   </div>
+  {%- assign priority = 'high' -%}
   {%- for block in section.blocks -%}
     <a class="love-hero__image" href="{{ block.settings.collection.url }}" {{ block.shopify_attributes }}>
       {%- if block.settings.image -%}
-        {{ block.settings.image | image_url: width: 1080 | image_tag: widths: '240, 360, 480, 640, 800, 1080', sizes: '(min-width: 900px) 33vw, 50vw', fetchpriority: 'high', alt: '' }}
+        {{ block.settings.image | image_url: width: 1080 | image_tag: widths: '240, 360, 480, 640, 800, 1080', sizes: '(min-width: 900px) 33vw, 50vw', fetchpriority: priority, alt: '' }}
+        {%- assign priority = 'auto' -%}
       {%- endif -%}
       <span>{{ block.settings.label | default: block.settings.collection.title | escape }} <span aria-hidden="true">→</span></span>
     </a>
