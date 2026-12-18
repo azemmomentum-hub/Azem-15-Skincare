@@ -67,16 +67,16 @@
         "benefits": {
           "type": "foundation_benefits",
           "settings": {
-            "label_1": "Adapts to your skin tone",
-            "label_2": "Hides imperfections",
-            "label_3": "Natural look for 16+ hours",
-            "label_4": "With SPF 15",
             "label_size": 12,
             "mobile_label_size": 11,
             "icon_1": "shopify://shop_images/foundation-benefit-1.png",
+            "label_1": "Adapts to your skin tone",
             "icon_2": "shopify://shop_images/foundation-benefit-2.png",
+            "label_2": "Hides imperfections",
             "icon_3": "shopify://shop_images/foundation-benefit-3.png",
-            "icon_4": "shopify://shop_images/foundation-benefit-4.png"
+            "label_3": "Natural look for 16+ hours",
+            "icon_4": "shopify://shop_images/foundation-benefit-4.png",
+            "label_4": "With SPF 15"
           }
         },
         "description": {
@@ -378,61 +378,61 @@
         "portrait1": {
           "type": "review",
           "settings": {
+            "photo": "shopify://shop_images/foundation-story-1.jpg",
+            "credit": "Smooche · Review summary",
             "name": "Margaret, 61",
             "rating": 5,
-            "quote": "Margaret had switched to tinted moisturiser because her usual foundation gathered around her smile lines and changed colour by lunchtime. Her daughter gave her a bottle for her birthday. What stood out to Margaret was how familiar her skin still looked in the mirror, with a more even finish.",
-            "credit": "Smooche · Review summary",
-            "photo": "shopify://shop_images/foundation-story-1.jpg"
+            "quote": "Margaret had switched to tinted moisturiser because her usual foundation gathered around her smile lines and changed colour by lunchtime. Her daughter gave her a bottle for her birthday. What stood out to Margaret was how familiar her skin still looked in the mirror, with a more even finish."
           }
         },
         "portrait2": {
           "type": "review",
           "settings": {
+            "photo": "shopify://shop_images/foundation-story-2.jpg",
+            "credit": "Smooche · Review summary",
             "name": "Jennifer, 58",
             "rating": 5,
-            "quote": "Jennifer had tried everything from pharmacy foundations to custom blends. The problem was always visible around her pores and on dry patches. She says the change she noticed with this formula was a fresher finish, and that her husband picked up on the difference too.",
-            "credit": "Smooche · Review summary",
-            "photo": "shopify://shop_images/foundation-story-2.jpg"
+            "quote": "Jennifer had tried everything from pharmacy foundations to custom blends. The problem was always visible around her pores and on dry patches. She says the change she noticed with this formula was a fresher finish, and that her husband picked up on the difference too."
           }
         },
         "portrait3": {
           "type": "review",
           "settings": {
+            "photo": "shopify://shop_images/foundation-story-3.jpg",
+            "credit": "Smooche · Review summary",
             "name": "Deborah, 53",
             "rating": 5,
-            "quote": "After more than a decade working as a makeup artist, Deborah tried this formula on her own skin. She was particularly interested in how it sat over uneven texture. She liked the way it blended across those areas and has since recommended it to clients over fifty.",
-            "credit": "Smooche · Review summary",
-            "photo": "shopify://shop_images/foundation-story-3.jpg"
+            "quote": "After more than a decade working as a makeup artist, Deborah tried this formula on her own skin. She was particularly interested in how it sat over uneven texture. She liked the way it blended across those areas and has since recommended it to clients over fifty."
           }
         },
         "portrait4": {
           "type": "review",
           "settings": {
+            "photo": "shopify://shop_images/foundation-story-4.jpg",
+            "credit": "Smooche · Review summary",
             "name": "Mia, 56",
             "rating": 5,
-            "quote": "Mia hesitated after spending months trying and returning foundations. Some changed colour during wear and others collected in fine lines. The shade guarantee persuaded her to try one more. After three months of wearing it, she says she has settled on this formula.",
-            "credit": "Smooche · Review summary",
-            "photo": "shopify://shop_images/foundation-story-4.jpg"
+            "quote": "Mia hesitated after spending months trying and returning foundations. Some changed colour during wear and others collected in fine lines. The shade guarantee persuaded her to try one more. After three months of wearing it, she says she has settled on this formula."
           }
         },
         "portrait5": {
           "type": "review",
           "settings": {
+            "photo": "shopify://shop_images/foundation-story-5.jpg",
+            "credit": "Smooche · Review summary",
             "name": "Patricia, 58",
             "rating": 5,
-            "quote": "Patricia is a retired chemist who was curious about the colour change. She watched the cream develop on her skin for about a minute and noticed a pink undertone that she usually struggles to match. When she checked again eight hours later, she says the shade still looked right.",
-            "credit": "Smooche · Review summary",
-            "photo": "shopify://shop_images/foundation-story-5.jpg"
+            "quote": "Patricia is a retired chemist who was curious about the colour change. She watched the cream develop on her skin for about a minute and noticed a pink undertone that she usually struggles to match. When she checked again eight hours later, she says the shade still looked right."
           }
         },
         "portrait6": {
           "type": "review",
           "settings": {
+            "photo": "shopify://shop_images/foundation-story-6.jpg",
+            "credit": "Smooche · Review summary",
             "name": "Susan, 62",
             "rating": 5,
-            "quote": "Susan first heard about the foundation from her daughter, who works in beauty. She wondered how a product that suited someone in her twenties would look on her own skin at sixty-two. Susan says she was pleased with the finish and how the colour held up through the day.",
-            "credit": "Smooche · Review summary",
-            "photo": "shopify://shop_images/foundation-story-6.jpg"
+            "quote": "Susan first heard about the foundation from her daughter, who works in beauty. She wondered how a product that suited someone in her twenties would look on her own skin at sixty-two. Susan says she was pleased with the finish and how the colour held up through the day."
           }
         }
       },
@@ -466,10 +466,10 @@
             "text_style": "body",
             "feature_one": "Adapts to your skin tone",
             "feature_two": "Hides imperfections",
-            "label_size": 15,
-            "mobile_label_size": 13,
             "icon_one": "shopify://shop_images/foundation-benefit-1.png",
-            "icon_two": "shopify://shop_images/foundation-benefit-2.png"
+            "icon_two": "shopify://shop_images/foundation-benefit-2.png",
+            "label_size": 15,
+            "mobile_label_size": 15
           }
         }
       },
@@ -521,10 +521,10 @@
             "text_style": "body",
             "feature_one": "Natural look for 16+ hours",
             "feature_two": "With SPF 15",
-            "label_size": 15,
-            "mobile_label_size": 13,
             "icon_one": "shopify://shop_images/foundation-benefit-1.png",
-            "icon_two": "shopify://shop_images/foundation-benefit-2.png"
+            "icon_two": "shopify://shop_images/foundation-benefit-2.png",
+            "label_size": 15,
+            "mobile_label_size": 15
           }
         }
       },
