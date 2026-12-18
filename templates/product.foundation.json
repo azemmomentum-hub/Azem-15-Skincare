@@ -1018,9 +1018,9 @@
         "faq7": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "What if I need help with a return?",
+            "heading": "Do I have to pay import duties and taxes?",
             "icon": "none",
-            "row_content": "<p>Send your order details via <a href=\"/pages/contact\">our contact form</a> and we’ll guide you through the next steps.</p>",
+            "row_content": "<p>No, you do not have to pay any import duties or taxes. We aim to provide a hassle-free shopping experience, so the price you see is the price you pay. There are no hidden fees or additional charges at delivery. This ensures that you can enjoy our products without worrying about extra costs.</p>",
             "page": ""
           }
         }
