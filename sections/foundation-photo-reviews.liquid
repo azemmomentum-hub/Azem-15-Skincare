@@ -1,7 +1,19 @@
 {% if section.blocks.size > 0 or request.design_mode %}
   {% render 'foundation-carousel' %}
   <section class="page-width photo-reviews" aria-label="Photo reviews">
-    {% if section.settings.heading != blank %}<h2>{{ section.settings.heading | escape }}</h2>{% endif %}
+    {% if section.settings.heading != blank or section.settings.circled_text != blank %}
+      <h2 class="photo-reviews__title">
+        {{ section.settings.heading | escape }}
+        {% if section.settings.circled_text != blank %}
+          <span class="photo-reviews__highlight">
+            {{- section.settings.circled_text | escape -}}
+            <svg aria-hidden="true" focusable="false" width="226" height="92" viewBox="0 0 226 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M223.164 36.9069C223.618 42.3287 221.306 47.9316 216.296 53.4861C211.282 59.0442 203.693 64.3996 193.997 69.2175C174.617 78.8478 147.203 86.1414 116.362 88.7259C85.521 91.3104 57.2753 88.6811 36.5628 82.4106C26.2005 79.2735 17.8263 75.2559 11.9575 70.6097C6.09246 65.9666 2.87988 60.8266 2.42553 55.4048C1.97118 49.983 4.2835 44.3801 9.29397 38.8255C14.3077 33.2675 21.8964 27.9121 31.592 23.0942C50.9721 13.4639 78.3863 6.17031 109.227 3.58582C140.068 1.00133 168.314 3.63062 189.027 9.90111C199.389 13.0382 207.763 17.0558 213.632 21.702C219.497 26.3451 222.71 31.4851 223.164 36.9069Z" stroke="currentColor" stroke-width="3.6"/>
+</svg>
+          </span>
+        {% endif %}
+      </h2>
+    {% endif %}
     <foundation-carousel class="review-gallery">
       <div class="fc-track" tabindex="0" role="region" aria-label="Customer photos">
         {% for block in section.blocks %}
@@ -18,7 +30,12 @@
                   {% endfor %}
                 </span>
               </div>
-              {% if block.settings.credit != blank %}<small>{{ block.settings.credit | escape }}</small>{% endif %}
+              {% if block.settings.verified_purchase %}
+                <small class="review-verified">
+                  <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm-2 15l-5-5 1.41-1.41L8 12.17l7.59-7.59L17 6l-9 9z" fill="currentColor"/></svg>
+                  Verified purchase
+                </small>
+              {% endif %}
               <p id="Review-{{ block.id }}">{{ block.settings.quote | escape | newline_to_br }}</p>
               <button type="button" aria-expanded="false" aria-controls="Review-{{ block.id }}" hidden>Read More</button>
             </div>
@@ -30,6 +47,9 @@
         <button type="button" data-next aria-label="Next review">›</button>
       </div>
     </foundation-carousel>
+    {% if section.settings.source_note != blank %}
+      <small class="fc-source">{{ section.settings.source_note | escape }}</small>
+    {% endif %}
   </section>
 {% endif %}
 
@@ -41,6 +61,16 @@
       "type": "text",
       "id": "heading",
       "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "circled_text",
+      "label": "Circled text"
+    },
+    {
+      "type": "text",
+      "id": "source_note",
+      "label": "Review source note"
     }
   ],
   "blocks": [
@@ -54,9 +84,10 @@
           "label": "Photo"
         },
         {
-          "type": "text",
-          "id": "credit",
-          "label": "Source or attribution"
+          "type": "checkbox",
+          "id": "verified_purchase",
+          "label": "Verified purchase",
+          "default": false
         },
         {
           "type": "text",

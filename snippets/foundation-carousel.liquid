@@ -136,10 +136,48 @@ foundation-carousel [hidden] { display: none !important; }
 .review-author { display: flex; align-items: center; justify-content: space-between; }
 .review-author strong { font-size: 15px; font-weight: 700; }
 .review-author span { display: flex; gap: 2px; color: #df8096; }
-.review-copy small { font-size: 11px; font-weight: 600; color: #ac4d64; letter-spacing: .5px; text-transform: uppercase; }
-.review-copy p { margin: 0; font-size: 14px; line-height: 1.55; color: #555; }
+.review-copy .review-verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: 600 11px/1.56 var(--font-body-family);
+  color: #df8096;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+.review-verified svg { flex: none; }
+.photo-reviews .photo-reviews__title {
+  margin: 15px auto 20px;
+  color: #000;
+  font: 600 36px/1.25 var(--font-heading-family);
+  letter-spacing: normal;
+  text-align: center;
+  text-transform: none;
+}
+.photo-reviews__highlight {
+  display: inline-block;
+  position: relative;
+  white-space: nowrap;
+  isolation: isolate;
+}
+.photo-reviews__highlight svg {
+  position: absolute;
+  width: 126%;
+  height: auto;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: #df8096;
+  z-index: -1;
+  pointer-events: none;
+}
+.photo-reviews .fc-source { margin-top: 16px; }
+@media (max-width: 767px) {
+  .photo-reviews .photo-reviews__title { font-size: min(30px, 9vw); }
+}
+.review-copy p { margin: 0; font-size: 16px; line-height: 1.55; color: #555; }
 .review-copy p:not(.expanded) { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
-.review-copy button { background: none; border: none; color: #ac4d64; cursor: pointer; padding: 0; font: 600 13px var(--font-body-family); }
+.review-copy button { background: none; border: none; color: #df8096; cursor: pointer; padding: 0; font: 600 13px var(--font-body-family); }
 .review-copy button:hover { text-decoration: underline; }
 .review-gallery .fc-controls button { position: absolute; top: 43%; transform: translateY(-50%); background: #f7f7f7; width: 36px; height: 36px; border: none; box-shadow: 0 2px 8px #0002; font: 24px/1 Arial,sans-serif; }
 .review-gallery [data-prev] { left: 0; }

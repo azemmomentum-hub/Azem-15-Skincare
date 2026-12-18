@@ -159,7 +159,7 @@
 .editorial-symbol--plus svg{width:19px;height:19px;stroke-width:10}
 details:not([open]) .editorial-symbol--plus svg+svg,details[open] .editorial-symbol--plus svg:first-child{display:none}
 #MainContent .editorial-pair{display:flex;align-items:center;gap:20px;font-size:15px;font-weight:600;margin-top:22px}
-.editorial-pair>span{display:flex;align-items:center;gap:9px}
+.editorial-pair>span{font-weight:600;display:flex;align-items:center;gap:9px}
 
 #MainContent .editorial-social>span{flex-shrink:0}
 #MainContent .editorial-social strong{letter-spacing:-.024em}
@@ -359,7 +359,16 @@ details:not([open]) .editorial-symbol--plus svg+svg,details[open] .editorial-sym
 @media (max-width: 749px) {
   #MainContent .image-with-text .editorial-pair { font-size: var(--pair-mobile, 13px); }
   #MainContent .image-with-text:not(.image-with-text--foundation) .editorial-pair img { width: 26px; height: 26px; }
-  #MainContent .image-with-text:has(.editorial-pair) .image-with-text__content {
+  #MainContent .image-with-text .image-with-text__text-item:has(.editorial-pair) {
+    --text-boxes-radius: 0px;
+    border-radius: 0;
+    overflow: visible;
+  }
+  #MainContent .image-with-text .image-with-text__text-item:has(.editorial-pair)::after,
+  #MainContent .image-with-text .image-with-text__content:has(.editorial-pair)::after {
+    content: none;
+  }
+  #MainContent .image-with-text .image-with-text__text-item .image-with-text__content:has(.editorial-pair) {
     border-radius: 0;
     overflow: visible;
   }
