@@ -144,7 +144,7 @@
     "show_vendor": false,
     "show_cart_note": false,
     "continue_shopping_url": "/shop",
-    "drawer_reservation": true,
+    "drawer_reservation": false,
     "drawer_free_shipping": true,
     "drawer_shipping_threshold": 20,
     "drawer_reviews": "50k+ 5-star reviews",
