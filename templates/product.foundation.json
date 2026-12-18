@@ -191,6 +191,12 @@
             "margin_bottom": 12
           }
         },
+        "custom_liquid_KJQ6UG": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"nvl-ot-note\" data-nvl-ot-note=\"1\">One-time purchase · Not a subscription · You won't be charged again</p>\n<style>.nvl-ot-note {\n    margin: 8px 0 0;\n    text-align: center;\n    font-size: 13px;\n    line-height: 1.4;\n    color: #444;\n}</style>"
+          }
+        },
         "promise": {
           "type": "product_card",
           "settings": {
@@ -335,6 +341,7 @@
         "bundles",
         "custom_liquid_MpVijB",
         "buy",
+        "custom_liquid_KJQ6UG",
         "promise",
         "collapsible_tab_EAp6c7",
         "question0",
