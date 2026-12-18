@@ -194,7 +194,7 @@
         "custom_liquid_KJQ6UG": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<p class=\"nvl-ot-note\" data-nvl-ot-note=\"1\">One-time purchase · Not a subscription · You won't be charged again</p>\n<style>.nvl-ot-note {\n    margin: 8px 0 0;\n    text-align: center;\n    font-size: 13px;\n    line-height: 1.4;\n    color: #444;\n}</style>"
+            "custom_liquid": "<p class=\"nvl-ot-note\" data-nvl-ot-note=\"1\">One-time purchase · Not a subscription · You won't be charged again</p>\n<style>.nvl-ot-note {\n    margin: 8px 0 0;\n    text-align: center;\n    font-size: 14px;\n    line-height: 1.4;\n    color: #444;\n}</style>"
           }
         },
         "promise": {
