@@ -765,7 +765,7 @@
         "row0": {
           "type": "row",
           "settings": {
-            "benefit": "Tone-adapting pigment",
+            "benefit": "Adapts to skin tone",
             "us": true,
             "others": false,
             "others_2": false,
@@ -785,7 +785,7 @@
         "row2": {
           "type": "row",
           "settings": {
-            "benefit": "16+ hour wear",
+            "benefit": "Lasts 16+ hours",
             "us": true,
             "others": false,
             "others_2": false,
@@ -795,7 +795,7 @@
         "row3": {
           "type": "row",
           "settings": {
-            "benefit": "Light texture",
+            "benefit": "Feels lightweight",
             "us": true,
             "others": false,
             "others_2": false,
@@ -805,7 +805,17 @@
         "row4": {
           "type": "row",
           "settings": {
-            "benefit": "Smooth over fine lines",
+            "benefit": "No settling in fine lines",
+            "us": true,
+            "others": false,
+            "others_2": false,
+            "others_3": false
+          }
+        },
+        "row_F46cid": {
+          "type": "row",
+          "settings": {
+            "benefit": "Skincare benefits",
             "us": true,
             "others": false,
             "others_2": false,
@@ -818,7 +828,8 @@
         "row1",
         "row2",
         "row3",
-        "row4"
+        "row4",
+        "row_F46cid"
       ],
       "settings": {
         "title": "Why Love Skin?",
@@ -838,7 +849,7 @@
         "us_label_size": 18,
         "logo_width": 90,
         "mobile_logo_width": 60,
-        "others_label": "OTHERS",
+        "others_label": "OTHER FOUNDATIONS",
         "others_label_size": 18,
         "others_logo_width": 90,
         "others_mobile_logo_width": 60,
@@ -869,8 +880,8 @@
           "settings": {
             "image": "shopify://shop_images/sm-reference-ingredient0.jpg",
             "title": "SPF 15",
-            "text": "<p>The sun protection factor shown on the original formula.</p>",
-            "cta": "Learn more",
+            "text": "<p>Helps protect skin from everyday UV exposure</p>",
+            "cta": "",
             "link": ""
           }
         },
@@ -879,8 +890,8 @@
           "settings": {
             "image": "shopify://shop_images/sm-reference-ingredient1.jpg",
             "title": "Glycerin",
-            "text": "<p>Helps retain moisture.</p>",
-            "cta": "Learn more",
+            "text": "<p>This ingredient helps skin feel hydrated and comfortable.</p>",
+            "cta": "",
             "link": ""
           }
         },
@@ -888,9 +899,9 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/sm-reference-ingredient2.jpg",
-            "title": "Adaptive pigments",
-            "text": "<p>Release colour as you blend.</p>",
-            "cta": "Learn more",
+            "title": "Color Changing Pigments",
+            "text": "<p>Adapt to your skin tone as you blend</p>",
+            "cta": "",
             "link": ""
           }
         },
@@ -898,9 +909,9 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/sm-reference-ingredient3.jpg",
-            "title": "Natural finish",
-            "text": "<p>Sheer coverage lets skin texture show through.</p>",
-            "cta": "Learn more",
+            "title": "Natural-looking coverage",
+            "text": "<p>Evens out your complexion and helps fine lines look less noticeable</p>",
+            "cta": "",
             "link": ""
           }
         },
@@ -909,8 +920,8 @@
           "settings": {
             "image": "shopify://shop_images/sm-reference-ingredient4.jpg",
             "title": "Mica",
-            "text": "<p>Catches light for a soft sheen.</p>",
-            "cta": "Learn more",
+            "text": "<p>Natural mineral pigments for a soft, healthy glow.</p>",
+            "cta": "",
             "link": ""
           }
         }
@@ -924,8 +935,8 @@
       ],
       "settings": {
         "eyebrow": "",
-        "heading": "What’s inside and how it works for your skin",
-        "intro": "<p>Colour develops as the pigments are released. Here’s a closer look at the ingredients that give the foundation its feel, coverage and finish.</p>",
+        "heading": "What's inside, and why your skin will love it",
+        "intro": "<p>The Color Changing Foundation is technology first. Adaptive pigments read your skin tone as you blend, carried in a base of skin-loving ingredients</p>",
         "panel": "#ffffff",
         "card": "#f7f7f7",
         "ink": "#151515",
