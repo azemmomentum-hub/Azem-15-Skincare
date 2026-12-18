@@ -10,6 +10,9 @@
 {% endif %}
 
 <style>
+  {% unless request.page_type == 'product' and settings.editorial_products and settings.product_font_source == 'futura_pt' %}
+    {% render 'futura-pt-font-faces' %}
+  {% endunless %}
   .drawer {
     visibility: hidden;
   }
@@ -33,6 +36,7 @@
     >
       {%- if cart == empty -%}
         <div class="drawer__inner-empty">
+          <cart-reservation hidden></cart-reservation>
           <div class="cart-drawer__warnings center{% if settings.cart_drawer_collection != blank %} cart-drawer__warnings--has-collection{% endif %}">
             <div class="cart-drawer__empty-content">
               <h2 class="cart__empty-text">{{ 'sections.cart.empty' | t }}</h2>
@@ -66,7 +70,7 @@
         </div>
       {%- endif -%}
       <div class="drawer__header">
-        <h2 class="drawer__heading">{{ 'sections.cart.title' | t }}</h2>
+        <h2 class="drawer__heading">Your Cart ({{ cart.item_count }})</h2>
         <button
           class="drawer__close"
           type="button"
@@ -76,10 +80,35 @@
           {% render 'icon-close' %}
         </button>
       </div>
-      {% if settings.enable_cart_progress_bar and cart != empty %}
-        {% render 'cart-progress-bar' %}
-      {% endif %}
+      {%- liquid
+        assign drawer_subtotal = 0
+        assign shipping_goal = settings.drawer_shipping_threshold | times: 100 | round
+        assign free_shipping = false
+      -%}
       <div class="cart-drawer-items-and-upsell">
+        {% if cart != empty %}
+          {% if settings.drawer_reservation %}
+            <cart-reservation data-minutes="{{ settings.drawer_reservation_minutes }}" hidden>
+              Your order is reserved for <span role="timer"></span>
+            </cart-reservation>
+          {% endif %}
+          {% if settings.drawer_free_shipping and shipping_goal > 0 %}
+            {% assign remaining = shipping_goal | minus: cart.total_price %}
+            <div class="drawer-shipping" role="status">
+              {% if remaining <= 0 %}
+                {% assign free_shipping = true %}
+                Your order qualifies for Free Shipping
+              {% else %}
+                Spend {{ remaining | money_without_trailing_zeros }} more to receive free shipping
+              {% endif %}
+              <div class="drawer-shipping__track" aria-hidden="true">
+                <span style="width: {{ cart.total_price | times: 100.0 | divided_by: shipping_goal | at_most: 100 }}%"></span>
+              </div>
+            </div>
+          {% elsif settings.enable_cart_progress_bar %}
+            {% render 'cart-progress-bar' %}
+          {% endif %}
+        {% endif %}
         <cart-drawer-items
           {% if cart == empty %}
             class=" is-empty"
@@ -152,12 +181,7 @@
                             {% liquid 
                               assign display_compare = false
                               assign compare_price = 0
-                              for variant in item.product.variants
-                                if variant.id == item.id 
-                                  assign current_variant = variant
-                                endif
-                              endfor
-                              
+                              assign current_variant = item.variant
                               if settings.cart_displayed_compare_prices == 'automatic'
                                 if item.original_line_price != item.final_line_price 
                                   assign display_compare = true
@@ -173,6 +197,8 @@
                                 assign display_compare = true
                                 assign compare_price = item.original_line_price
                               endif
+                              assign line_subtotal = compare_price | at_least: item.final_line_price
+                              assign drawer_subtotal = drawer_subtotal | plus: line_subtotal
                             %}
 
                             {%- if item.original_price != item.final_price and settings.cart_display_single_item_prices -%}
@@ -187,7 +213,7 @@
                                   {{ 'products.product.price.sale_price' | t }}
                                 </span>
                                 <strong class="cart-item__final-price product-option">
-                                  {{ item.final_price | money }}
+                                  {{ item.final_price | money_without_trailing_zeros }}
                                 </strong>
                               </div>
                             {%- endif -%}
@@ -278,25 +304,25 @@
                                     {{ 'products.product.price.regular_price' | t }}
                                   </span>
                                   <s class="cart-item__old-price price price--end">
-                                    {{ compare_price | money }}
+                                    {{ compare_price | money_without_trailing_zeros }}
                                   </s>
                                   <span class="visually-hidden">
                                     {{ 'products.product.price.sale_price' | t }}
                                   </span>
                                   <span class="price price--end cart-drawer__final-item-price accent-color-{{ settings.cart_price_color }}">
-                                    {{ item.final_line_price | money }}
+                                    {{ item.final_line_price | money_without_trailing_zeros }}
                                   </span>
                                 </div>
                               {%- else -%}
                                 <span class="price price--end cart-drawer__final-item-price accent-color-{{ settings.cart_price_color }}">
-                                  {{ item.original_line_price | money }}
+                                  {{ item.original_line_price | money_without_trailing_zeros }}
                                 </span>
                               {%- endif -%}
 
                               {%- if item.variant.available and item.unit_price_measurement -%}
                                 <div class="unit-price caption">
                                   <span class="visually-hidden">{{ 'products.product.price.unit_price' | t }}</span>
-                                  {{ item.variant.unit_price | money }}
+                                  {{ item.variant.unit_price | money_without_trailing_zeros }}
                                   <span aria-hidden="true">/</span>
                                   <span class="visually-hidden"
                                     >&nbsp;{{ 'accessibility.unit_price_separator' | t }}&nbsp;</span
@@ -312,17 +338,8 @@
 
                           <td class="cart-item__quantity" role="cell" headers="CartDrawer-ColumnQuantity">
                             <div class="cart-item__quantity-wrapper">
-                              <quantity-input class="quantity cart-quantity">
-                                <button class="quantity__button no-js-hidden" name="minus" type="button">
-                                  <span class="visually-hidden">
-                                    {{-
-                                      'products.product.quantity.decrease'
-                                      | t: product: item.product.title
-                                      | escape
-                                    -}}
-                                  </span>
-                                  {% render 'icon-minus' %}
-                                </button>
+                              <label class="drawer-quantity">
+                                Qty
                                 <input
                                   class="quantity__input"
                                   type="number"
@@ -341,28 +358,17 @@
                                   id="Drawer-quantity-{{ item.index | plus: 1 }}"
                                   data-index="{{ item.index | plus: 1 }}"
                                 >
-                                <button class="quantity__button no-js-hidden" name="plus" type="button">
-                                  <span class="visually-hidden">
-                                    {{-
-                                      'products.product.quantity.increase'
-                                      | t: product: item.product.title
-                                      | escape
-                                    -}}
-                                  </span>
-                                  {% render 'icon-plus' %}
-                                </button>
-                              </quantity-input>
-
+                              </label>
                               <cart-remove-button
                                 id="CartDrawer-Remove-{{ item.index | plus: 1 }}"
                                 data-index="{{ item.index | plus: 1 }}"
                               >
                                 <button
                                   type="button"
-                                  class="button button--tertiary"
+                                  class="drawer-remove"
                                   aria-label="{{ 'sections.cart.remove_title' | t: title: item.title }}"
                                 >
-                                  {% render 'icon-remove' %}
+                                  Remove
                                 </button>
                               </cart-remove-button>
                             </div>
@@ -433,24 +439,31 @@
             </cart-note>
           </details>
         {%- endif -%}
-        <div class="cart-drawer__footer" {{ block.shopify_attributes }}>
-          <div class="totals" role="status">
-            <h2 class="totals__subtotal">{{ 'sections.cart.subtotal' | t }}</h2>
-            <p class="totals__subtotal-value">{{ cart.total_price | money_with_currency }}</p>
+        {%- assign savings = drawer_subtotal | minus: cart.total_price -%}
+        <div class="drawer-summary" role="status">
+          <h3>Order Summary</h3>
+          <div><span>Subtotal</span><strong>{{ drawer_subtotal | money_without_trailing_zeros }}</strong></div>
+          {% if savings > 0 %}
+            <div><span>Discount</span><strong class="drawer-saving">−{{ savings | money_without_trailing_zeros }}</strong></div>
+          {% endif %}
+          {% for discount in cart.cart_level_discount_applications %}
+            <small>{{ discount.title | escape }}</small>
+          {% endfor %}
+          <div class="drawer-delivery">
+            <span>Shipping</span>
+            {% if free_shipping %}
+              <strong class="drawer-saving">FREE SHIPPING</strong>
+            {% else %}
+              <strong>Calculated at checkout</strong>
+            {% endif %}
           </div>
-
-          <div>
-            {%- if cart.cart_level_discount_applications.size > 0 -%}
-              <ul class="discounts list-unstyled" role="list" aria-label="{{ 'customer.order.discount' | t }}">
-                {%- for discount in cart.cart_level_discount_applications -%}
-                  <li class="discounts__discount discounts__discount--end">
-                    {%- render 'icon-discount' -%}
-                    {{ discount.title }}
-                    (-{{ discount.total_allocated_amount | money }})
-                  </li>
-                {%- endfor -%}
-              </ul>
-            {%- endif -%}
+          <div class="drawer-total">
+            <span>Total</span>
+            {% if savings > 0 %}
+              <b>{{ savings | times: 100 | divided_by: drawer_subtotal | floor }}% OFF</b>
+              <s>{{ drawer_subtotal | money_without_trailing_zeros }}</s>
+            {% endif %}
+            {{ cart.total_price | money_without_trailing_zeros }}
           </div>
         </div>
 
@@ -466,17 +479,26 @@
           <button
             type="submit"
             id="CartDrawer-Checkout"
-            class="cart__checkout-button button"
+            class="cart__checkout-button"
             name="checkout"
             form="CartDrawer-Form"
             {% if cart == empty %}
               disabled
             {% endif %}
           >
-            {{ 'sections.cart.checkout' | t }}
+            SECURE CHECKOUT
+            <svg width="17" height="18" viewBox="0 0 20 22" fill="none" aria-hidden="true" focusable="false"><rect x="3" y="9" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.5"></rect><path d="M6 9V6a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.5"></path></svg>
           </button>
         </div>
 
+        <div class="drawer-assurances">
+          {% if settings.drawer_reviews != blank %}
+            <span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m12 2 3 6.3 7 .9-5.1 4.9 1.2 7-6.1-3.3-6.1 3.3 1.2-7L2 9.2l7-.9L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>{{ settings.drawer_reviews | escape }}</span>
+          {% endif %}
+          {% if settings.drawer_guarantee != blank %}
+            <span><svg width="19" height="21" viewBox="0 0 24 26" fill="none" aria-hidden="true" focusable="false"><path d="m12 2 8 4v7c0 5-4 8-8 10-4-2-8-5-8-10V6l8-4Z" stroke="currentColor" stroke-width="1.5"></path><path d="m8 12 3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>{{ settings.drawer_guarantee | escape }}</span>
+          {% endif %}
+        </div>
         {% if settings.show_cart_payment_badges %}
           <div class="cart__badges">
             <ul class="payment-badges" role="list">

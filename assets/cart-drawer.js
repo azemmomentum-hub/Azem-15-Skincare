@@ -24,6 +24,7 @@ class CartDrawer extends HTMLElement {
   }
 
   open(triggeredBy) {
+    this.querySelector("cart-reservation")?.start();
     if (triggeredBy) this.setActiveElement(triggeredBy);
     const cartDrawerNote = this.querySelector('[id^="Details-"] summary');
     if (cartDrawerNote && !cartDrawerNote.hasAttribute('role')) this.setSummaryAccessibility(cartDrawerNote);
@@ -124,3 +125,58 @@ class CartDrawerItems extends CartItems {
 }
 
 customElements.define('cart-drawer-items', CartDrawerItems);
+
+// Keep one deadline across drawer re-renders and navigation in this tab.
+class CartReservation extends HTMLElement {
+  static key = 'cart-reservation';
+  static deadline = 0;
+
+  connectedCallback() {
+    if (!this.dataset.minutes) {
+      CartReservation.deadline = 0;
+      try {
+        sessionStorage.removeItem(CartReservation.key);
+      } catch { /* Storage may be unavailable. */ }
+    } else if (this.closest('cart-drawer').classList.contains('active')) {
+      this.start();
+    }
+  }
+
+  start() {
+    if (!this.dataset.minutes || this.interval) return;
+    const duration = Number(this.dataset.minutes) * 60000;
+    let deadline = CartReservation.deadline;
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(CartReservation.key));
+      if (saved?.duration === duration) deadline = saved.deadline;
+    } catch { /* Use the in-memory deadline. */ }
+
+    if (!deadline) {
+      deadline = Date.now() + duration;
+      try {
+        sessionStorage.setItem(CartReservation.key, JSON.stringify({ duration, deadline }));
+      } catch { /* Use the in-memory deadline. */ }
+    }
+    CartReservation.deadline = deadline;
+    const display = this.querySelector('[role="timer"]');
+    const tick = () => {
+      const seconds = Math.ceil((deadline - Date.now()) / 1000);
+      this.hidden = seconds <= 0;
+      if (this.hidden) {
+        clearInterval(this.interval);
+        return;
+      }
+      display.textContent = [Math.floor(seconds / 60), seconds % 60]
+        .map(value => String(value).padStart(2, '0')).join(':');
+    };
+    this.interval = setInterval(tick, 1000);
+    tick();
+  }
+
+  disconnectedCallback() {
+    clearInterval(this.interval);
+    this.interval = null;
+  }
+}
+
+customElements.define('cart-reservation', CartReservation);

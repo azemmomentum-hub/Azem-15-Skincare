@@ -1834,6 +1834,49 @@
         "content": "t:settings_schema.cart.settings.cart_drawer.header"
       },
       {
+        "type": "checkbox",
+        "id": "drawer_reservation",
+        "label": "Show order reservation timer",
+        "default": false,
+        "info": "Display only. This timer does not reserve inventory."
+      },
+      {
+        "type": "range",
+        "id": "drawer_reservation_minutes",
+        "label": "Reservation duration",
+        "min": 1,
+        "max": 60,
+        "step": 1,
+        "unit": "min",
+        "default": 10
+      },
+      {
+        "type": "checkbox",
+        "id": "drawer_free_shipping",
+        "label": "Show free shipping bar",
+        "default": false,
+        "info": "Replaces the general cart progress bar. Configure matching shipping rates in Shopify."
+      },
+      {
+        "type": "number",
+        "id": "drawer_shipping_threshold",
+        "label": "Free shipping threshold",
+        "default": 20,
+        "info": "After discounts, in the customer’s currency. For example, 20 means €20 or £20."
+      },
+      {
+        "type": "text",
+        "id": "drawer_reviews",
+        "label": "Review message",
+        "default": "300,000+ reviews"
+      },
+      {
+        "type": "text",
+        "id": "drawer_guarantee",
+        "label": "Guarantee message",
+        "default": "30-day money back guarantee"
+      },
+      {
         "type": "select",
         "id": "cart_displayed_compare_prices",
         "label": "Display compare prices based on",
