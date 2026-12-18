@@ -955,63 +955,63 @@
         "faq0": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "How do I apply it?",
+            "heading": "How to apply?",
             "icon": "none",
-            "row_content": "<p>Dot a little onto clean, moisturised skin and blend outwards. Give the colour a moment to develop.</p>",
+            "row_content": "<p><strong>Step 1: Create the Perfect Canvas</strong><br/>Start with moisturized skin. Smooth on your go-to primer or hydrating cream to create an even base that helps your foundation glide on seamlessly.</p><p><strong>Step 2: Build Your Base</strong><br/>Dispense one pump onto the back of your hand. Using a brush, dot foundation on your forehead, cheeks, nose, and chin. Blend outward from the center of your face using circular motions for a naturally soft, medium coverage finish with a velvety matte texture.</p><p><strong>Step 3: Customize Your Coverage</strong><br/>Want more coverage in specific areas? Layer a second application on any spots that need extra attention—blemishes, redness, or discoloration—and blend seamlessly into your base.</p><p><strong>Step 4: Lock It In</strong><br/>Brighten under-eyes with your favorite concealer, then lightly dust translucent powder across your T-zone (forehead, nose, and chin) to control shine and keep your look fresh all day.</p>",
             "page": ""
           }
         },
         "faq1": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "How many hours does it last?",
+            "heading": "How long does it last?",
             "icon": "none",
-            "row_content": "<p>Smooche describes up to 16 hours of wear. The finish depends on your skin and how you prep it.</p>",
+            "row_content": "<p>Our long-wear formula is designed to stay put for up to 16 hours without fading, oxidizing, or transferring onto clothes or masks. The breathable, lightweight texture locks onto skin while still feeling comfortable, so you get all-day coverage that looks as fresh at 8 PM as it did at 8 AM.</p>",
             "page": ""
           }
         },
         "faq2": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Can I adjust the coverage?",
+            "heading": "What's the coverage like? Can I make it lighter or heavier?",
             "icon": "none",
-            "row_content": "<p>Start with a sheer layer. Tap a little more just over the areas where you want extra coverage.</p>",
+            "row_content": "<p>You're in complete control. One pump gives you natural, \"your skin but better\" medium coverage that evens tone and softens imperfections. Need more? Layer a second application on specific areas for full coverage that still looks like skin—never cakey or heavy. It's truly customizable to your needs each day.</p>",
             "page": ""
           }
         },
         "faq3": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Is it suitable for sensitive skin?",
+            "heading": "Will it break me out or irritate sensitive skin?",
             "icon": "none",
-            "row_content": "<p>Check the ingredients on your bottle and patch test before applying a new formula to your face.</p>",
+            "row_content": "<p>Our formula is dermatologist-tested, non-comedogenic (won't clog pores), and free from harsh irritants. We've also excluded common sensitizers like parabens, sulfates, and synthetic fragrances. In fact, 88% of users in our clinical study reported improved skin texture after just 2 weeks of use—it's skincare and makeup in one.</p>",
             "page": ""
           }
         },
         "faq4": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "What does the 30-day guarantee cover?",
+            "heading": "How does the money back guarantee work?",
             "icon": "none",
-            "row_content": "<p>Smooche offers a 30-day shade-match guarantee. Contact your original retailer about returns.</p>",
+            "row_content": "<p>Find your flawless shade with zero risk. Our Color Changing Foundation comes with a complete satisfaction promise: if your shade isn't spot-on, we'll make it right with a full refund—no questions asked.<br/><br/>We know finding the perfect foundation match online can feel like a gamble. That's why we've eliminated the risk entirely. Try it on your skin, in your lighting, with your routine. If it's not your perfect match, simply let us know within 30 days and we'll process your full refund immediately.</p>",
             "page": ""
           }
         },
         "faq5": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Where do you deliver?",
+            "heading": "Where do you ship to?",
             "icon": "none",
-            "row_content": "<p>Delivery options depend on your postcode. Contact us for help with a UK delivery.</p>",
+            "row_content": "<p>We offer free worldwide shipping to 65+ countries. Please see our <a href=\"/policies/shipping-policy\" target=\"_blank\" title=\"Shipping Policy\">shipping policy</a> for your country and estimated delivery times.</p>",
             "page": ""
           }
         },
         "faq6": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Can I send my order back?",
+            "heading": "Can I return my order?",
             "icon": "none",
-            "row_content": "<p>Contact us with your order number and the item you wish to return for instructions.</p>",
+            "row_content": "<p>All returns must be postmarked within thirty (30) days of delivery. All returned items must be new, unused, and in their original packaging. See our <a href=\"/policies/refund-policy\" target=\"_blank\" title=\"Refund Policy\">return policy</a> for more information.</p>",
             "page": ""
           }
         },
