@@ -8,10 +8,6 @@
           <article {{ block.shopify_attributes }}>
             {% if block.settings.photo %}
               {{ block.settings.photo | image_url: width: 800 | image_tag: loading: 'lazy', widths: '320,480,800', sizes: '(max-width: 767px) 75vw, 320px' }}
-            {% elsif template.suffix == 'foundation' and block.id contains 'portrait' %}
-              {% assign portrait_number = block.id | split: 'portrait' | last %}
-              {% assign file = 'foundation-story-' | append: portrait_number | append: '.jpg' %}
-              <img src="{{ file | asset_url }}" width="800" height="800" loading="lazy" alt="{{ block.settings.name | escape }}">
             {% endif %}
             <div class="review-copy">
               <div class="review-author">
