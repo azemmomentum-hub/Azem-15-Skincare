@@ -1035,6 +1035,9 @@
         "faq6",
         "faq7"
       ],
+      "custom_css": [
+        ".accordion__title {font-weight: 400;}"
+      ],
       "settings": {
         "caption": "",
         "title": "Frequently asked questions",
