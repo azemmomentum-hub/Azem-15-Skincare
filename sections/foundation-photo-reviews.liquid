@@ -47,9 +47,6 @@
         <button type="button" data-next aria-label="Next review">›</button>
       </div>
     </foundation-carousel>
-    {% if section.settings.source_note != blank %}
-      <small class="fc-source">{{ section.settings.source_note | escape }}</small>
-    {% endif %}
   </section>
 {% endif %}
 
@@ -66,11 +63,6 @@
       "type": "text",
       "id": "circled_text",
       "label": "Circled text"
-    },
-    {
-      "type": "text",
-      "id": "source_note",
-      "label": "Review source note"
     }
   ],
   "blocks": [
