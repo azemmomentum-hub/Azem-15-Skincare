@@ -244,12 +244,12 @@
             "icon": "none",
             "collapse_icon": "plus",
             "display_top_border": false,
-            "open": true,
-            "content": "<p>The pale cream releases micro-encapsulated pigments as you blend, developing a tint for fair to medium complexions. It evens the look of redness and softens the appearance of imperfections for a finish that looks like skin.</p>",
+            "open": false,
+            "content": "<p>Our adaptive pigment formula removes the need to choose a shade. As you blend, micro-encapsulated pigments react to your skin’s warmth and undertones, shifting within seconds to match your unique complexion. Made for fair to medium tones, it evens redness, blurs imperfections, and melts into the skin for a seamless, second-skin finish.</p>",
             "page": "",
+            "content_liquid": "<ul class=\"accordion-benefits\" role=\"list\">\n  <li><img src=\"{{ 'foundation-benefit-1.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>Adapts to your skin tone</span></li>\n  <li><img src=\"{{ 'foundation-benefit-2.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>Hides imperfections</span></li>\n  <li><img src=\"{{ 'foundation-benefit-3.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>Natural look for 16+ hours</span></li>\n  <li><img src=\"{{ 'foundation-benefit-4.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>With SPF 15</span></li>\n</ul>",
             "margin_top": 0,
-            "margin_bottom": 0,
-            "content_liquid": "<ul class=\"accordion-benefits\" role=\"list\">\n  <li><img src=\"{{ 'foundation-benefit-1.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>Adapts to your skin tone</span></li>\n  <li><img src=\"{{ 'foundation-benefit-2.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>Softens the look of imperfections</span></li>\n  <li><img src=\"{{ 'foundation-benefit-3.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>Natural finish for up to 16 hours</span></li>\n  <li><img src=\"{{ 'foundation-benefit-4.svg' | asset_url }}\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><span>With SPF 15</span></li>\n</ul>"
+            "margin_bottom": 0
           }
         },
         "question1": {
@@ -261,11 +261,11 @@
             "collapse_icon": "plus",
             "display_top_border": true,
             "open": false,
-            "content": "<p>Our Colour Changing Foundation is designed for fair to medium complexions. Check the range below, then blend a small amount along your jawline to see how it settles in daylight.</p>",
+            "content": "<p>Our Color Changing Foundation is suitable for all skin tones above and in between.</p>",
             "page": "",
+            "content_liquid": "<img class=\"accordion__image\" src=\"{{ 'foundation-accordion-shades.png' | asset_url }}\" alt=\"Foundation swatches for fair to medium skin tones\" width=\"800\" height=\"217\" loading=\"lazy\">",
             "margin_top": 0,
-            "margin_bottom": 0,
-            "content_liquid": "<img class=\"accordion__image\" src=\"{{ 'foundation-accordion-shades.png' | asset_url }}\" alt=\"Foundation swatches for fair to medium skin tones\" width=\"800\" height=\"217\" loading=\"lazy\">"
+            "margin_bottom": 0
           }
         },
         "question2": {
@@ -279,6 +279,7 @@
             "open": false,
             "content": "<p><strong>Step 1: Prep your skin</strong><br/>Start with moisturiser or primer so the foundation blends evenly.</p><p><strong>Step 2: Blend your base</strong><br/>Dispense one pump onto the back of your hand. Dot it onto your forehead, cheeks, nose and chin, then blend outwards in small circles with a brush.</p><p><strong>Step 3: Add coverage where you need it</strong><br/>Blend a thin second layer over any redness, blemishes or uneven areas.</p><p><strong>Step 4: Set the finish</strong><br/>Add concealer under your eyes if you like, then lightly dust translucent powder over your T-zone to reduce shine.</p>",
             "page": "",
+            "content_liquid": "",
             "margin_top": 0,
             "margin_bottom": 0
           }
@@ -294,6 +295,7 @@
             "open": false,
             "content": "<p>Find your flawless shade with zero risk. Our Color Changing Foundation comes with a complete satisfaction promise: if your shade isn't spot-on, we'll make it right with a full refund—no questions asked.</p><p>We know finding the perfect foundation match online can feel like a gamble. That's why we've eliminated the risk entirely. Try it on your skin, in your lighting, with your routine. If it's not your perfect match, simply let us know within 30 days and we'll process your full refund immediately.</p>",
             "page": "",
+            "content_liquid": "",
             "margin_top": 0,
             "margin_bottom": 0
           }
@@ -309,6 +311,7 @@
             "open": false,
             "content": "<p><strong>Revitalizing ingredients</strong></p><ol><li><strong>Glycerin</strong>: Skin-loving glycerin for all-day hydration</li><li><strong>Mica</strong>: Natural mineral pigments for a soft, healthy glow</li><li><strong>Vitamin E</strong>: Nourishes and protects with skin-soothing Vitamin E</li></ol><p>Full list: Water, Titanium Dioxide, Alumina, Silica, Propylene Glycol, Ethylhexyl Palmitate, Isononyl Isononanoate, Glycerin, Peg-30 Dipolyhydroxystearate, Cetyl Peg/Ppg-10/1 Dimethicone, Triethylhexanoin, Mica, C12-15 Alkyl Benzoate, Disteardimonium Hectorite, Ci 77491, Ci 77492, Ci 77499, Tocopheryl Acetate, Phenoxyethanol, Ethylhexylglycerin, Parfum</p>",
             "page": "",
+            "content_liquid": "",
             "margin_top": 0,
             "margin_bottom": 0
           }
@@ -324,6 +327,7 @@
             "open": false,
             "content": "<p>Fast & Free Delivery to the UK!<br/><br/>This item is in stock at our warehouse, so your order ships domestically instead of internationally.<br/><br/>Returns<br/>All returns must be postmarked within thirty (30) days of delivery. All returned items must be new, unused, and in their original packaging. See our return policy for more information.</p>",
             "page": "",
+            "content_liquid": "",
             "margin_top": 0,
             "margin_bottom": 0
           }
