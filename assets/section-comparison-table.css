@@ -122,3 +122,99 @@
 .comparison-table__text {
   color: rgb(var(--color-foreground));
 }
+
+#MainContent .comparison-table--foundation {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+#MainContent .comparison-table--foundation.comparison-table--three-columns {
+  table-layout: fixed;
+}
+
+.comparison-table--foundation.comparison-table--three-columns thead th:first-child {
+  width: 34%;
+}
+
+.comparison-table--foundation.comparison-table--three-columns thead th:nth-child(2) {
+  width: 28%;
+}
+
+#MainContent .comparison-table--foundation tbody {
+  box-shadow: none;
+}
+
+#MainContent .comparison-table--foundation thead {
+  border: 0;
+}
+
+#MainContent .comparison-table--foundation thead th {
+  border-bottom: 2px solid #151515;
+  overflow-wrap: anywhere;
+}
+
+#MainContent .comparison-table--foundation thead th.comparison-table__logo {
+  max-width: none;
+  background: var(--rose, #df8096);
+  color: white;
+  border-color: transparent;
+  border-radius: 11px 11px 0 0;
+}
+
+.comparison-table--foundation thead img {
+  max-width: 100%;
+  height: auto;
+}
+
+#MainContent .comparison-table--foundation tbody td {
+  box-shadow: none;
+  border-bottom: 1px solid #d7d7d7;
+}
+
+#MainContent .comparison-table--foundation tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+#MainContent .comparison-table--foundation .comparison-table__row-name {
+  width: auto;
+  letter-spacing: normal;
+}
+
+#MainContent .comparison-table--foundation tbody td:nth-child(2) {
+  background: color-mix(in srgb, var(--rose, #df8096) 6%, transparent);
+}
+
+.comparison-table__status-icon {
+  display: block;
+  margin-inline: auto;
+}
+
+@media (max-width: 749px) {
+  .comparison-table--foundation.comparison-table--three-columns thead th:first-child {
+    width: 33%;
+  }
+
+  .comparison-table--foundation.comparison-table--three-columns thead th:nth-child(2) {
+    width: 29%;
+  }
+
+  #MainContent .comparison-table--foundation thead th {
+    height: 64px;
+  }
+
+  .comparison-table--foundation thead img {
+    max-width: min(100%, var(--mobile-logo-width));
+  }
+
+  .comparison-table--foundation .comparison-table__competitor-label {
+    display: inline-block;
+    max-width: 12ch;
+    text-wrap: balance;
+  }
+
+  .comparison-table__status-icon--yes {
+    width: 16px;
+    height: 16px;
+  }
+}
