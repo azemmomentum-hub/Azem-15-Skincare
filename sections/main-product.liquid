@@ -364,7 +364,7 @@
                     {% if block.settings.collapse_icon == 'carret' %}
                       {% render 'icon-caret' %}
                     {% else %}
-                      {% if section.settings.reference_icons %}<span class="editorial-symbol editorial-symbol--plus" aria-hidden="true">{% render 'editorial-icon', symbol: 'plus' %}{% render 'editorial-icon', symbol: 'minus' %}</span>{% else %}{% render 'icon-plus' %}{% endif %}
+                      {% render 'icon-plus' %}
                     {% endif %}
                   </summary>
                 </details>
@@ -6706,12 +6706,6 @@
       "unit": "px",
       "label": "t:sections.all.padding.padding_bottom",
       "default": 36
-    },
-    {
-      "type": "checkbox",
-      "id": "reference_icons",
-      "label": "Use reference icons",
-      "default": false
     }
   ]
 }
