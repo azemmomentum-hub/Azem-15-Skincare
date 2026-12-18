@@ -587,10 +587,10 @@
         "custom_section_gradient_background": ""
       }
     },
-    "finish": {
-      "type": "icons-with-content",
+    "image_with_text_pdcwRx": {
+      "type": "image-with-text",
       "blocks": {
-        "heading": {
+        "heading_BCPiqY": {
           "type": "heading",
           "settings": {
             "heading": "How does it work?",
@@ -598,79 +598,44 @@
             "heading_size": "h1"
           }
         },
-        "image": {
-          "type": "image",
+        "text_LfQBRT": {
+          "type": "text",
           "settings": {
-            "image": "shopify://shop_images/sm-reference-science.jpg",
-            "motion": "https://cdn.shopify.com/videos/c/vp/93dfefa0ab104f04925e2d1ca1e76988/93dfefa0ab104f04925e2d1ca1e76988.HD-1080p-7.2Mbps-98998981.mp4",
-            "mobile_motion": "https://cdn.shopify.com/videos/c/vp/93dfefa0ab104f04925e2d1ca1e76988/93dfefa0ab104f04925e2d1ca1e76988.HD-720p-4.5Mbps-98998981.mp4"
-          }
-        },
-        "feature0": {
-          "type": "icon",
-          "settings": {
-            "icon": "eye",
-            "title": "Blend to reveal the tint",
-            "text": "<p>The pale cream develops its tint as it spreads. Check the finish in natural light.</p>",
-            "symbol": "line0"
-          }
-        },
-        "feature1": {
-          "type": "icon",
-          "settings": {
-            "icon": "heart",
-            "title": "Build coverage in thin layers",
-            "text": "<p>Blend a light layer first and add a second only where you want to soften the look of uneven tone.</p>",
-            "symbol": "line1"
-          }
-        },
-        "feature2": {
-          "type": "icon",
-          "settings": {
-            "icon": "star",
-            "title": "Finish to suit your routine",
-            "text": "<p>For a more matte finish, lightly powder areas where you tend to get shine.</p>",
-            "symbol": "line2"
-          }
-        },
-        "link": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop the foundation",
-            "button_link": "#MainContent",
-            "source_note": "*In an eight-week Smooche customer panel, 97% reported an immediate shade match."
+            "text": "<p>Our Skin-Tone Adapting Foundation uses intelligent mineral pigments that adjust as you blend.</p><p>At first touch, the pigments look soft and neutral. As you smooth the formula across your skin, these micro-pigments disperse and warm up, revealing the natural blend of tones your complexion needs.</p><p>The result? A finish that looks like your skin—just more even, smoother, and perfectly balanced. No guesswork. No harsh lines. Just effortless, self-adjusting coverage that melts into your unique tone.</p>",
+            "text_style": "body",
+            "feature_one": "Natural look for 16+ hours",
+            "feature_two": "With SPF 15"
           }
         }
       },
       "block_order": [
-        "heading",
-        "image",
-        "feature0",
-        "feature1",
-        "feature2",
-        "link"
+        "heading_BCPiqY",
+        "text_LfQBRT"
       ],
       "settings": {
-        "color_scheme": "background-1",
-        "icon_size": "s",
-        "icon_position": "next-to-text",
-        "icon_color": "accent-2",
-        "icon_heading_size": "h3",
-        "icon_text_alignment": "left",
-        "icons_desktop_layout": "1-column",
-        "icons_mobile_layout": "1-column",
+        "foundation_application_image": false,
+        "image": "shopify://shop_images/Korean_Color_Changing_Foundation_-_Product_images_photos.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
         "desktop_content_alignment": "left",
-        "layout": "text_first",
-        "mobile_layout": "image_first",
-        "hide_content_on_mobile": false,
-        "padding_top": 80,
-        "padding_bottom": 80,
-        "custom_colors_background": "#ffffff",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "section_color_scheme": "background-1",
+        "mobile_direction": "normal",
+        "mobile_image_quanlity": "2",
+        "mobile_content_alignment": "left",
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_colors_background": "#2e2a39",
         "custom_gradient_background": "",
-        "custom_colors_text": "#2e2a39",
+        "custom_colors_text": "#ffffff",
         "custom_colors_solid_button_background": "#dd1d1d",
         "custom_colors_solid_button_text": "#ffffff",
-        "feature_style": "science"
+        "custom_colors_outline_button": "#dd1d1d",
+        "custom_section_colors_background": "#ffffff",
+        "custom_section_gradient_background": ""
       }
     },
     "method": {
@@ -680,18 +645,18 @@
           "type": "item",
           "settings": {
             "label": "First Blend",
-            "title": "A smooth finish from the first blend",
-            "text": "<p>The cream starts out white and develops colour as you blend, giving you a more even-looking complexion in seconds.</p>",
+            "title": "Flawless From the First Blend",
+            "text": "<p>It goes on white and adapts to your skin tone as you blend, so your complexion looks even in seconds.</p>",
             "symbol": "step0",
-            "points": "Colour changes as you blend\nOne shade for fair to medium skin\nSoftens the look of lines and blemishes\nUp to 16 hours of wear without an orange cast\nSPF 15 in the formula"
+            "points": "Instantly adapts to your skin tone\nNo more guessing shades\nFine lines and blemishes look softer right away\nStays put for 16+ hours, with no creasing or orange by lunch\nSPF 15 for everyday sun protection"
           }
         },
         "item1": {
           "type": "item",
           "settings": {
             "label": "1 month",
-            "title": "Skin that feels hydrated",
-            "text": "<p>Glycerin helps hold moisture under your foundation, keeping your base comfortable throughout the day.</p>",
+            "title": "Comfortable, Hydrated Skin",
+            "text": "<p>Glycerin keeps your skin hydrated under coverage, so it feels comfortable from morning to night, every day.</p>",
             "symbol": "step1",
             "points": ""
           }
@@ -700,8 +665,8 @@
           "type": "item",
           "settings": {
             "label": "2 months",
-            "title": "Adjust your coverage",
-            "text": "<p>Apply a little more around the nose or cheeks where you want a more even look.</p>",
+            "title": "Healthier-Looking Bare Skin",
+            "text": "<p>The Korean skincare ingredients start to show on your bare skin, which looks more even and rested.</p>",
             "symbol": "step2",
             "points": ""
           }
@@ -710,8 +675,8 @@
           "type": "item",
           "settings": {
             "label": "3+ months",
-            "title": "A lighter hand with coverage",
-            "text": "<p>You may find yourself using a smaller amount and saving extra coverage for just a few areas.</p>",
+            "title": "Less Makeup Needed",
+            "text": "<p>Your skin looks so good underneath that you find yourself reaching for less coverage.</p>",
             "symbol": "step3",
             "points": ""
           }
@@ -725,7 +690,7 @@
       ],
       "settings": {
         "eyebrow": "",
-        "heading": "From the first blend to your everyday routine",
+        "heading": "What Should I Expect From Consistent Use of the Color Changing Foundation?",
         "intro": "",
         "panel": "#ffffff",
         "card": "#fdf0f3",
@@ -746,9 +711,9 @@
           "type": "item",
           "settings": {
             "label": "97%",
-            "title": "Felt the shade matched right away",
-            "text": "<p>Smooche’s eight-week customer panel</p>",
-            "cta": "Learn more",
+            "title": "Said it instantly matched their skin tone",
+            "text": "<p>Based on an eight-week independent customer panel</p>",
+            "cta": "",
             "link": ""
           }
         },
@@ -756,9 +721,9 @@
           "type": "item",
           "settings": {
             "label": "98%",
-            "title": "Saw a more even complexion",
-            "text": "<p>Smooche’s eight-week customer panel</p>",
-            "cta": "Learn more",
+            "title": "Said their blemishes became invisible",
+            "text": "<p>Based on an eight-week independent customer panel</p>",
+            "cta": "",
             "link": ""
           }
         },
@@ -766,9 +731,9 @@
           "type": "item",
           "settings": {
             "label": "95%",
-            "title": "Liked how light it felt",
-            "text": "<p>Smooche’s eight-week customer panel</p>",
-            "cta": "Learn more",
+            "title": "Loved that it didn’t feel heavy or mask-like",
+            "text": "<p>Based on an eight-week independent customer panel</p>",
+            "cta": "",
             "link": ""
           }
         }
@@ -778,7 +743,6 @@
         "item1",
         "item2"
       ],
-      "disabled": true,
       "settings": {
         "eyebrow": "",
         "heading": "Loved by customers. Backed by results.",
@@ -1177,7 +1141,7 @@
     "main",
     "looks",
     "blend",
-    "finish",
+    "image_with_text_pdcwRx",
     "method",
     "figures",
     "compare",
