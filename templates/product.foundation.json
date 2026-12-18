@@ -536,65 +536,6 @@
         "heading": ""
       }
     },
-    "fit": {
-      "type": "multicolumn",
-      "blocks": {
-        "tone": {
-          "type": "column",
-          "settings": {
-            "title": "Fair to medium skin tones",
-            "text": "<p>Test a little along your jawline to check the match.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "layers": {
-          "type": "column",
-          "settings": {
-            "title": "Buildable coverage",
-            "text": "<p>Blend one light layer and add more only where you need it.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "finish": {
-          "type": "column",
-          "settings": {
-            "title": "A natural finish",
-            "text": "<p>Apply over moisturised skin and blend outwards for an even result.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "tone",
-        "layers",
-        "finish"
-      ],
-      "settings": {
-        "title": "Is this foundation right for you?",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "button_label": "Button label",
-        "button_link": "",
-        "color_scheme": "background-1",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "slider_preview": true,
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "custom_colors_background": "#ffffff",
-        "custom_gradient_background": "",
-        "custom_colors_text": "#2e2a39",
-        "custom_colors_solid_button_background": "#dd1d1d",
-        "custom_colors_solid_button_text": "#ffffff"
-      }
-    },
     "blend": {
       "type": "image-with-text",
       "blocks": {
@@ -609,10 +550,10 @@
         "body": {
           "type": "text",
           "settings": {
-            "text": "<p>Blend the cream over moisturised skin and watch the shade develop as you work. Start with sheer coverage, then apply a little more where you want a more even finish.</p>",
+            "text": "<p>Meet the foundation that takes the guesswork out of beauty. Our color-changing formula adjusts seamlessly to fair to medium skin tones, giving you a radiant, natural finish that looks like your skin, only better. It blurs imperfections, softens fine lines, and neutralizes redness in seconds, all while protecting with SPF 15. One shade, endless confidence. Just apply, blend, and watch the transformation.</p>",
             "text_style": "body",
-            "feature_one": "Builds in thin layers",
-            "feature_two": "Blends into a skin-like finish"
+            "feature_one": "Adapts to your skin tone",
+            "feature_two": "Hides imperfections"
           }
         }
       },
@@ -621,7 +562,8 @@
         "body"
       ],
       "settings": {
-        "foundation_application_image": true,
+        "foundation_application_image": false,
+        "image": "shopify://shop_images/edt.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -1234,7 +1176,6 @@
   "order": [
     "main",
     "looks",
-    "fit",
     "blend",
     "finish",
     "method",
