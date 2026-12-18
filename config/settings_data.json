@@ -124,6 +124,7 @@
     "accent_icons": "accent-2",
     "brand_headline": "",
     "brand_description": "<p></p>",
+    "brand_image": "shopify://shop_images/love-skin-logo.png",
     "brand_image_width": 100,
     "social_facebook_link": "",
     "social_instagram_link": "",
@@ -143,6 +144,8 @@
     "show_vendor": false,
     "show_cart_note": false,
     "continue_shopping_url": "/shop",
+    "drawer_free_shipping": true,
+    "drawer_reviews": "50k+ 5-star reviews",
     "show_cart_payment_badges": false,
     "enabled_cart_payment_types": "",
     "cart_trust_badges_width": 100,
@@ -163,6 +166,7 @@
     "cart_upsell_2_title": "Special Offer",
     "cart_upsell_2_desc": "",
     "cart_upsell_2_btn_label": "+ Add",
+    "editorial_products": true,
     "checkout_accent_color": "#dd1d1d",
     "checkout_button_color": "#dd1d1d",
     "sections": {
@@ -233,9 +237,7 @@
         }
       }
     },
-    "content_for_index": [],
-    "brand_image": "shopify://shop_images/love-skin-logo.png",
-    "editorial_products": true
+    "content_for_index": []
   },
   "presets": {
     "Default": {
