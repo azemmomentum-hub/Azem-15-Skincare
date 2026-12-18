@@ -1084,8 +1084,8 @@
           "type": "icon",
           "settings": {
             "icon": "heart",
-            "title": "Watch the colour develop",
-            "text": "<p>Watch the tint develop on your skin as you blend.</p>",
+            "title": "Instant result",
+            "text": "<p>Always an instant effect</p>",
             "symbol": "feature0"
           }
         },
@@ -1093,8 +1093,8 @@
           "type": "icon",
           "settings": {
             "icon": "star",
-            "title": "A community of over a million",
-            "text": "<p>Smooche’s foundation has found a following around the world.</p>",
+            "title": "Trusted by 1,000,000+",
+            "text": "<p>Loved by so many others</p>",
             "symbol": "feature1"
           }
         },
@@ -1102,8 +1102,8 @@
           "type": "icon",
           "settings": {
             "icon": "chat_bubble",
-            "title": "Vegan and cruelty-free",
-            "text": "<p>Part of the Smooche approach to everyday makeup.</p>",
+            "title": "Ethical",
+            "text": "<p>Cruelty free and vegan</p>",
             "symbol": "feature2"
           }
         },
