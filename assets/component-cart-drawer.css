@@ -184,7 +184,6 @@ cart-drawer {
 }
 
 .cart-drawer thead {
-  display: inline-table;
   width: 100%;
   position: sticky;
   top: 0;
@@ -212,10 +211,6 @@ cart-drawer {
   grid-template: repeat(2, auto) / repeat(4, 1fr);
   gap: 1rem 1.5rem;
   margin-bottom: 0;
-}
-
-.cart-drawer .cart-item:last-child {
-  margin-bottom: 1rem;
 }
 
 .cart-drawer .cart-item__media {

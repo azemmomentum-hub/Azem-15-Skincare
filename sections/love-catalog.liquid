@@ -9,7 +9,9 @@
     </div>
     <ul class="love-catalog__grid" role="list">
       {%- for product in catalog.products limit: section.settings.limit -%}
-        <li>{% render 'card-product', card_product: product, media_aspect_ratio: 'square', show_secondary_image: true, show_vendor: true, show_rating: false, lazy_load: true, section_id: section.id %}</li>
+        {%- assign lazy_card = true -%}
+        {%- if forloop.first and section.index == 1 and request.page_type != 'product' -%}{%- assign lazy_card = false -%}{%- endif -%}
+        <li>{% render 'card-product', card_product: product, media_aspect_ratio: 'square', show_secondary_image: true, show_vendor: true, show_rating: false, lazy_load: lazy_card, section_id: section.id %}</li>
       {%- endfor -%}
     </ul>
   </section>

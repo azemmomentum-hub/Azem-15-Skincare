@@ -33,7 +33,6 @@ summary {
   text-decoration: underline;
   text-underline-offset: 0.3rem;
 }
-.link-with-icon,
 .nowrap {
   white-space: nowrap;
 }
@@ -428,8 +427,7 @@ body {
   height: auto;
   clip: auto;
 }
-.icon-arrow,
-.title-wrapper-with-link .link-with-icon svg {
+.icon-arrow {
   width: 1.5rem;
 }
 .full-width-link {
@@ -638,18 +636,6 @@ ul:empty {
 a:not([href]) {
   cursor: not-allowed;
 }
-.link-with-icon {
-  display: inline-flex;
-  font-size: 1.4rem;
-  font-weight: 600;
-  letter-spacing: 0.1rem;
-  text-decoration: none;
-  margin-bottom: 4.5rem;
-}
-.link-with-icon .icon {
-  width: 1.5rem;
-  margin-left: 1rem;
-}
 .circle-divider::after {
   content: "\2022";
   margin: 0 1.3rem 0 1.5rem;
@@ -852,12 +838,6 @@ summary::-webkit-details-marker {
 .title-wrapper--self-padded-tablet-down {
   padding-left: 1.5rem;
   padding-right: 1.5rem;
-}
-.title-wrapper-with-link .link-with-icon {
-  margin: 0;
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
 }
 .title-wrapper-with-link a {
   color: rgb(var(--color-link));

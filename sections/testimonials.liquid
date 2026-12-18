@@ -40,11 +40,6 @@
         <h2 class="title {{ section.settings.heading_size }}">
           {{ section.settings.title | escape }}
         </h2>
-        {%- if section.settings.button_label != blank and show_mobile_slider -%}
-          <a href="{{ section.settings.button_link }}" class="link underlined-link large-up-hide">
-            {{- section.settings.button_label | escape -}}
-          </a>
-        {%- endif -%}
       </div>
     {%- endunless -%}
     {% if section.settings.trust_preview != blank %}
@@ -208,14 +203,9 @@
           {%- if block.settings.image == blank and block.settings.title == blank and block.settings.text == blank -%}
             {%- assign empty_column = ' multicolumn-list__item--empty' -%}
           {%- endif -%}
-          {% assign image_blank_class = '' %}
-          {% if block.settings.image == blank %}
-            {% assign image_blank_class = 'testimonial-card__info--image-blank' %}
-          {% endif %}
-
           <li
             id="Slide-{{ section.id }}-{{ forloop.index }}"
-            class="multicolumn-list__item grid__item{% if section.settings.swipe_on_mobile %} slider__slide{% endif %}{% if section.settings.column_alignment == 'center' %} center{% endif %}{{ empty_column }}"
+            class="multicolumn-list__item grid__item{% if section.settings.column_alignment == 'center' %} center{% endif %}{{ empty_column }}"
             {{ block.shopify_attributes }}
           >
             <div class="multicolumn-card content-container testimonial-card">

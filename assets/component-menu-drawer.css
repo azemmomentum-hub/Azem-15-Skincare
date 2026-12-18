@@ -107,15 +107,10 @@ details[open].menu-opening > .menu-drawer__submenu {
 
 .menu-drawer__inner-container {
   position: relative;
-  height: 100%;
 }
 
 .menu-drawer__navigation-container {
   height: 100%;
-}
-
-.menu-drawer__navigation {
-  padding: 5.6rem 0;
 }
 
 .menu-drawer__inner-submenu {
@@ -141,7 +136,6 @@ details[open].menu-opening > .menu-drawer__submenu {
 }
 
 .menu-drawer__menu-item {
-  padding: 1.1rem 3.2rem;
   text-decoration: none;
   font-size: 1.8rem;
 }
@@ -236,7 +230,6 @@ header-drawer .js .menu-drawer__submenu .menu-drawer__submenu {
 }
 
 .menu-drawer__utility-links {
-  padding: 2rem;
   background-color: rgba(var(--color-foreground), 0.03);
 }
 
@@ -261,7 +254,6 @@ header-drawer .js .menu-drawer__submenu .menu-drawer__submenu {
 }
 
 .menu-drawer .list-social {
-  justify-content: flex-start;
   margin-left: -1.25rem;
   margin-top: 2rem;
 }

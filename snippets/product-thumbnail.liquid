@@ -26,6 +26,10 @@
 {% endcomment %}
 
 {%- liquid
+  assign image_priority = 'auto'
+  if request.page_type == 'product' and position == 1 and is_duplicate != true and lazy_load == false
+    assign image_priority = 'high'
+  endif
   unless lazy_load == false
     assign lazy = 'lazy'
   endunless
@@ -166,6 +170,7 @@
       {% else %}
         {{ media.preview_image | image_url: width: 1946 | image_tag:
           class: image_class,
+          fetchpriority: image_priority,
           loading: lazy,
           sizes: sizes,
           widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946'

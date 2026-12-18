@@ -110,7 +110,7 @@
           <img
             src="{{ section.settings.content_bg_image | image_url }}"
             {% if section.settings.content_bg_image.alt != blank %}
-              alt="{{ section.settings.image.alt | escape }}"
+              alt="{{ section.settings.content_bg_image.alt | escape }}"
             {% else %}
               role="presentation"
             {% endif %}

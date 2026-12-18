@@ -1,6 +1,8 @@
 {{ 'section-logo-list.css' | asset_url | stylesheet_tag }}
-{{ 'slick.css' | asset_url | stylesheet_tag }}
-{{ 'slick-theme.css' | asset_url | stylesheet_tag }}
+{% if section.settings.swipe_on_mobile %}
+  {{ 'slick.css' | asset_url | stylesheet_tag }}
+  {{ 'slick-theme.css' | asset_url | stylesheet_tag }}
+{% endif %}
 
 {%- style -%}
   .section-{{ section.id }}-padding {
@@ -42,7 +44,18 @@
           </h2>
         </div>
       {% endif %}
-      <div class="logo-list logo-list-{{ section.id }}">
+      <div class="logo-list logo-list-{{ section.id }}"
+        {% if section.settings.swipe_on_mobile %}
+          data-theme-slick='{
+            "slidesToShow": {{ section.settings.columns_mobile }},
+            "autoplay": {{ section.settings.autoplay }},
+            "autoplaySpeed": {{ section.settings.autoplay_speed | times: 1000 }},
+            "dots": {{ section.settings.show_dots }},
+            "arrows": false,
+            "mobileFirst": true
+          }'
+        {% endif %}
+      >
         {% for block in section.blocks %}
           <{% if block.settings.link != blank %}a href="{{ block.settings.link }}" {% if block.settings.target_blank %}target="_blank" rel="noreferrer"{% endif %} {% else %}div{% endif %} class="logo-list__item{% if section.settings.gray_logos %} logo-list__item--gray{% endif %}">
             {% if block.settings.image != blank %}
@@ -66,31 +79,6 @@
     </div>
   </div>
 </div>
-
-{% if section.settings.swipe_on_mobile %}
-<script>
-  function mobileSlider() {
-    $(".logo-list-{{ section.id }}").slick({
-      slidesToShow: {{ section.settings.columns_mobile }},
-      slidesToScroll: 1,
-      mobileFirst: true,
-      autoplay: {{ section.settings.autoplay }},
-      autoplaySpeed: {{ section.settings.autoplay_speed | times: 1000 }},
-      dots: {{ section.settings.show_dots }},
-      arrows: false,
-      responsive: [
-        {
-          breakpoint: 750,
-          settings: 'unslick'
-        }
-      ]
-    })
-  }
-
-  document.addEventListener('DOMContentLoaded', mobileSlider);
-  window.addEventListener("resize", mobileSlider);
-</script>
-{% endif %}
 
 {% schema %}
 {
@@ -210,10 +198,6 @@
       "step": 10,
       "default": 50,
       "label": "Mobile logo height"
-    },
-    {
-      "type": "paragraph",
-      "content": "IMPORTANT: Due to liquid limitations, ONLY in Theme editor you need to save (to get the frame to refresh) after changing certain settings to display the slider."
     },
     {
       "type": "checkbox",

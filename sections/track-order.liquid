@@ -60,13 +60,20 @@
   </div>
 </div>
 
-<!-- Script code can be put in the bottom of the page, wait until the page is loaded then execute. -->
-<script type="text/javascript" src="//www.17track.net/externalcall.js"></script>
+<script defer src="https://www.17track.net/externalcall.js"></script>
 <script type="text/javascript">
   function doTrack() {
       var num = document.getElementById("YQNum").value;
       if(num===""){
           alert("Enter your number.");
+          return;
+      }
+      if (!window.YQV5?.trackSingle) {
+          if (document.readyState !== 'complete') {
+              window.addEventListener('load', doTrack, { once: true });
+          } else {
+              alert('Tracking is temporarily unavailable. Please try again.');
+          }
           return;
       }
       YQV5.trackSingle({

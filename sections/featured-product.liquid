@@ -24,7 +24,9 @@
 
 {%- endstyle -%}
 
-<script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
+{% unless settings.cart_type == 'drawer' %}
+  <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
+{% endunless %}
 
 <link rel="stylesheet" href="{{ 'component-deferred-media.css' | asset_url }}" media="print" onload="this.media='all'">
 
@@ -59,7 +61,7 @@
   >
 {%- endif -%}
 
-<section class="color-scheme-{{ section.id }} color-{{ section.settings.color_scheme }} {% if section.settings.secondary_background %}background-secondary{% else %}gradient{% endif %} {{ section.settings.visibility }}">
+<section class="color-scheme-{{ section.id }} color-{{ section.settings.color_scheme }} {% if section.settings.secondary_background %}background-secondary{% else %}gradient{% endif %}">
   <div class="page-width section-{{ section.id }}-padding{% if section.settings.secondary_background %} isolate{% endif %}">
     <div class="featured-product product product--{{ section.settings.media_size }} grid grid--1-col gradient color-{{ section.settings.color_scheme }} product--{{ section.settings.media_position }}{% if section.settings.secondary_background == false %} isolate{% endif %} {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
       <div class="grid__item product__media-wrapper{% if section.settings.media_position == 'right' %} medium-hide large-up-hide{% endif %}">
@@ -649,7 +651,9 @@
   </div>
 </section>
 
-<script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+{% unless settings.cart_type == 'drawer' %}
+  <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+{% endunless %}
 {%- if section.settings.image_zoom == 'hover' -%}
   <script id="EnableZoomOnHover-featured" src="{{ 'magnify.js' | asset_url }}" defer="defer"></script>
 {%- endif %}

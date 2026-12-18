@@ -19,7 +19,9 @@
   {% render 'card-product', show_vendor: section.settings.show_vendor %}
 {% endcomment %}
 
-{{ 'component-rating.css' | asset_url | stylesheet_tag }}
+{% if show_rating and card_product.metafields.reviews.rating.value != blank %}
+  {{ 'component-rating.css' | asset_url | stylesheet_tag }}
+{% endif %}
 
 {%- if card_product and card_product != empty -%}
   {%- liquid
@@ -35,20 +37,6 @@
     assign card_color_scheme = settings.collection_card_color_scheme
     if cards_color_scheme
       assign card_color_scheme = cards_color_scheme
-    endif
-
-     if swatches_option_name != blank
-      assign predefined_colors = settings.swatches_predefined_colors_list | split: '</p><p>'
-      assign swatches_product_option_index = -1
-      assign option_value_index = 0
-      assign = custom_name_identifier = '-' | append: card_product.id
-  
-      for option in card_product.options_with_values
-        if option.name == swatches_option_name
-          assign swatches_product_option_index = forloop.index0
-          assign has_swatches = true
-        endif
-      endfor
     endif
   -%}
   <div class="card-wrapper product-card-wrapper underline-links-hover">

@@ -1,13 +1,12 @@
 <!doctype html>
 <html class="no-js" lang="{{ request.locale.iso_code }}">
   <head>
-    {%- if request.page_type == 'product' -%}{% include 'kiwiSizing' %}{%- endif -%}
+    {%- if request.page_type == 'product' -%}{% render 'kiwiSizing' %}{%- endif -%}
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="">
     <link rel="canonical" href="{{ canonical_url }}">
-    <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
 
 
     {%- if settings.favicon != blank -%}
@@ -44,8 +43,11 @@
     <script src="{{ 'constants.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'pubsub.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'global.js' | asset_url }}" defer="defer"></script>
-    <script src="{{ 'jquery.js' | asset_url }}" defer="defer"></script>
-    <script src="{{ 'slick.min.js' | asset_url }}" defer="defer"></script>
+    {%- if request.design_mode or content_for_layout contains 'data-theme-slick' -%}
+      <script src="{{ 'jquery.js' | asset_url }}" defer></script>
+      <script src="{{ 'slick.min.js' | asset_url }}" defer></script>
+      <script src="{{ 'theme-sliders.js' | asset_url }}" defer></script>
+    {%- endif -%}
     {{ content_for_header }}
 
     {%- liquid
@@ -124,7 +126,6 @@
         --gradient-base-accent-1: {% if settings.gradient_accent_1 != blank %}{{ settings.gradient_accent_1 }}{% else %}{{ settings.colors_accent_1 }}{% endif %};
         --gradient-base-accent-2: {% if settings.gradient_accent_2 != blank %}{{ settings.gradient_accent_2 }}{% else %}{{ settings.colors_accent_2 }}{% endif %};
 
-        --media-padding: {{ settings.media_padding }}px;
         --media-border-opacity: {{ settings.media_border_opacity | divided_by: 100.0 }};
         --media-border-width: {{ settings.media_border_thickness }}px;
         --media-radius: {{ settings.media_radius }}px;
@@ -297,9 +298,11 @@
     {%- unless settings.type_body_font.system? -%}
       <link rel="preload" as="font" href="{{ settings.type_body_font | font_url }}" type="font/woff2" crossorigin>
     {%- endunless -%}
-    {%- unless settings.type_header_font.system? -%}
+    {%- if request.page_type == 'product' and settings.editorial_products and settings.product_font_source == 'futura_pt' -%}
+      <link rel="preload" as="font" href="{{ 'futura-pt-600.woff2' | asset_url }}" type="font/woff2" crossorigin>
+    {%- elsif settings.type_header_font.system? == false and settings.type_header_font != settings.type_body_font -%}
       <link rel="preload" as="font" href="{{ settings.type_header_font | font_url }}" type="font/woff2" crossorigin>
-    {%- endunless -%}
+    {%- endif -%}
 
     {%- if settings.predictive_search_enabled -%}
       <link

@@ -4,7 +4,7 @@
   data-section="{{ section.id }}"
 >
   {% if settings.editorial_products %}
-    {{ 'product-editorial.css' | asset_url | stylesheet_tag }}
+    {{ 'product-editorial.css' | asset_url | stylesheet_tag: preload: true }}
     {% assign product_font_source = settings.product_font_source | default: 'futura_pt' %}
     {% style %}
       {% if product_font_source == 'futura_pt' %}
@@ -39,14 +39,19 @@
       }
     {% endstyle %}
   {% endif %}
-  {{ 'section-main-product.css' | asset_url | stylesheet_tag }}
+  {{ 'section-main-product.css' | asset_url | stylesheet_tag: preload: true }}
   {{ 'component-accordion.css' | asset_url | stylesheet_tag }}
   {{ 'component-price.css' | asset_url | stylesheet_tag }}
   {{ 'component-rte.css' | asset_url | stylesheet_tag }}
   {{ 'component-slider.css' | asset_url | stylesheet_tag }}
-  {{ 'component-rating.css' | asset_url | stylesheet_tag }}
+  {%- assign rating_block = section.blocks | where: 'type', 'rating' | first -%}
+  {% if rating_block and product.metafields.reviews.rating.value != blank %}
+    {{ 'component-rating.css' | asset_url | stylesheet_tag }}
+  {% endif %}
   {{ 'component-loading-overlay.css' | asset_url | stylesheet_tag }}
-  {{ 'component-deferred-media.css' | asset_url | stylesheet_tag }}
+  {% if product.media.size > product.images.size %}
+    {{ 'component-deferred-media.css' | asset_url | stylesheet_tag }}
+  {% endif %}
   {{ 'component-list-payment.css' | asset_url | stylesheet_tag }}
 
   {%- style -%}
@@ -62,12 +67,6 @@
       }
     }
 
-    @media screen and (min-width: 750px) {
-      .section-{{ section.id }}-padding {
-        padding-top: {{ section.settings.padding_top }}px;
-        padding-bottom: {{ section.settings.padding_bottom }}px;
-      }
-    }
     #MediaGallery-{{ section.id }} {
       --desktop-thumbnails: {{ section.settings.desktop_thumbnails_count }};
       --mobile-thumbnails: {{ section.settings.mobile_thumbnails_count }};
@@ -79,8 +78,10 @@
     }
   {%- endstyle -%}
 
-  <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
-  <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+  {% unless settings.cart_type == 'drawer' %}
+    <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+  {% endunless %}
   {% if section.settings.image_zoom == 'hover' %}
     <script id="EnableZoomOnHover-main" src="{{ 'magnify.js' | asset_url }}" defer="defer"></script>
   {% endif %}
@@ -139,7 +140,8 @@
         class="product__info-container"
       >
         {%- assign product_form_id = 'product-form-' | append: section.id -%}
-
+        {%- assign sizing_chart_append = nil -%}
+        {%- assign sizing_chart_html = nil -%}
         {%- for block in section.blocks -%}
           {%- case block.type -%}
             {%- when '@app' -%}
@@ -564,7 +566,7 @@
                         >
                           {% if block.settings.picker_type == 'combined' %}
                             <div class="product-form__input">
-                              <div class="select no-background color-{{ settings.pickers_color_scheme }} accent-color-{{ settings.pickers_overlay_color }} accent-2-color-{{ settings.pickers_text_color }}">
+                              <div class="select no-background">
                                 <select class="sticky-atc__variant-select select__select variant-dropdown">
                                   {% for variant in product.variants %}
                                     <option
@@ -590,29 +592,20 @@
                                 class="product-form__input product-form__input--dropdown"
                               >
                                 <div class="visually-hidden product-form__input__type" data-type="dropdown">&nbsp</div>
-                                <div class="select no-background color-{{ settings.pickers_color_scheme }} accent-color-{{ settings.pickers_overlay_color }} accent-2-color-{{ settings.pickers_text_color }}">
+                                <div class="select no-background">
                                   <select
                                     id="Option-{{ section.id }}-{{ forloop.index0 }}"
                                     class="select__select"
                                     name="options[{{ option.name | escape }}]"
                                     form="{{ product_form_id }}"
                                   >
-                                    {%- liquid
-                                      assign variants_available_arr = product.variants | map: 'available'
-                                      assign variants_option1_arr = product.variants | map: 'option1'
-                                      assign variants_option2_arr = product.variants | map: 'option2'
-                                      assign variants_option3_arr = product.variants | map: 'option3'
-                                    -%}
                                     {%- for value in option.values -%}
                                       {%- liquid
                                         assign option_disabled = true
-                                        assign currentVariant = nil
-                                    
                                         for variant in product.variants
                                           case option.position
                                             when 1
                                               if variant.option1 == value
-                                                assign currentVariant = variant
                                                 if variant.available
                                                   assign option_disabled = false
                                                 endif
@@ -620,7 +613,6 @@
                                               endif
                                             when 2
                                               if variant.option1 == product.selected_or_first_available_variant.option1 and variant.option2 == value
-                                                assign currentVariant = variant
                                                 if variant.available
                                                   assign option_disabled = false
                                                 endif
@@ -628,7 +620,6 @@
                                               endif
                                             when 3
                                               if variant.option1 == product.selected_or_first_available_variant.option1 and variant.option2 == product.selected_or_first_available_variant.option2 and variant.option3 == value
-                                                assign currentVariant = variant
                                                 if variant.available
                                                   assign option_disabled = false
                                                 endif
@@ -860,7 +851,7 @@
                     type="button"
                     aria-haspopup="dialog"
                   >
-                      {% render 'icon-ruler', icon: block.settings.button_icon, filled: block.settings.button_filled_icon %}
+                      {% render 'icon-ruler' %}
                     <span class="sizing-chart__button__text">{{ block.settings.button_label }}</span>
                   </button>
                 </modal-opener>
@@ -1195,33 +1186,6 @@
     </script>
     <script src="{{ 'product-model.js' | asset_url }}" defer></script>
   {%- endif -%}
-
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      function isIE() {
-        const ua = window.navigator.userAgent;
-        const msie = ua.indexOf('MSIE ');
-        const trident = ua.indexOf('Trident/');
-
-        return msie > 0 || trident > 0;
-      }
-
-      if (!isIE()) return;
-      const hiddenInput = document.querySelector('#{{ product_form_id }} input[name="id"]');
-      const noScriptInputWrapper = document.createElement('div');
-      const variantSwitcher =
-        document.querySelector('variant-radios[data-section="{{ section.id }}"]') ||
-        document.querySelector('variant-selects[data-section="{{ section.id }}"]');
-      noScriptInputWrapper.innerHTML = document.querySelector(
-        '.product-form__noscript-wrapper-{{ section.id }}'
-      ).textContent;
-      variantSwitcher.outerHTML = noScriptInputWrapper.outerHTML;
-
-      document.querySelector('#Variants-{{ section.id }}').addEventListener('change', function (event) {
-        hiddenInput.value = event.currentTarget.value;
-      });
-    });
-  </script>
 
   {%- liquid
     if product.selected_or_first_available_variant.featured_media

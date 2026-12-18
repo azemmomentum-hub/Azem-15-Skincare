@@ -32,11 +32,6 @@
         <h2 class="title {{ section.settings.heading_size }}">
           {{ section.settings.title | escape }}
         </h2>
-        {%- if section.settings.button_label != blank and show_mobile_slider -%}
-          <a href="{{ section.settings.button_link }}" class="link underlined-link large-up-hide">
-            {{- section.settings.button_label | escape -}}
-          </a>
-        {%- endif -%}
       </div>
     {%- endunless -%}
     {% if section.settings.text != blank %}
@@ -99,7 +94,7 @@
                   | split: ','
                 %}
 
-                <div class="pricing-plan__benefits {{ block.settings.benefits_alignment }}">
+                <div class="pricing-plan__benefits">
                   {% for benefit in plan_benefits %}
                     <div class="pricing-plan__benefit-item">
                       <div class="pricing-plan__benefit-item__icon color-{{ block.settings.accent_color }}">

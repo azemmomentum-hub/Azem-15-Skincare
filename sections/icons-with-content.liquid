@@ -127,7 +127,7 @@
                   {% else %}
                     href="{{ block.settings.button_link }}"
                   {% endif %}
-                  class="button{% if block.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %}"
+                  class="button button--primary"
                   {{ block.shopify_attributes }}
                 >
                   {{ block.settings.button_label | escape }}
@@ -158,7 +158,7 @@
                 id="SectionAtcBtn-{{ section.id }}"
                 type="button"
                 class="button main-product-atc"
-                {% if product.selected_or_first_available_variant.available == false or quantity_rule_soldout %}
+                {% if product.selected_or_first_available_variant.available == false %}
                   disabled
                 {% endif %}
                 {{ block.shopify_attributes }}

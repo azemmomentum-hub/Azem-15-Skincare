@@ -28,11 +28,6 @@
   text-align: center;
 }
 
-.icons-with-text__icon-item--center.icons-with-text__icon-item--next-to-title
-  .icons-with-text__icon__title {
-  justify-content: center;
-}
-
 .icons-with-text__icon-item--right {
   text-align: right;
 }

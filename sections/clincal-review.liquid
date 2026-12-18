@@ -306,7 +306,7 @@
         <div class="fmd-provider-col">
           <div class="fmd-provider-header">
             {% if block.settings.doctor_image != blank %}
-              <img src="{{ block.settings.doctor_image | img_url: '100x100', crop: 'center' }}" class="fmd-provider-img" alt="{{ block.settings.doctor_name }}">
+              <img src="{{ block.settings.doctor_image | image_url: width: 100, height: 100, crop: 'center' }}" width="100" height="100" class="fmd-provider-img" alt="{{ block.settings.doctor_name }}">
             {% else %}
                <div class="fmd-provider-img" style="display:flex; align-items:center; justify-content:center; font-weight:bold; background:#eee;">{{ block.settings.doctor_name | slice: 0, 2 | upcase }}</div>
             {% endif %}
