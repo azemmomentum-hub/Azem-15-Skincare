@@ -209,7 +209,7 @@
 
   .comparison-table--foundation .comparison-table__competitor-label {
     display: inline-block;
-    max-width: 12ch;
+    max-width: 15ch;
     text-wrap: balance;
   }
 
