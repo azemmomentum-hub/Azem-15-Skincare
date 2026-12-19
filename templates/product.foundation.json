@@ -555,7 +555,7 @@
       ],
       "settings": {
         "foundation_application_image": false,
-        "image": "shopify://shop_images/Korean_Color_Changing_Foundation_-_Product_images_photos.jpg",
+        "image": "shopify://shop_images/D1-a.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -1018,7 +1018,7 @@
         "image": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/sm-reference-difference.png",
+            "image": "shopify://shop_images/D2-a.jpg",
             "motion": "",
             "mobile_motion": ""
           }
