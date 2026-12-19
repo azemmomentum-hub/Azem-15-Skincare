@@ -398,7 +398,7 @@
         "portrait1": {
           "type": "review",
           "settings": {
-            "photo": "shopify://shop_images/foundation-story-1.jpg",
+            "photo": "shopify://shop_images/foundation-story-1-a.jpg",
             "verified_purchase": true,
             "name": "Margaret, 61",
             "rating": 5,
@@ -408,7 +408,7 @@
         "portrait2": {
           "type": "review",
           "settings": {
-            "photo": "shopify://shop_images/foundation-story-2.jpg",
+            "photo": "shopify://shop_images/foundation-story-2-a.jpg",
             "verified_purchase": true,
             "name": "Jennifer, 58",
             "rating": 5,
@@ -418,7 +418,7 @@
         "portrait3": {
           "type": "review",
           "settings": {
-            "photo": "shopify://shop_images/foundation-story-3.jpg",
+            "photo": "shopify://shop_images/foundation-story-3-a.jpg",
             "verified_purchase": true,
             "name": "Deborah, 53",
             "rating": 5,
@@ -428,7 +428,7 @@
         "portrait4": {
           "type": "review",
           "settings": {
-            "photo": "shopify://shop_images/foundation-story-4.jpg",
+            "photo": "shopify://shop_images/foundation-story-4-a.jpg",
             "verified_purchase": true,
             "name": "Mia, 56",
             "rating": 5,
@@ -438,7 +438,7 @@
         "portrait5": {
           "type": "review",
           "settings": {
-            "photo": "shopify://shop_images/foundation-story-5.jpg",
+            "photo": "shopify://shop_images/foundation-story-5-a.jpg",
             "verified_purchase": true,
             "name": "Patricia, 58",
             "rating": 5,
@@ -448,7 +448,7 @@
         "portrait6": {
           "type": "review",
           "settings": {
-            "photo": "shopify://shop_images/foundation-story-6.jpg",
+            "photo": "shopify://shop_images/foundation-story-6-a.jpg",
             "verified_purchase": true,
             "name": "Susan, 62",
             "rating": 5,
