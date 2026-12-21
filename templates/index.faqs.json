@@ -67,9 +67,9 @@
         "row3": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Is the EPAIS lash serum tinted?",
+            "heading": "Does the lash serum add colour?",
             "icon": "none",
-            "row_content": "<p>The <a href=\"/products/epais-eyelash-essential-serum\">Eyelash Essential Serum</a> we stock is clear. The 15 ml tube comes with a wand for brushing the serum through bare lashes.</p>"
+            "row_content": "<p>No. Our <a href=\"/products/epais-eyelash-essential-serum\">Eyelash Essential Serum</a> is clear. Use the wand to brush it through clean, bare lashes.</p>"
           }
         },
         "row4": {
